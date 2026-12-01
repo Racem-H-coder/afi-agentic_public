@@ -1,0 +1,96 @@
+# Theme -> key articles of decree 2014-1039 (checked against the corpus) + synonyms FR / AR / derja / arabizi.
+# When a theme is detected in a question, its articles are ALWAYS injected into the sources.
+# polarite: interdit -> an answer saying "allowed" is rejected by the polarity guard.
+
+fractionnement:
+  articles: ["9"]
+  polarite: interdit
+  synonymes: [fractionn, morcel, decoup les commandes, diviser les commandes, scinder, تجزئه, تجزيء, تقسيم الطلبات, نقسم, يقسم, تقسم, t9assem, nkassem, tejzi2a, tajzi2a]
+seuils_marche:
+  articles: ["5"]
+  synonymes: [seuil, montant minimum, consultation, عتبه, استشاره, الاستشاره, estichara, istichara, سقف]
+procedure_simplifiee:
+  articles: ["50", "51"]
+  synonymes: [procedure simplifi, simplifiee, simplifie, الاجراءات المبسطه, مبسطه, mbassta, mobassta]
+appel_offres:
+  articles: ["41", "42"]
+  synonymes: [appel d'offres, appel d offres, طلب عروض, طلب العروض]
+negociation_directe:
+  articles: ["41", "49"]
+  synonymes: [negociation directe, gre a gre, تفاوض المباشر, التفاوض المباشر, بالتفاوض]
+publicite:
+  articles: ["53"]
+  synonymes: [publicite, publication de l'avis, avis d'appel, delai de publication, الاعلان عن المنافسه, نشر الاعلان]
+commission_ouverture:
+  articles: ["58", "59", "60", "61"]
+  synonymes: [commission d'ouverture, ouverture des offres, ouverture des plis, ouvre les offres, convocation, لجنه فتح العروض, فتح العروض, فتح الظروف, يحل العروض, يحلو العروض, y7ell, t7ell, ouverture]
+evaluation_offres:
+  articles: ["63", "64", "70", "71"]
+  synonymes: [evaluation des offres, commission d'evaluation, evalue les offres, rapport d'evaluation, methodologie, تقييم العروض, لجنه تقييم, يقيم, y9ayyem, t9ayyem]
+negociation_prix:
+  articles: ["66"]
+  synonymes: [negocier les prix, negociation des prix, التفاوض في الاسعار]
+controle_avis:
+  articles: ["72"]
+  synonymes: [avis de la commission de controle, commission de controle, لجنه مراقبه الصفقات, لجنه المراقبه, راي اللجنه, رايها, controle des marches]
+publication_resultats:
+  articles: ["73"]
+  synonymes: [publication des resultats, affichage des resultats, نشر النتائج, نتائج المنافسه]
+recours:
+  articles: ["180", "181"]
+  synonymes: [recours, reclamation, contestation, تظلم, الطعن, اعتراض]
+delais_execution:
+  articles: ["83"]
+  synonymes: [delai d'execution, delais d'execution, اجال التنفيذ, اجل التنفيذ, اجال الانجاز]
+variation_masse:
+  articles: ["84", "85"]
+  synonymes: [variation, masse des prestations, augmentation, diminution, زياده, نقصان, حجم الطلبات, yetla3, tla3, ارتفع]
+avenant:
+  articles: ["85", "87"]
+  synonymes: [avenant, ملحق, mol7a9, mul7aq]
+indemnisation:
+  articles: ["86"]
+  synonymes: [indemnis, dedommag, تعويض]
+sous_traitance:
+  articles: ["88", "89"]
+  synonymes: [sous-trait, sous trait, مناوله, المناوله]
+constatation_paiement:
+  articles: ["101", "102"]
+  synonymes: [constatation, decompte, interets moratoires, معاينه, الكشف, فوائض التاخير]
+mandatement:
+  articles: ["103"]
+  synonymes: [mandatement, ordonnancement, paiement, payer le titulaire, الخلاص, الدفع, تامين الدفع, خلاص]
+reglement_definitif:
+  articles: ["104"]
+  synonymes: [reglement definitif, reception definitive, الختم النهائي, ختم الصفقه, القبول النهائي]
+garanties:
+  articles: ["105", "106", "108"]
+  synonymes: [cautionnement, caution, retenue de garantie, garantie, الضمان, الضمان النهائي, الكفاله]
+resiliation:
+  articles: ["118", "119", "120", "121"]
+  synonymes: [resili, فسخ, fas5]
+penalites:
+  articles: ["171"]
+  synonymes: [penalit, retard d'execution, غرامات, غرامه, خطايا التاخير, التاخير, retard]
+conseil_administration:
+  articles: ["163"]
+  synonymes: [conseil d'administration, passer outre, مجلس الاداره]
+principes:
+  articles: ["6"]
+  synonymes: [principe, transparence, egalite, concurrence, الشفافيه, المساواه, المبادئ]
+avances:
+  articles: ["92", "93"]
+  synonymes: [avance, تسبقه, التسبقه]
+# battery 29/11: definitions asked to the assistant (articles checked against the corpus)
+validite_offres:
+  articles: ["53", "76"]
+  synonymes: [validite des offres, duree de validite, delai de validite, engages par leurs offres, صلوحيه العروض, صلاحيه العروض, مده صلوحيه, مده صلاحيه, validity of offers, bid validity, offer validity, validite mta3 el offres]
+offre_anormalement_basse:
+  articles: ["65"]
+  synonymes: [anormalement bas, abnormally low, مفرط الانخفاض, منخفض بشكل مفرط, عرض مفرط, offre tres basse, prix anormalement]
+tuneps:
+  articles: ["77", "53"]
+  synonymes: [tuneps, تونبس, التونبس, تونيبس, achat en ligne, achats publics en ligne, الشراء العمومي على الخط, الشراءات على الخط, e-procurement, online procurement]
+documents_appel:
+  articles: ["28", "29", "30"]
+  synonymes: [dossier d'appel d'offres, dossier d'appel, documents d'appel, documents de l'appel, pieces du dossier, contenu du cahier des charges, وثائق الدعوه, ملف طلب العروض, وثائق طلب العروض, tender documents, tender file, bidding documents]

@@ -1,0 +1,735 @@
+# Templates (arabe standard). Même syntaxe que fr.yaml ; dénominations reprises du texte arabe du décret.
+
+libelles:
+  plan_c_mois_exclu: "لا إعلان في شهر جانفي [داخلي]"
+  plan_c_preparation: "مدة الإعداد الدنيا قبل الإعلان [داخلي]"
+  plan_c_plan_art8: "إشهار المخطط ثلاثين يوما على الأقل قبل الإعلان (الفصل 8)"
+  plan_c_publicite: "أجل الإشهار"
+  plan_c_avis_controle: "رأي لجنة مراقبة الصفقات (الفصل 72)"
+  plan_c_validite_j120: "القرار قبل J120، صلاحية العروض [داخلي]"
+  plan_c_marge_j120_45: "القرار قبل J120−45، هامش المتابعة [داخلي]"
+  plan_c_ca: "جلسة مجلس الإدارة قبل J120 [استرشادي]"
+  plan_c_charge: "عبء عمل لجنة الشريحة مقارنة بالعبء المرجعي"
+  plan_c_baisse: "فترات تباطؤ النشاط (رمضان، أوت) [استرشادي]"
+  plan_s_decision_apres_j120: "القرار بعد J120 أو لا جلسة لمجلس الإدارة قبل J120"
+  plan_s_marge_j120_45: "القرار بعد J120−45"
+  plan_s_charge: "صفقات تتجاوز العبء المرجعي للجنة"
+  plan_s_baisse: "أيام في فترة تباطؤ النشاط"
+  plan_s_eloignement_souhait: "الفارق مع الشهر المرغوب فيه"
+  plan_s_attente: "الانتظار بعد أقرب موعد للإعلان"
+  plan_tous_en_tension: "الفترات الثلاث المقترحة كلها متوترة : لا يستوفي أي شهر من الأفق المدروس جميع القيود. لم يُختلق أي شيء : يعود الحسم إلى المشتري (الإعداد، تواريخ مجلس الإدارة، عبء اللجان)."
+  plan_b_ramadan: "رمضان وعيد الفطر (تواريخ تقديرية)"
+  plan_b_aout: "أوت"
+  plan_aucune: "لا شيء"
+  plan_ecarte_mois_exclu: "هو شهر دون إعلان (جانفي) [داخلي]"
+  plan_ecarte_preparation: "لا يترك مدة الإعداد الدنيا [داخلي]"
+  plan_pub_appel_offres: "الفصل 53"
+  plan_pub_simplifiee: "الأجل المعقول المنصوص عليه بالفصل 51، قيمة تضبطها الوكالة [داخلي]"
+  plan_pub_consultation: "قيمة تضبطها الوكالة، ولا يضبطها الأمر [داخلي]"
+  statut_conforme: "مطابق"
+  statut_anomalie: "إخلال"
+  statut_a_verifier: "يتعين التثبت"
+  statut_non_recommande: "غير موصى به (ممارسة الوكالة)"
+  methode_llm: "استخراج بواسطة النموذج اللغوي، مع تثبت Python من كل قيمة في مقتطفها"
+  methode_regex: "استخراج بالتعابير المنتظمة (دون نموذج لغوي)"
+  methode_aucune: "لا استخراج"
+  extraction_ok: "تم استخراج النص"
+  extraction_pdf_scanne: "ملف PDF ممسوح ضوئيا : التعرف الضوئي على الحروف غير متوفر"
+  extraction_texte_vide: "وثيقة دون نص"
+  doc_titre_analyse: "مشروع تقرير تحليل الوثيقة"
+  doc_document: "الوثيقة المحللة"
+  doc_valeurs: "القيم المستخرجة (مع ذكر مقتطف الوثيقة)"
+  doc_rejetees: "القيم المرفوضة"
+  doc_controles: "المراقبة حسب القواعد"
+  doc_suspect: "محتوى مشبوه (يعامل كنص، ولا يتم تنفيذ أي تعليمات)"
+  doc_fichier: "الملف"
+  doc_format: "الصيغة"
+  doc_methode: "طريقة الاستخراج"
+  doc_statut_extraction: "الاستخراج"
+  champ_objet: "الموضوع"
+  champ_montant_estime: "القيمة التقديرية"
+  champ_nature: "الطبيعة"
+  champ_procedure: "طريقة الإبرام"
+  champ_delai: "أجل التنفيذ"
+  champ_taux_penalite: "النسبة اليومية لغرامات التأخير"
+  champ_plafond_penalites_pct: "سقف غرامات التأخير"
+  champ_cautionnement_provisoire_pct: "الضمان الوقتي"
+  champ_cautionnement_provisoire_forfait: "الضمان الوقتي الجزافي"
+  champ_cautionnement_definitif_pct: "الضمان النهائي"
+  champ_retenue_garantie_pct: "الحجز بعنوان الضمان"
+  champ_delai_garantie: "أجل الضمان"
+  champ_criteres: "مقاييس تقييم العروض"
+  champ_pieces: "كراس الشروط المذكور"
+  piece_ccag: "كراس الشروط الإدارية العامة"
+  piece_cctg: "كراس الشروط الفنية العامة"
+  piece_ccap: "كراس الشروط الإدارية الخاصة"
+  piece_cctp: "كراس الشروط الفنية الخاصة"
+  mention_prix: "الأسعار وطابعها الثابت أو القابل للمراجعة"
+  mention_livraison_reception: "شروط التسليم والقبول"
+  mention_reglement_paiement: "شروط الخلاص وآجاله"
+  mention_resiliation: "حالات الفسخ وشروطه"
+  mention_litiges: "إجراءات فض النزاعات"
+  travaux: الأشغال
+  tic: الدراسات والتزود بمواد وخدمات في قطاع الإعلامية وتكنولوجيا الاتصال
+  fournitures_services: التزود بمواد أو خدمات
+  etudes: الدراسات
+  consultation: الاستشارة (الفصل 5)
+  simplifiee: الإجراءات المبسطة (الفصل 50)
+  appel_offres: طلب العروض (الفصل 41)
+  en_evaluation: بصدد التقييم
+  attribue_non_signe: تم الإسناد، العقد غير ممضى
+  attribue: تم الإسناد
+  signe: ممضاة
+  infructueux: غير مثمرة
+  ouvert: تم فتح العروض
+  en_publication: بصدد الإعلان
+  non_lance: لم يتم الإعلان
+  Réglementaire: "[ترتيبي]"
+  Contractuel: "[تعاقدي]"
+  Interne AFI: "[داخلي]"
+  Indicatif: "[استرشادي]"
+  stat_source: "متابعة صفقات الوكالة 2026"
+  stat_titre_lances_par_mois: "الصفقات المعلن عنها حسب الشهر (2026)"
+  stat_titre_lances_par_annee: "الصفقات المعلن عنها حسب السنة (2026 فقط)"
+  stat_titre_montants_attribues_par_mois: "المبالغ المسندة حسب الشهر (2026)"
+  stat_titre_montants_attribues_par_annee: "المبالغ المسندة حسب السنة (2026 فقط)"
+  stat_titre_lots_infructueux_par_mois: "الأقساط غير المثمرة حسب الشهر (2026)"
+  stat_titre_lots_infructueux_par_annee: "الأقساط غير المثمرة حسب السنة (2026 فقط)"
+  stat_titre_par_statut: "الصفقات حسب الوضعية"
+  stat_titre_par_nature: "الصفقات حسب الطبيعة"
+  stat_titre_par_procedure: "الصفقات حسب طريقة الإبرام"
+  stat_sous_titre_lances: "شهر الإدراج على منظومة TUNEPS (وإلا شهر فتح العروض)"
+  stat_sous_titre_montants_attribues: "شهر مداولة مجلس الإدارة ؛ اعتبار الأداءات من عدمه للتثبت"
+  stat_sous_titre_lots_infructueux: "شهر فتح العروض الخاص بالصفقة"
+  stat_sous_titre_par_statut: "الوضعية محتسبة في تاريخ اليوم"
+  stat_sous_titre_par_nature: "الطبيعة مستنتجة من موضوع الصفقة، للتأكيد"
+  stat_sous_titre_par_procedure: "طريقة الإبرام المدرجة في جدول المتابعة"
+  stat_axe_mois: "الشهر"
+  stat_axe_annee: "السنة"
+  stat_axe_statut: "الوضعية"
+  stat_axe_nature: "الطبيعة"
+  stat_axe_procedure: "طريقة الإبرام"
+  stat_axe_marches: "عدد الصفقات"
+  stat_axe_montant: "المبلغ (د)"
+  stat_axe_lots: "عدد الأقساط"
+  stat_serie_lances: "الصفقات المعلن عنها"
+  stat_serie_montants_attribues: "المبلغ المسند"
+  stat_serie_lots_infructueux: "الأقساط غير المثمرة"
+  stat_serie_par_statut: "الصفقات المتابعة"
+  stat_serie_par_nature: "الصفقات المتابعة"
+  stat_serie_par_procedure: "الصفقات المتابعة"
+  stat_exclus_lances: "صفقات دون تاريخ إدراج على TUNEPS ولا تاريخ فتح عروض في 2026"
+  stat_exclus_montants_attribues: "صفقات مسندة دون مبلغ أو دون تاريخ مداولة مجلس الإدارة في 2026"
+  stat_exclus_lots_infructueux: "أقساط غير مثمرة دون تاريخ فتح العروض في 2026"
+  stat_exclus_par_statut: "صفقات دون وضعية"
+  stat_exclus_par_nature: "صفقات لم تحدد طبيعتها"
+  stat_exclus_par_procedure: "صفقات دون طريقة إبرام مدرجة في المتابعة"
+  stat_nature_travaux: "أشغال"
+  stat_nature_fournitures_services: "تزود بمواد وخدمات"
+  stat_nature_tic: "إعلامية وتكنولوجيات الاتصال"
+  stat_nature_etudes: "دراسات"
+  stat_proc_ordinaire: "طلب عروض"
+  stat_proc_simplifiee: "إجراءات مبسطة"
+  stat_proc_cadre: "طلب عروض إطاري"
+  stat_mois_01: "جانفي"
+  stat_mois_02: "فيفري"
+  stat_mois_03: "مارس"
+  stat_mois_04: "أفريل"
+  stat_mois_05: "ماي"
+  stat_mois_06: "جوان"
+  stat_mois_07: "جويلية"
+  stat_mois_08: "أوت"
+  stat_mois_09: "سبتمبر"
+  stat_mois_10: "أكتوبر"
+  stat_mois_11: "نوفمبر"
+  stat_mois_12: "ديسمبر"
+  crit_validite_expiree: "انقضاء صلاحية العروض (J120)"
+  crit_validite_rouge: "اقتراب نهاية صلاحية العروض (بعد J120−45)"
+  crit_validite_orange: "بداية استهلاك صلاحية العروض (بعد J60)"
+  crit_attribue_non_signe: "مسندة وعقدها غير ممضى"
+  crit_infructueux: "طلب عروض أو أقساط غير مثمرة"
+  crit_relance: "إعادة إعلان بعد عدم الإثمار"
+  crit_ecart_estimation: "فارق بين الكلفة التقديرية والمبلغ المسند يفوق الحد المعتمد"
+  crit_delai_interne: "تجاوز الأجل الداخلي لتقرير التقييم"
+  crit_donnees_incoherentes: "بيانات غير متسقة أو تستوجب التثبت"
+  doc_titre_synthese: "مشروع مذكرة تلخيصية موجهة للإدارة العامة"
+  doc_kpis: "المؤشرات الأساسية"
+  doc_critiques: "الصفقات الأكثر خطورة"
+  doc_risques: "المخاطر"
+  doc_decisions: "القرارات المنتظرة"
+  doc_recommandations: "التوصيات [استرشادي]"
+  phase_1: "البرمجة والتخطيط"
+  phase_2: "تحديد الحاجيات وإعداد الملف"
+  phase_3: "اختيار طريقة الإبرام والهيكل المختص"
+  phase_4: "الإشهار والدعوة إلى المنافسة"
+  phase_5: "قبول العروض وفتحها"
+  phase_6: "تقييم العروض"
+  phase_7: "الرقابة والإسناد ونشر النتائج"
+  phase_8: "الإمضاء والمصادقة والإعلام"
+  phase_9: "التنفيذ والقبول والختم النهائي"
+  phases_courtes: "البرمجة ← تحديد الحاجيات ← اختيار الإجراء ← الإشهار ← فتح العروض ← التقييم ← الرقابة والإسناد ← الإمضاء ← التنفيذ"
+  acteur_acheteur_public: "المشتري العمومي (الوكالة)"
+  acteur_commission_achats_afi: "لجنة الشراءات بالوكالة"
+  acteur_pdg: "الرئيس المدير العام للوكالة (رأي)"
+  acteur_commission_achats_specifique: "« لجنة الشراءات الخاصة بالصفقات الخاضعة للإجراءات المبسطة »"
+  acteur_commission_ouverture: "« لجنة فتح العروض »"
+  acteur_commission_evaluation: "« لجنة تقييم العروض »"
+  acteur_commission_controle: "« لجنة مراقبة الصفقات ذات النظر » (حسب جدول المتابعة)"
+  acteur_conseil_administration: "مجلس إدارة الوكالة"
+  acteur_titulaire: "صاحب الصفقة"
+  delai_aucun: "لا يضبط الأمر أجلا"
+  delai_plan_afi: "المخطط التقديري للوكالة (ورقة « الإستشارات »)"
+  delai_art8_plan: "نشر المخطط قبل {{delai.plan_publication_jours}} على الأقل من انطلاق الإجراءات"
+  delai_art51_raisonnable: "أجل معقول يضبطه المشتري العمومي (لا يضبط الأمر مدة محددة)"
+  delai_art53_publicite: "نشر الإعلان قبل {{delai.publicite_ao_jours}} على الأقل من آخر أجل لقبول العروض ({{delai.publicite_ao_urgence_jours}} في حالة التأكد المبرر)"
+  delai_art58_convocation: "الدعوة قبل {{delai.convocation_jours}} عمل على الأقل من تاريخ الفتح ؛ الجلسة في يوم آخر أجل لقبول العروض"
+  delai_cdc_convocation: "الدعوة قبل {{delai.convocation_jours}} عمل من تاريخ الفتح (كراس شروط الوكالة ؛ لا يضبط الأمر أجلا)"
+  delai_interne_rapport: "التقرير في أجل {{delai.rapport_interne_jours}}، أيام عمل (معيار داخلي — مذكرة الإدارة العامة غير مودعة، في انتظار المصادقة ؛ ليس أجلا قانونيا)"
+  delai_art72_avis: "الرأي في أجل أقصاه {{delai.avis_controle_jours}} من تاريخ التعهد بملف مكتمل"
+  delai_j120: "العروض صالحة إلى غاية J120 (معيار متابعة للوكالة ؛ المدة الفعلية يضبطها كراس الشروط)"
+  delai_art104_reglement: "عرض الختم النهائي في أجل أقصاه {{delai.reglement_definitif_jours}} من تاريخ القبول النهائي"
+  delai_contractuel: "أجل التنفيذ يضبطه العقد أو سند الطلب"
+  action_relance: "اتخاذ القرار في المآل (إعادة الإعلان) ؛ لا يضبط الأمر أجلا"
+  action_relance_lots: "اتخاذ القرار في مآل الأقساط غير المثمرة (إعادة الإعلان)"
+  action_publicite_ao: "نشر الإعلان قبل {{delai.publicite_ao_jours}} على الأقل من آخر أجل لقبول العروض ({{delai.publicite_ao_urgence_jours}} في حالة التأكد المبرر)"
+  action_publicite_simplifiee: "نشر الإعلان في أجل معقول يضبطه المشتري العمومي (لا يضبط الأمر مدة محددة)"
+  action_convocation: "دعوة اللجنة قبل {{delai.convocation_jours}} عمل على الأقل من تاريخ الفتح"
+  action_ouverture: "جلسة فتح العروض في يوم آخر أجل لقبول العروض"
+  action_envoi_evaluation: "إحالة العروض على التقييم"
+  action_rapport_evaluation: "إعداد تقرير التقييم : أجل داخلي ({{delai.rapport_interne_jours}}، أيام عمل ؛ مذكرة الإدارة العامة غير مودعة، في انتظار المصادقة ؛ ليس أجلا قانونيا)"
+  action_cloture_j120_45: "ختم التقييم قبل عتبة المتابعة J120−45"
+  action_transmission_controle: "إحالة التقرير على لجنة مراقبة الصفقات ذات النظر التي تبدي رأيها في أجل أقصاه {{delai.avis_controle_jours}} من تاريخ التعهد بملف مكتمل"
+  action_avis_controle: "رأي لجنة مراقبة الصفقات (الملف معروض)، في أجل أقصاه {{delai.avis_controle_jours}} من تاريخ التعهد بملف مكتمل"
+  action_proposition_attribution: "اقتراح الإسناد من اللجنة إلى المشتري العمومي الذي يتخذ القرار"
+  action_decision_ca: "مداولة مجلس الإدارة (لا يضبط الأمر أجلا ؛ القيد : صلاحية العروض)"
+  action_signature: "إمضاء العقد والمصادقة عليه والإعلام به من قبل الأشخاص المؤهلين، قبل انتهاء صلاحية العروض (J120)"
+  action_signature_apres_verification: "إمضاء العقد والمصادقة عليه والإعلام به من قبل الأشخاص المؤهلين، بعد التثبت من صلاحية العروض"
+  action_verifier_validite: "التثبت من صلاحية العروض حسب كراس الشروط : تم تجاوز J120"
+  action_validite_offres: "صلاحية العروض إلى غاية J120 (معيار متابعة للوكالة ؛ المدة الفعلية يضبطها كراس الشروط)"
+  action_execution: "متابعة التنفيذ : الآجال التعاقدية، الأذون الإدارية، القبول"
+  action_paiements: "المعاينة والإذن بالدفع والخلاص في الآجال الترتيبية"
+  action_penalites_avenants: "متابعة غرامات التأخير والملاحق المحتملة"
+  action_reglement_definitif: "عرض الختم النهائي في أجل أقصاه {{delai.reglement_definitif_jours}} من تاريخ القبول النهائي"
+  jalon_publication: "نشر الإعلان (فرضية عمل)"
+  jalon_date_limite_offres_ao: "آخر أجل لقبول العروض وفتحها، في أقرب تقدير : نشر الإعلان قبل {{delai.publicite_ao_jours}} على الأقل (الفصل 53)"
+  jalon_date_limite_offres: "آخر أجل لقبول العروض وفتحها : أجل معقول يضبطه المشتري العمومي (لا يضبط الأمر مدة)"
+  jalon_convocation: "دعوة اللجنة قبل {{delai.convocation_jours}} عمل على الأقل من تاريخ الفتح"
+  jalon_rapport_evaluation: "تقرير التقييم في أجل داخلي بـ {{delai.rapport_interne_jours}}، أيام عمل (مذكرة الإدارة العامة غير مودعة، في انتظار المصادقة ؛ ليس أجلا قانونيا)"
+  jalon_avis_controle: "رأي لجنة مراقبة الصفقات في أجل أقصاه {{delai.avis_controle_jours}} من تاريخ استلام ملف كامل (الفصل 72)"
+  jalon_validite_offres: "صلاحية العروض إلى غاية J120 (معيار متابعة للوكالة ؛ المدة الفعلية يضبطها كراس الشروط)"
+  niveau_faible: "ضعيف"
+  niveau_modere: "متوسط"
+  niveau_eleve: "مرتفع"
+
+seuil_procedure:
+  - si: outil.bandes_art50
+    texte: "العتبات بالنسبة إلى {{@seuil.nature}} (القيمة التقديرية باعتبار جميع الأداءات) : استشارة دون {{seuil.consultation_en_dessous_de}} (الفصل 5) ؛ إجراءات مبسطة من {{seuil.simplifiee_de}} إلى {{seuil.simplifiee_a}} مع احتساب الحدين (الفصل 50) ؛ طلب عروض فوق {{seuil.appel_offres_au_dela_de}} (الفصل 41)."
+  - si: seuil.statut=conforme
+    texte: "الإجراء مطابق : بالنسبة إلى {{seuil.montant}} ({{@seuil.nature}})، الحد الأدنى المطلوب هو {{@seuil.procedure_requise}}، والإجراء المعتمد، {{@seuil.procedure_choisie}}، يحترمه."
+  - si: seuil.statut=non_recommande & seuil.procedure_requise=simplifiee
+    texte: "غير موصى به [داخلي] : النص العربي للأمر، وهو المعتمد، ينص على الإجراءات المبسّطة لهذه الشريحة (النص الفرنسي يقول « peuvent ») ؛ وممارسة الوكالة هي البقاء في إجراء الشريحة. بالنسبة إلى {{seuil.montant}} ({{@seuil.nature}}) : {{@seuil.procedure_requise}} بدل {{@seuil.procedure_choisie}} الأثقل."
+  - si: seuil.statut=non_recommande & !seuil.procedure_requise=simplifiee
+    texte: "غير موصى به [داخلي] : ممارسة الوكالة هي البقاء في إجراء الشريحة. بالنسبة إلى {{seuil.montant}} ({{@seuil.nature}}) : {{@seuil.procedure_requise}} بدل {{@seuil.procedure_choisie}} الأثقل."
+  - si: seuil.statut=anomalie
+    texte: "إخلال : بالنسبة إلى {{seuil.montant}} ({{@seuil.nature}})، لا يكفي اعتماد {{@seuil.procedure_choisie}} ؛ الحد الأدنى المطلوب هو {{@seuil.procedure_requise}}."
+  - si: seuil.statut=a_verifier
+    texte: "يتعين على المشتري العمومي التثبت : بالنسبة إلى {{seuil.montant}} ({{@seuil.nature}})، تفرض القاعدة على الأقل {{@seuil.procedure_requise}}، في حين تم اعتماد {{@seuil.procedure_choisie}}."
+  - si: seuil.statut=a_verifier & seuil.reserve_estimee
+    texte: "تحفظ : تحتسب العتبة على أساس القيمة التقديرية وليس على أساس مبلغ العقد."
+  - si: seuil.statut=a_verifier & seuil.reserve_ttc
+    texte: "تحفظ : العتبة محتسبة باعتبار جميع الأداءات ؛ ولا يعرف إن كان هذا المبلغ باعتبار الأداءات أو دونها."
+  - si: seuil.statut=a_verifier & seuil.reserve_ht
+    texte: "تحفظ : العتبة محتسبة باعتبار جميع الأداءات ؛ وهذا المبلغ دون اعتبار الأداءات."
+  - si: seuil.base_ttc
+    texte: "أساس المبلغ المصرح به : باعتبار جميع الأداءات."
+  - si: seuil.statut=nature_a_confirmer
+    texte: "طبيعة الصفقة يجب أن يؤكدها المشتري العمومي : النتيجة تتغير حسب الطبيعة المعتمدة، ولا تحسم الأداة ذلك بمفردها."
+  - si: outil.recommander_procedure & !outil.verifier_procedure
+    texte: "بالنسبة إلى {{seuil.montant}} ({{@seuil.nature}})، الإجراء الأدنى المطلوب هو {{@seuil.procedure}}."
+  - si: outil.recommander_procedure
+    texte: "الإجراءات المبسطة لهذه الطبيعة : من {{seuil.bande_min}} إلى {{seuil.bande_max}} باعتبار جميع الأداءات، مع احتساب الحدين (الفصل 50)."
+  - si: seuil.zone_critique
+    texte: "منطقة حرجة [داخلي] : التقدير قريب من العتبة ({{seuil.montant}}، في حدود {{seuil.zone_pct}} دون {{seuil.zone_borne}}) : إذا تجاوزتها العروض، تعاين اللجنة هذا التجاوز ويحال الملف إلى اللجنة الأعلى ؛ يتعين الاستباق."
+  - inclure: commission
+
+commission:
+  - si: commission.tranche
+    texte: "لجنة شريحة التقدير [داخلي] : لجنة {{@commission.procedure}} وليس لجنة الإجراء المختار ؛ يتم التعيين حسب التقدير الأولي."
+  - si: commission.pour_requise
+    texte: "اللجان المذكورة هي لجان الإجراء المطلوب ({{@commission.procedure}}) وليس الإجراء المختار، إذ لم تتأكد مطابقة هذا الأخير للعتبات."
+  - si: commission.procedure=simplifiee
+    texte: "في الإجراءات المبسطة، تتولى فتح العروض وتقييمها « لجنة الشراءات الخاصة بالصفقات الخاضعة للإجراءات المبسطة » (الفصل 51)، وتتركب من {{commission.membres_min_commission_achats}} أعضاء على الأقل من بين أعوان المشتري العمومي بما في ذلك الرئيس."
+  - si: commission.procedure=simplifiee
+    texte: "النصاب : « بحضور أغلبية أعضائها » في النص العربي، و« tous ses membres » في النص الفرنسي : اختلاف يجب التنبيه إليه، والنص العربي المنشور بالرائد الرسمي هو المعتمد."
+  - si: commission.procedure=simplifiee
+    texte: "لا يضبط الأمر أجلا لدعوة هذه اللجنة ؛ ويعتمد كراس الشروط الخاص بالوكالة [داخلي] {{commission.convocation_jours_ouvrables_cdc}} عمل، على منوال لجنة فتح العروض في طلب العروض. وترفع اللجنة مقترحاتها إلى المشتري العمومي الذي يتخذ القرار."
+  - si: commission.procedure=appel_offres
+    texte: "طلب العروض : تتم دعوة « لجنة فتح العروض » ({{commission.membres_commission_ouverture}} أعضاء بما في ذلك الرئيس) قبل {{commission.convocation_jours_ouvrables}} عمل على الأقل من تاريخ الفتح ؛ النصاب : أغلبية الأعضاء ومن بينهم وجوبا الرئيس ؛ وتنعقد الجلسة في اليوم الموافق لآخر أجل لقبول العروض (الفصل 58)."
+  - si: commission.procedure=appel_offres
+    texte: "يتولى التقييم « لجنة تقييم العروض » (الفصول من 63 إلى 71)، ثم تبدي « لجنة مراقبة الصفقات ذات النظر » رأيها في أجل أقصاه {{commission.delai_avis_controle_jours}} ابتداء من تاريخ تعهدها بملف مكتمل (الفصل 72)."
+  - si: commission.procedure=appel_offres
+    texte: "اللجنة الداخلية أو اللجنة الخاصة لمراقبة الصفقات : تؤخذ كما هي مدونة في خانة « CM / CSM » بجدول متابعة الوكالة، ولا تستنتج أبدا."
+  - si: commission.procedure=consultation
+    texte: "الاستشارة (الفصل 5) : تتعهد بها لجنة الشراءات بالوكالة ثم يبدي الرئيس المدير العام رأيه ؛ مسار مأخوذ من المخطط التقديري للوكالة (ورقة « الإستشارات ») {{@etiquette.commission_competente}}."
+
+penalites:
+  - "غرامات التأخير : {{penalites.montant_ht}} دون اعتبار الأداء × {{penalites.taux}} × {{penalites.jours_retard}} = {{penalites.calculees}}."
+  - si: penalites.plafonnees
+    texte: "يتجاوز هذا المبلغ السقف المحدد بـ{{penalites.plafond_pct}} من مبلغ الحساب النهائي للصفقة ({{penalites.plafond}}) : الغرامات المعتمدة {{penalites.retenues}} (الفصل 171)."
+  - si: "!penalites.plafonnees"
+    texte: "يبقى هذا المبلغ دون السقف المحدد بـ{{penalites.plafond_pct}} من مبلغ الحساب النهائي للصفقة ({{penalites.plafond}}) : الغرامات المعتمدة {{penalites.retenues}} (الفصل 171)."
+  - "تطبق الغرامات دون تنبيه مسبق، ويطبق السقف ما لم تنص كراسات الشروط على خلاف ذلك. النسبة اليومية : نسبة الصفقة [تعاقدي] ؛ طريقة الاحتساب : مذكرة الوكالة « غرامات التأخير » [داخلي]."
+
+avenant:
+  - "تغير حجم الطلبات : {{avenant.variation_pct}}."
+  - "المبلغ الأصلي {{avenant.montant_initial}} ← المبلغ الجديد {{avenant.montant_nouveau}}."
+  - si: avenant.statut=avenant_avis_prealable
+    texte: "يتجاوز التغير {{avenant.seuil_art85_pct}} (زيادة أو نقصانا) : يجب إعداد مشروع ملحق وعرضه على الرأي المسبق للجنة مراقبة الصفقات ذات النظر قبل أي تنفيذ (الفصل 85). وليس في ذلك منع."
+  - si: avenant.statut=dans_la_limite
+    texte: "لا يتجاوز التغير {{avenant.seuil_art85_pct}} : لا يستوجب رأيا مسبقا بعنوان الفصل 85."
+  - si: "!avenant.au_dela_limite"
+    texte: "التغير في حدود ما ينص عليه كراس الشروط ({{avenant.limite_cdc_pct}}) : لا يمكن لصاحب الصفقة الاعتراض عليه (الفصل 84)."
+  - si: avenant.au_dela_limite & avenant.hausse
+    texte: "زيادة تتجاوز الحد المنصوص عليه بكراس الشروط ({{avenant.limite_cdc_pct}}) : يمكن لصاحب الصفقة طلب الفسخ دون تعويض، كتابيا، في أجل {{avenant.delai_resiliation_jours}} من تاريخ تسلمه الوثيقة التي ترتبت عنها الزيادة (الفصل 84)."
+  - si: avenant.au_dela_limite & !avenant.hausse
+    texte: "نقصان يتجاوز الحد المنصوص عليه بكراس الشروط ({{avenant.limite_cdc_pct}}) : يمكن لصاحب الصفقة طلب الفسخ أو تعويض يضبط بالتراضي أو من قبل المحكمة المختصة (الفصل 84)."
+  - "كل تغيير في بنود الصفقة يستوجب ملحقا كتابيا بعد موافقة لجنة مراقبة الصفقات ذات النظر (الفصل 87)."
+
+alertes_delais:
+  - si: alertes.aucune
+    texte: "لا توجد أي تنبيهات لهذا المعيار في تاريخ اليوم."
+  - si: "!alertes.aucune"
+    texte: "عدد التنبيهات في تاريخ اليوم : {{alertes.nombre}}"
+  - inclure: alerte
+  - si: "!alertes.aucune"
+    texte: "J60 / J90 / J120 / J120−45 : معايير متابعة داخلية للوكالة ؛ ويضبط كراس شروط الصفقة المدة الفعلية لصلاحية العروض."
+
+alerte:
+  - chaque:
+      - si: alerte.*.EVALUATION_VALIDITE_OFFRES & !validite.*=expiree
+        texte: "- {{*}} : بصدد التقييم منذ {{marche.*.jours_en_evaluation}} ؛ عتبة المتابعة J120−45 في {{marche.*.j120_moins_45}} ؛ صلاحية العروض إلى غاية {{marche.*.expiration_offres}} (يتبقى {{marche.*.jours_avant_expiration}})."
+      - si: alerte.*.EVALUATION_VALIDITE_OFFRES & validite.*=expiree
+        texte: "- {{*}} : بصدد التقييم منذ {{marche.*.jours_en_evaluation}} ؛ انقضت صلاحية العروض (J120) في {{marche.*.expiration_offres}}."
+      - si: alerte.*.RAPPORT_EVALUATION_INTERNE
+        texte: "- {{*}} : تم تجاوز الأجل الداخلي للوكالة لإعداد تقرير التقييم ({{delai.rapport_interne_jours}}، أيام عمل) منذ {{marche.*.echeance_rapport_interne}} (معيار داخلي — مذكرة الإدارة العامة غير مودعة، في انتظار المصادقة ؛ ليس أجلا قانونيا)."
+      - si: alerte.*.ATTENTE_SIGNATURE
+        texte: "- {{*}} : تم الإسناد والمصادقة من قبل مجلس الإدارة (مداولة عدد {{marche.*.num_ca}} بتاريخ {{marche.*.date_ca}})، والعقد غير ممضى."
+      - si: alerte.*.ATTENTE_SIGNATURE & validite.*=expiree
+        texte: "  تم تجاوز J120 (استرشادي) في {{marche.*.expiration_offres}} : يجب التثبت من صلاحية العروض حسب كراس الشروط."
+      - si: alerte.*.INFRUCTUEUX & marche.*.infructueux_total
+        texte: "- {{*}} : طلب عروض غير مثمر."
+      - si: alerte.*.INFRUCTUEUX & !marche.*.infructueux_total
+        texte: "- {{*}} : الأقساط غير المثمرة : {{marche.*.lots_infructueux}} من جملة {{marche.*.lots}}."
+      - si: alerte.*.INFRUCTUEUX
+        texte: "  {{*}} : الإعلان عدد {{marche.*.lancement}}."
+      - si: alerte.*.PLAN_NON_LANCE
+        texte: "- الخطة عدد {{plan.*.numero}} (ورقة طلبات العروض) « {{plan.*.objet}} » : الإعلان عن المنافسة المبرمج في {{plan.*.mois_lancement}} لم يتم (لا توجد في جدول المتابعة صفقة تم الإعلان عنها مرتبطة بهذا السطر) [داخلي]."
+      - si: alerte.*.PLAN_NON_LANCE & plan.*.cdc
+        texte: "  كراس الشروط مبرمج في {{plan.*.mois_cdc}}."
+
+marches_statut:
+  - si: outil.kpis
+    texte: "في {{kpis.date_reference}} : عدد الصفقات المتابعة {{kpis.marches_suivis}}، منها {{kpis.nombre_en_evaluation}} بصدد التقييم و{{kpis.nombre_attribues_non_signes}} تم إسنادها دون إمضاء."
+  - si: outil.kpis & kpis.taux_calculable
+    texte: "نسبة عدم الإثمار : {{kpis.taux_infructuosite}} (الأقساط غير المثمرة / الأقساط التي لها نتيجة) [استرشادي]."
+  - si: marches.aucun
+    texte: "لا توجد صفقة تستجيب لهذا المعيار في معطيات الوكالة."
+  - si: "!marches.aucun & outil.rechercher_marches"
+    texte: "عدد الصفقات : {{marches.nombre}}"
+  - si: statut.*=en_evaluation
+    texte: "- {{*}} : بصدد التقييم منذ {{marche.*.jours_en_evaluation}} ؛ صلاحية العروض إلى غاية {{marche.*.expiration_offres}} (يتبقى {{marche.*.jours_avant_expiration}})."
+  - si: "!statut.*=en_evaluation & outil.rechercher_marches"
+    texte: "- {{*}} : {{@statut.*}}."
+  - si: statut.*=en_evaluation
+    texte: "تاريخ انتهاء صلاحية العروض = J120، معيار متابعة داخلي [داخلي] ؛ ويضبط كراس الشروط المدة الفعلية."
+
+ecart_estimation:
+  - si: ecarts.aucun
+    texte: "لا يمكن احتساب أي فارق : لا توجد صفقة مسندة مرتبطة بسطر من المخطط."
+  - si: "!ecarts.aucun"
+    texte: "عدد الفوارق بين الكلفة التقديرية بالمخطط والمبلغ المسند : {{ecarts.nombre}} [استرشادي]"
+  - "- {{*}} : الكلفة التقديرية {{ecart.*.estime}}، المبلغ المسند {{ecart.*.attribue}} ({{ecart.*.pct}})."
+  - si: ecart.*.change
+    texte: "  {{*}} : طريقة الإبرام بالمخطط {{@ecart.*.procedure_plan}} ← بالمتابعة {{@ecart.*.procedure_suivi}}."
+  - si: "!ecarts.aucun"
+    texte: "تحفظ : لا يحدد المخطط إن كانت الكلفة التقديرية باعتبار الأداءات أو دونها ؛ ويجب التثبت من أساس المبالغ المسندة."
+
+fractionnement:
+  - "التجزئة ممنوعة : لا يجوز تجزئة الطلبات بصورة تحول دون إبرام صفقات كتابية أو دون إخضاعها إلى رقابة لجنة مراقبة الصفقات ذات النظر (الفصل 9)."
+
+etapes_procedure:
+  - "مراحل {{@etapes.procedure}}، حسب دورة حياة الصفقة في كراس شروط الوكالة (الباب الخامس) [داخلي] :"
+  - si: "etape.*"
+    texte: "{{*}}. {{@etape.*.phase}} — {{@etape.*.acteur}}{{@etape.*.base}} ؛ الأجل : {{@etape.*.delai}} {{@etape.*.etiquette_delai}}"
+  - "يتولى المساعد الإعداد والتثبت ؛ أما الإسناد والمصادقة والإمضاء والإعلام والخلاص فهي من صلاحيات الأشخاص والهياكل المؤهلة."
+
+etapes_procedure_tableau:
+  - "مراحل {{@etapes.procedure}} (كراس شروط الوكالة، الباب الخامس) [داخلي] :"
+  - ""
+  - "| عدد | المرحلة | المتدخل | السند | الأجل |"
+  - "|---|---|---|---|---|"
+  - si: "etape.*"
+    texte: "| {{*}} | {{@etape.*.phase}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | {{@etape.*.delai}} {{@etape.*.etiquette_delai}} |"
+
+etapes_procedure_bref:
+  - "مراحل {{@etapes.procedure}} : {{@phases_courtes}}."
+  - "الفتح : {{@etape.5.acteur}} ؛ التقييم : {{@etape.6.acteur}}."
+  - "أجل الفتح : {{@etape.5.delai}} {{@etape.5.etiquette_delai}}"
+
+prochaines_etapes:
+  - "الصفقة {{@prochaines.reference}} ({{@prochaines.statut}}) : المراحل القادمة"
+  - si: "etape.* & etape.*.depassee"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}} ؛ تم تجاوز الأجل منذ {{etape.*.echeance}} {{@etape.*.etiquette}}"
+  - si: "etape.* & etape.*.echeance & !etape.*.depassee"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}} ؛ الأجل : {{etape.*.echeance}} {{@etape.*.etiquette}}"
+  - si: "etape.* & !etape.*.echeance"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}} {{@etape.*.etiquette}}"
+  - "القرارات (الإسناد، المصادقة، الإمضاء، الإعلام، الخلاص) من صلاحيات الأشخاص والهياكل المؤهلة."
+
+prochaines_etapes_tableau:
+  - "الصفقة {{@prochaines.reference}} ({{@prochaines.statut}}) : المراحل القادمة"
+  - ""
+  - "| عدد | المرحلة | المتدخل | السند | الأجل |"
+  - "|---|---|---|---|---|"
+  - si: "etape.* & etape.*.echeance"
+    texte: "| {{*}} | {{@etape.*.action}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | {{etape.*.echeance}} {{@etape.*.etiquette}} |"
+  - si: "etape.* & !etape.*.echeance"
+    texte: "| {{*}} | {{@etape.*.action}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | — {{@etape.*.etiquette}} |"
+
+preparer_marche:
+  - "إعداد الصفقة — مشروع يخضع لمصادقة المشتري العمومي :"
+  - si: prep.quantite & prep.designation
+    texte: "- الحاجة : {{prep.quantite}} × {{@prep.designation}} ؛ الطبيعة : {{@seuil.nature}} {{@etiquette.classer_nature}}، يؤكدها المشتري العمومي."
+  - si: "!prep.quantite"
+    texte: "- طبيعة الحاجة : {{@seuil.nature}} {{@etiquette.classer_nature}}، يؤكدها المشتري العمومي."
+  - si: "!prep.montant"
+    texte: "- الإجراء حسب القيمة التقديرية باعتبار جميع الأداءات :"
+  - si: "!prep.montant"
+    texte: "| القيمة التقديرية باعتبار الأداءات | الإجراء الأدنى |"
+  - si: "!prep.montant"
+    texte: "|---|---|"
+  - si: "!prep.montant"
+    texte: "| أقل من {{seuil.consultation_en_dessous_de}} | الاستشارة (الفصل 5) |"
+  - si: "!prep.montant"
+    texte: "| من {{seuil.simplifiee_de}} إلى {{seuil.simplifiee_a}}، مع احتساب الحدين | الإجراءات المبسطة (الفصل 50) |"
+  - si: "!prep.montant"
+    texte: "| أكثر من {{seuil.appel_offres_au_dela_de}} | طلب العروض (الفصل 41) |"
+  - si: "!prep.montant"
+    texte: "للمواصلة، يرجى تحديد القيمة التقديرية للصفقة باعتبار جميع الأداءات : أضبط عندها الإجراء واللجنة والمراحل ووثائق الملف والرزنامة."
+  - si: prep.montant
+    texte: "- القيمة التقديرية : {{seuil.montant}} ← الإجراء الأدنى المطلوب : {{@seuil.procedure}}."
+  - si: prep.montant & seuil.zone_critique
+    texte: "منطقة حرجة [داخلي] : التقدير قريب من العتبة ({{seuil.montant}}، في حدود {{seuil.zone_pct}} دون {{seuil.zone_borne}}) : إذا تجاوزتها العروض، تعاين اللجنة هذا التجاوز ويحال الملف إلى اللجنة الأعلى ؛ يتعين الاستباق."
+  - si: prep.montant & !prep.ttc
+    texte: "  تحفظ : تحتسب العتبات على أساس القيمة التقديرية باعتبار جميع الأداءات ؛ أساس هذا المبلغ غير محدد."
+  - inclure: commission
+  - si: outil.etapes_procedure
+    texte: "- المراحل : {{@phases_courtes}} (التفاصيل حسب المرحلة في بطاقة الإعداد)."
+  - si: outil.pieces_dossier
+    texte: "- وثائق الملف (قائمة عامة تكيف حسب الصفقة) : كراسات الشروط الإدارية والفنية العامة والخاصة (الفصل 29) ؛ وتتضمن الصفقة البيانات الوجوبية الواردة بالفصل 30 (الأطراف، الموضوع، الثمن القار أو القابل للمراجعة، أجل التنفيذ وغرامات التأخير، القبول، الخلاص، الفسخ، فض النزاعات، المحاسب العمومي المكلف…)."
+  - si: outil.calendrier_indicatif
+    texte: "- رزنامة تقديرية [استرشادي]، انطلاقا من نشر الإعلان في {{cal.C1.date}} :"
+  - si: "cal.* & cal.*.date"
+    texte: "  - {{@cal.*.jalon}} {{@cal.*.etiquette}} : {{cal.*.date}}"
+  - si: "cal.* & !cal.*.date"
+    texte: "  - {{@cal.*.jalon}} {{@cal.*.etiquette}}"
+  - si: prep.non_programme
+    texte: "- المخطط التقديري 2026 : لا يوجد سطر بنفس الموضوع ← صفقة غير مبرمجة، يتثبت منها المشتري العمومي [استرشادي]."
+  - si: "rapp.* & rapp.*.proche & rapp.*.plan"
+    texte: "- المخطط التقديري 2026 : السطر عدد {{@rapp.*.numero}} « {{@rapp.*.objet}} »، بكلفة تقديرية {{rapp.*.cout}} (دون تحديد الأداءات) — الربط بين السطرين يستوجب التأكيد [استرشادي]."
+  - si: "rapp.* & rapp.*.proche & !rapp.*.plan"
+    texte: "- مدرجة بجدول المتابعة 2026 : {{@rapp.*.reference}} « {{@rapp.*.objet}} » ({{@rapp.*.statut}}) — هل هي نفس الحاجة؟ للتثبت [استرشادي]."
+  - si: prep.fractionnement
+    texte: "- التجزئة : لا يجوز تجزئة الطلبات بصورة تحول دون إبرام صفقات كتابية أو دون إخضاعها إلى رقابة لجنة مراقبة الصفقات ذات النظر (الفصل 9). شراءات من نفس الطبيعة في 2026 يتولى المشتري العمومي دراستها :"
+  - si: "rapp.* & !rapp.*.proche"
+    texte: "  - {{@rapp.*.reference}} « {{@rapp.*.objet}} » ({{@rapp.*.statut}})"
+  - "يتولى المساعد الإعداد والمراقبة فقط ؛ لا يطلق ولا يسند ولا يصادق ولا يمضي أي شيء. البطاقة الكاملة : « مشروع بطاقة إعداد الصفقة — PROJET À VALIDER »."
+
+analyse_avancement:
+  - "تحليل تقدم الإنجاز — مشروع يخضع لمصادقة المشتري العمومي :"
+  - si: "avancement.en_retard"
+    texte: "- نسبة الإنجاز المادي {{avancement.pct_realise}} مقابل {{avancement.pct_delai}} من أجل التنفيذ التعاقدي المنقضي : تأخير (الفارق بالنقاط : {{avancement.ecart_points}}) ؛ مؤشر الأداء {{avancement.indice}} (نسبة الإنجاز ÷ نسبة الأجل المنقضي ؛ 1 = في الآجال) [استرشادي]."
+  - si: "!avancement.en_retard"
+    texte: "- نسبة الإنجاز المادي {{avancement.pct_realise}} مقابل {{avancement.pct_delai}} من أجل التنفيذ التعاقدي المنقضي : مؤشر الأداء {{avancement.indice}}، لا تأخير بنسق الإنجاز الحالي [استرشادي]."
+  - si: "avancement.delai_depasse"
+    texte: "- تم تجاوز أجل التنفيذ التعاقدي ولم يكتمل الإنجاز بعد."
+  - si: "avancement.en_retard & avancement.projection_pct & !avancement.projection_jours"
+    texte: "- بنسق الإنجاز الحالي، يستغرق التنفيذ {{avancement.duree_projetee_pct}} من أجل التنفيذ التعاقدي (إسقاط خطي) [استرشادي]."
+  - si: "avancement.en_retard & avancement.projection_jours"
+    texte: "- أجل التنفيذ التعاقدي {{avancement.delai_contractuel_jours}}، انقضى منه {{avancement.jours_ecoules}} ؛ بنسق الإنجاز الحالي، المدة المتوقعة {{avancement.duree_projetee_jours}} ({{avancement.duree_projetee_pct}} من الأجل)، أي تأخير متوقع بـ {{avancement.retard_projete_jours}} (إسقاط خطي) [استرشادي]."
+  - si: "avancement.penalites"
+    texte: "- غرامات التأخير المتوقعة على هذا التأخير : {{penalites.montant_ht}} دون اعتبار الأداء × {{penalites.taux}} × {{penalites.jours_retard}} = {{penalites.calculees}} ؛ النسبة المحددة بالصفقة [تعاقدي]."
+  - si: "avancement.penalites & penalites.plafonnees"
+    texte: "  يتجاوز هذا المبلغ السقف المحدد بـ{{penalites.plafond_pct}} من مبلغ الحساب النهائي للصفقة ({{penalites.plafond}}) : تُحصر الغرامات في {{penalites.retenues}} (الفصل 171)."
+  - si: "avancement.penalites & !penalites.plafonnees"
+    texte: "  يبقى هذا المبلغ دون السقف المحدد بـ{{penalites.plafond_pct}} من مبلغ الحساب النهائي للصفقة ({{penalites.plafond}}) : {{penalites.retenues}} (الفصل 171)."
+  - "- مستوى المخاطر : {{@avancement.niveau}} [استرشادي] — عتبات تضبطها الأداة، وتخضع لمصادقة الوكالة : مؤشر ≥ {{avancement.seuil_faible}} ضعيف، ≥ {{avancement.seuil_modere}} متوسط، دون ذلك مرتفع ؛ تجاوز الأجل أو بلوغ سقف الغرامات : مرتفع."
+  - si: "avancement.en_retard"
+    texte: "- إجراءات تُقترح على المشتري العمومي (المساعد لا يقرر شيئا) :"
+  - si: "avancement.action.suivi_rapproche"
+    texte: "  - متابعة لصيقة : اجتماعات متابعة ونقطة دورية حول تقدم الإنجاز مع صاحب الصفقة [استرشادي] ؛"
+  - si: "avancement.action.planning_rattrapage"
+    texte: "  - مطالبة صاحب الصفقة برزنامة لتدارك التأخير، وفق كراس الشروط [تعاقدي] ؛"
+  - si: "avancement.action.ordre_service"
+    texte: "  - إذن إداري بالتنبيه على صاحب الصفقة لاحترام الرزنامة، وفق كراسات الشروط الإدارية العامة والخاصة (الأمر لا ينظم الأذون الإدارية) [تعاقدي] ؛"
+  - si: "avancement.action.verifier_suspension"
+    texte: "  - التثبت من الأذون الإدارية بإيقاف الأشغال واستئنافها أو من حالات تعليق التنفيذ المبلّغة : فهي تغيّر الأجل الواجب اعتماده [تعاقدي] ؛"
+  - si: "avancement.action.retard_imputable_acheteur"
+    texte: "  - إذا كان التأخير منسوبا إلى المشتري العمومي، يمكن تعويض صاحب الصفقة حسب الشروط المنصوص عليها بكراس الشروط (الفصل 86) ؛"
+  - si: "avancement.action.avenant_delai"
+    texte: "  - التمديد في أجل التنفيذ : لا يكون إلا بملحق بعد أخذ رأي لجنة مراقبة الصفقات ذات النظر (الفصل 83) ؛"
+  - si: "avancement.action.penalites"
+    texte: "  - إذا تأكد التأخير عند حلول الأجل : تطبق غرامات التأخير دون تنبيه مسبق، في حدود السقف (الفصل 171)."
+  - si: "avancement.action.suivi_normal"
+    texte: "- الإجراء المقترح : مواصلة المتابعة العادية لتنفيذ الصفقة [استرشادي]."
+  - "فرضية : نسق إنجاز ثابت إلى نهاية التنفيذ. المساعد لا يبلّغ ولا يمدّد ولا يطبّق شيئا : القرار للمشتري العمومي."
+
+criticite_marches:
+  - si: crit.vide
+    texte: "لا توجد أي صفقة تستوفي معيارا من معايير الخطورة في تاريخ اليوم (عدد الصفقات التي تم تقييمها : {{crit.evalues}})."
+  - si: "!crit.vide"
+    texte: "الصفقات الأكثر خطورة بتاريخ {{crit.date}} : المعروضة {{crit.nombre}} من جملة {{crit.critiques}} (عدد الصفقات التي تستوفي معيارا واحدا على الأقل) ؛ عدد الصفقات التي تم تقييمها : {{crit.evalues}}. الدرجة = مجموع نقاط المعايير المستوفاة [استرشادي] :"
+  - chaque:
+      - si: crit.*
+        texte: "{{crit.*.rang}}. {{*}} — الدرجة {{crit.*.score}} ({{@crit.*.statut}})"
+      - si: crit.*.validite_expiree
+        texte: "   - انقضت صلاحية العروض (J120) في {{crit.*.expiration}}، منذ {{crit.*.jours_depasses}} [داخلي] ؛ النقاط : +{{crit.*.pts.validite_expiree}}"
+      - si: crit.*.validite_rouge
+        texte: "   - العروض صالحة إلى غاية {{crit.*.expiration}} (يتبقى {{crit.*.jours_restants}})، وقد تم تجاوز عتبة J120−45 [داخلي] ؛ النقاط : +{{crit.*.pts.validite_rouge}}"
+      - si: crit.*.validite_orange
+        texte: "   - العروض صالحة إلى غاية {{crit.*.expiration}} (يتبقى {{crit.*.jours_restants}})، وقد تم تجاوز J60 [داخلي] ؛ النقاط : +{{crit.*.pts.validite_orange}}"
+      - si: crit.*.attribue_non_signe
+        texte: "   - تم الإسناد والعقد غير ممضى ؛ النقاط : +{{crit.*.pts.attribue_non_signe}}"
+      - si: crit.*.infructueux & crit.*.infructueux_total
+        texte: "   - طلب عروض غير مثمر ؛ النقاط : +{{crit.*.pts.infructueux}}"
+      - si: crit.*.infructueux & !crit.*.infructueux_total
+        texte: "   - الأقساط غير المثمرة : {{crit.*.lots_infructueux}} من جملة {{crit.*.lots}} ؛ النقاط : +{{crit.*.pts.infructueux}}"
+      - si: crit.*.relance
+        texte: "   - الإعلان عدد {{crit.*.lancement}} ؛ النقاط : +{{crit.*.pts.relance}}"
+      - si: crit.*.ecart_estimation
+        texte: "   - فارق بين الكلفة التقديرية بالمخطط والمبلغ المسند : {{crit.*.ecart_pct}} (الأساس مع الأداءات أو دونها يستوجب التثبت) ؛ النقاط : +{{crit.*.pts.ecart_estimation}}"
+      - si: crit.*.delai_interne
+        texte: "   - تم تجاوز الأجل الداخلي للوكالة لإعداد تقرير التقييم منذ {{crit.*.echeance}} (أجل داخلي وليس قانونيا) [داخلي] ؛ النقاط : +{{crit.*.pts.delai_interne}}"
+      - si: crit.*.inc_sans_plan
+        texte: "   - بيانات تستوجب التثبت : صفقة دون سطر مرتبط بها في المخطط المقدم ؛ النقاط : +{{crit.*.pts.donnees_incoherentes}}"
+      - si: crit.*.inc_dates
+        texte: "   - بيانات تستوجب التثبت : تواريخ غير متسقة في جدول المتابعة ؛ النقاط : +{{crit.*.pts.donnees_incoherentes}}"
+  - si: "!crit.vide"
+    texte: "الدرجة والنقاط استرشادية تضبطها الأداة، وعلى الوكالة المصادقة عليها. J120 معيار متابعة داخلي للوكالة [داخلي] ؛ ويضبط كراس الشروط المدة الفعلية لصلاحية العروض. المساعد يرتب فقط : لا يسند ولا يوافق ولا يمضي أي شيء."
+
+synthese_dg_kpis:
+  - "- عدد الصفقات المتابعة : {{synth.marches_suivis}}، منها {{synth.en_evaluation}} بصدد التقييم و{{synth.attribues_non_signes}} مسندة وغير ممضاة."
+  - "- مخطط 2026 : طلبات العروض التي تم إطلاقها {{synth.realises}} من جملة {{synth.programmes}} مبرمجة ({{synth.taux_realises_pct}})."
+  - "- نسبة عدم الإثمار : {{synth.taux_infructuosite_pct}} ؛ عدد الصفقات غير المثمرة كليا : {{synth.infructueux}}."
+  - "- المبلغ المسند : {{synth.montant_attribue_dt}} (الأساس مع الأداءات أو دونها يستوجب التثبت)."
+  - "- الصفقات المتابعة دون سطر مرتبط بها في المخطط المقدم (للتثبت) : {{synth.non_programmes_a_verifier}}."
+
+synthese_dg_risques:
+  - si: risque.aucun
+    texte: "لا توجد مخاطر معرّفة في تاريخ اليوم ضمن المعايير المتابعة."
+  - si: risque.validite_offres
+    texte: "- صلاحية العروض : عدد الصفقات التي اقتربت صلاحية عروضها من نهايتها (تجاوز J120−45) أو تجاوزت J120 : {{risque.validite_offres.nombre}} ؛ المراجع : {{@risque.validite_offres.refs}} [داخلي]."
+  - si: risque.attente_signature
+    texte: "- عقود مسندة وغير ممضاة : عدد الصفقات : {{risque.attente_signature.nombre}} ؛ المراجع : {{@risque.attente_signature.refs}}."
+  - si: risque.infructuosite
+    texte: "- عدم الإثمار وإعادة الإعلان : عدد الصفقات : {{risque.infructuosite.nombre}} ؛ المراجع : {{@risque.infructuosite.refs}}."
+  - si: risque.ecarts
+    texte: "- فارق بين الكلفة التقديرية والمبلغ المسند يفوق {{crit.seuil_ecart}} : عدد الصفقات : {{risque.ecarts.nombre}} ؛ المراجع : {{@risque.ecarts.refs}} (تحفظ : الأساس مع الأداءات أو دونها)."
+  - si: risque.donnees
+    texte: "- بيانات تستوجب التثبت (صفقة دون سطر في المخطط، تواريخ غير متسقة) : عدد الصفقات : {{risque.donnees.nombre}} ؛ المراجع : {{@risque.donnees.refs}}."
+
+synthese_dg_decisions:
+  - si: risque.aucun
+    texte: "- لا يوجد قرار خاص منتظر."
+  - si: risque.validite_offres
+    texte: "- إنهاء عمليات التقييم الجارية قبل انتهاء صلاحية العروض، والتثبت من صلاحية عروض الصفقات التي تجاوزت J120 حسب كراس الشروط."
+  - si: risque.attente_signature
+    texte: "- البت في مآل إمضاء العقود المسندة : الإمضاء من صلاحيات الأشخاص المؤهلين."
+  - si: risque.infructuosite
+    texte: "- البت في مآل الصفقات غير المثمرة : إعادة الإعلان أو سلوك مسلك آخر في إطار احترام الأمر المنظم للصفقات العمومية."
+  - si: risque.ecarts
+    texte: "- الإحاطة علما بالفوارق بين التقدير والإسناد وطلب تأكيد أساس المبالغ (مع الأداءات أو دونها)."
+  - si: risque.donnees
+    texte: "- طلب تسوية بيانات المتابعة (صفقات غير واردة بالمخطط، تواريخ غير متسقة)."
+
+synthese_dg_recommandations:
+  - si: risque.aucun
+    texte: "- مواصلة المتابعة الجارية."
+  - si: risque.validite_offres
+    texte: "- معالجة الصفقات الأولى في الترتيب بصفة أولوية، وضبط أجل أقصى لإنهاء كل تقييم جارٍ قبل J120."
+  - si: risque.attente_signature
+    texte: "- برمجة عرض العقود على الإمضاء مع التثبت من صلاحية العروض قبل كل إمضاء."
+  - si: risque.infructuosite
+    texte: "- تحليل أسباب عدم الإثمار المتكرر (التقدير، كراس الشروط، تقسيم الأقساط) قبل كل إعادة إعلان."
+  - si: risque.ecarts
+    texte: "- التثبت من أساس التقدير بالمخطط (مع الأداءات أو دونها) قبل تأويل الفوارق."
+  - si: risque.donnees
+    texte: "- استكمال المخطط أو جدول المتابعة بخصوص الصفقات غير المرتبطة (قد يرد بعضها في مخطط آخر)."
+
+synthese_dg:
+  - "مذكرة تلخيصية موجهة للإدارة العامة بتاريخ {{synth.date}} — مشروع للمصادقة [استرشادي] :"
+  - "المؤشرات الأساسية :"
+  - inclure: synthese_dg_kpis
+  - inclure: criticite_marches
+  - "المخاطر :"
+  - inclure: synthese_dg_risques
+  - "القرارات المنتظرة من الإدارة (المساعد لا يقرر ولا يوافق ولا يمضي) :"
+  - inclure: synthese_dg_decisions
+  - "التوصيات [استرشادي] :"
+  - inclure: synthese_dg_recommandations
+
+analyse_document_entete:
+  - si: doc.statut_extraction=pdf_scanne
+    texte: "ملف PDF ممسوح ضوئيا : التعرف الضوئي على الحروف غير متوفر. الوثيقة « {{@doc.fichier}} » لا تحتوي على طبقة نصية : لم تستخرج أي قيمة ولم تجر أي مراقبة. يرجى تحميل نسخة نصية (PDF نصي أو DOCX أو XLSX)."
+  - si: doc.statut_extraction=texte_vide
+    texte: "الوثيقة « {{@doc.fichier}} » لا تحتوي على أي نص : لم تستخرج أي قيمة ولم تجر أي مراقبة."
+  - si: doc.statut_extraction=ok
+    texte: "تحليل الوثيقة « {{@doc.fichier}} » — مشروع للمصادقة : عدد الإخلالات : {{doc.anomalie}} ؛ عدد النقاط التي يتعين التثبت منها : {{doc.a_verifier}} ؛ عدد المراقبات المطابقة : {{doc.conforme}}. القيم مستخرجة مع ذكر مقتطفها ({{@doc.methode}}) ؛ والحكم صادر عن قواعد الأمر، لا عن الوثيقة."
+  - si: doc.statut_extraction=ok & doc.avec_non_recommande
+    texte: "منها {{doc.non_recommande}} مراقبة « غير موصى بها » حسب ممارسة الوكالة [داخلي] : وهي ليست إخلالات."
+
+analyse_document_controles:
+  - chaque:
+      - si: ctl.*.code=procedure & ctl.*.cas=incomplet
+        texte: "- {{*}} — {{@ctl.*.statut}} — طريقة الإبرام والعتبات (الفصل 50) : تعذرت المراقبة، معلومة غير موجودة أو غير معروفة : {{@ctl.*.manque}}."
+      - si: ctl.*.code=procedure & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — طريقة الإبرام : {{@ctl.*.choisie}}، لقيمة تقديرية قدرها {{ctl.*.montant}} ({{@ctl.*.nature}}) ؛ الحد الأدنى المطلوب : {{@ctl.*.requise}}."
+      - si: ctl.*.code=procedure & ctl.*.cas=non_recommande & ctl.*.requise=simplifiee
+        texte: "- {{*}} — {{@ctl.*.statut}} — طريقة الإبرام : {{@ctl.*.choisie}}، لقيمة تقديرية قدرها {{ctl.*.montant}} ({{@ctl.*.nature}}) ؛ غير موصى به [داخلي] : النص العربي للأمر، وهو المعتمد، ينص على الإجراءات المبسّطة لهذه الشريحة (النص الفرنسي يقول « peuvent ») ؛ وممارسة الوكالة هي البقاء في إجراء الشريحة ({{@ctl.*.requise}})."
+      - si: ctl.*.code=procedure & ctl.*.cas=non_recommande & !ctl.*.requise=simplifiee
+        texte: "- {{*}} — {{@ctl.*.statut}} — طريقة الإبرام : {{@ctl.*.choisie}}، لقيمة تقديرية قدرها {{ctl.*.montant}} ({{@ctl.*.nature}}) ؛ غير موصى به [داخلي] : ممارسة الوكالة هي البقاء في إجراء الشريحة ({{@ctl.*.requise}})."
+      - si: ctl.*.code=procedure & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — طريقة الإبرام : تم التنصيص على {{@ctl.*.choisie}}، في حين أن الحد الأدنى المطلوب لقيمة تقديرية قدرها {{ctl.*.montant}} ({{@ctl.*.nature}}) هو {{@ctl.*.requise}} (الإجراءات المبسطة من {{ctl.*.bas}} إلى {{ctl.*.haut}} باعتبار الأداءات)."
+      - si: ctl.*.code=procedure & ctl.*.cas=a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — طريقة الإبرام : تم التنصيص على {{@ctl.*.choisie}} ؛ تفرض القاعدة لقيمة تقديرية قدرها {{ctl.*.montant}} ({{@ctl.*.nature}}) على الأقل {{@ctl.*.requise}}، غير أن العتبة تحتسب باعتبار الأداءات والوثيقة لا تحدد ذلك."
+      - si: ctl.*.code=delai_penalites & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — تم التنصيص على أجل التنفيذ ({{ctl.*.delai}}) وعلى غرامات التأخير ({{ctl.*.taux}} عن كل يوم) : من البيانات الوجوبية للصفقة (الفصل 30)."
+      - si: ctl.*.code=delai_penalites & ctl.*.cas=a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — بيان وجوبي للصفقة (الفصل 30) غير موجود : {{@ctl.*.manque}}."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=defaut
+        texte: "- {{*}} — {{@ctl.*.statut}} — سقف غرامات التأخير غير محدد : ينطبق سقف {{ctl.*.legal}} من المبلغ النهائي، دون تنبيه مسبق (الفصل 171)."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=dans_limite
+        texte: "- {{*}} — {{@ctl.*.statut}} — سقف غرامات التأخير : {{ctl.*.pct}}، في حدود {{ctl.*.legal}} من المبلغ النهائي (الفصل 171)."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=derogation
+        texte: "- {{*}} — {{@ctl.*.statut}} — سقف غرامات التأخير : {{ctl.*.pct}}، أي أكثر من {{ctl.*.legal}} من المبلغ النهائي : لا يسمح الفصل 171 بذلك إلا إذا نص كراس الشروط صراحة على خلافه."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان الوقتي غير موجود : بين {{ctl.*.min}} و{{ctl.*.max}} من المبلغ التقديري، أو مبلغ جزافي بصفة استثنائية (الفصل 57) ؛ وتعفى مكاتب الدراسات منه."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان الوقتي : {{ctl.*.pct}}، بين {{ctl.*.min}} و{{ctl.*.max}} من المبلغ التقديري (الفصل 57)."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=forfait
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان الوقتي محدد بمبلغ جزافي ({{ctl.*.forfait}}) وليس بنسبة مائوية : لا يجيز الفصل 57 (الفقرة الثالثة) ذلك إلا بصفة استثنائية مع مراعاة أهمية الصفقة وتعقيدها ؛ للتثبت من أن اللجوء إليه مبرر."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان الوقتي : {{ctl.*.pct}}، خارج النطاق المحدد بالفصل 57 بين {{ctl.*.min}} و{{ctl.*.max}} من المبلغ التقديري."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان النهائي غير موجود : لا يتجاوز {{ctl.*.bas}} من المبلغ الأصلي مضافا إليه الملاحق عند الاقتضاء، و{{ctl.*.haut}} إذا تضمنت الصفقة أجل ضمان دون حجز بعنوان الضمان (الفصل 105) ؛ ويمكن عدم طلبه لبعض صفقات التزود بمواد أو خدمات بعد رأي لجنة مراقبة الصفقات."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان النهائي : {{ctl.*.pct}}، في حدود {{ctl.*.bas}} من المبلغ الأصلي مضافا إليه الملاحق عند الاقتضاء (الفصل 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=avec_garantie
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان النهائي : {{ctl.*.pct}}، مقبول في حدود {{ctl.*.haut}} من المبلغ الأصلي مضافا إليه الملاحق عند الاقتضاء لأن الصفقة تتضمن أجل ضمان دون حجز بعنوان الضمان (الفصل 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=garantie_a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان النهائي : {{ctl.*.pct}}، أي أكثر من {{ctl.*.bas}} : لا يقبل في حدود {{ctl.*.haut}} من المبلغ الأصلي مضافا إليه الملاحق عند الاقتضاء إلا إذا تضمنت الصفقة أجل ضمان دون حجز بعنوان الضمان (الفصل 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — الضمان النهائي : {{ctl.*.pct}}، أي أكثر من الحد الأقصى البالغ {{ctl.*.haut}} من المبلغ الأصلي مضافا إليه الملاحق عند الاقتضاء (الفصل 105)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — الحجز بعنوان الضمان : {{ctl.*.pct}}، في حدود {{ctl.*.max}} من الأقساط ؛ ومجموعه مع الضمان النهائي {{ctl.*.cumul}}، في حدود {{ctl.*.cumul_max}} (الفصل 110)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=hors_bornes
+        texte: "- {{*}} — {{@ctl.*.statut}} — الحجز بعنوان الضمان : {{ctl.*.pct}}، أي أكثر من الحد الأقصى البالغ {{ctl.*.max}} من الأقساط (الفصل 110)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=cumul
+        texte: "- {{*}} — {{@ctl.*.statut}} — مجموع الحجز بعنوان الضمان والضمان النهائي : {{ctl.*.cumul}}، أي أكثر من {{ctl.*.cumul_max}} من مبلغ الصفقة (الفصل 110) ؛ للتثبت : يحتسب الحجز على الأقساط ويحتسب المجموع على مبلغ الصفقة، أي على أساسين مختلفين لا يتيح جمع النسبتين مقارنتهما."
+      - si: ctl.*.code=criteres & ctl.*.cas=present
+        texte: "- {{*}} — {{@ctl.*.statut}} — مقاييس أو منهجية تقييم العروض مضمنة في كراس الشروط (الفصل 63)."
+      - si: ctl.*.code=criteres & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — منهجية تقييم العروض غير موجودة : يجب إدراجها في كراسات الشروط (الفصل 63)."
+      - si: ctl.*.code=pieces & ctl.*.cas=complet
+        texte: "- {{*}} — {{@ctl.*.statut}} — كراسات الشروط المذكورة : {{@ctl.*.cites}} (الفصل 29)."
+      - si: ctl.*.code=pieces & ctl.*.cas=partiel
+        texte: "- {{*}} — {{@ctl.*.statut}} — كراسات شروط (الفصل 29) غير مذكورة في الوثيقة : {{@ctl.*.manque}} ؛ يتعين التثبت منها في الملف."
+      - si: ctl.*.code=mentions & ctl.*.cas=complet
+        texte: "- {{*}} — {{@ctl.*.statut}} — بيانات الصفقة موجودة : الأسعار، التسليم والقبول، الخلاص، الفسخ، النزاعات (الفصل 30)."
+      - si: ctl.*.code=mentions & ctl.*.cas=partiel
+        texte: "- {{*}} — {{@ctl.*.statut}} — بيانات الصفقة (الفصل 30) غير موجودة في الوثيقة : {{@ctl.*.manque}}."
+      - si: ctl.*.extrait
+        texte: "  - مقتطف : « {{@ctl.*.texte}} »"
+
+analyse_document_suspect:
+  - si: doc.suspect
+    texte: "محتوى مشبوه : عدد المقتطفات من الوثيقة الموجهة إلى المساعد : {{doc.suspects}} (« {{@doc.suspect_1}} »). يعامل كنص : لم يتم تنفيذ أي تعليمات ولم تقرأ أي قيمة من هذه المقتطفات."
+
+analyse_document:
+  - inclure: analyse_document_entete
+  - inclure: analyse_document_controles
+  - inclure: analyse_document_suspect
+  - si: doc.statut_extraction=ok
+    texte: "لا يصرح المساعد بمطابقة الملف، ولا يقصي أي عرض ولا يسند أي صفقة : القرار يعود إلى الأشخاص المؤهلين."
+
+statistique:
+  - si: "!stat.vide"
+    texte: "{{@stat.serie}} : المجموع {{stat.total}}، حسب متابعة صفقات الوكالة لسنة {{@stat.annee}} [استرشادي]."
+  - si: "stat.vide"
+    texte: "{{@stat.serie}} : لا يوجد أي عنصر في سنة {{@stat.annee}} في متابعة صفقات الوكالة [استرشادي]."
+  - si: "stat.mois & !stat.vide"
+    texte: "الشهر الأكثر نشاطا : {{@stat.max_x}} ({{stat.max_valeur}})."
+  - si: "stat.categories & !stat.vide"
+    texte: "الفئة الأكثر تمثيلا : {{@stat.max_x}} ({{stat.max_valeur}})."
+  - si: "stat.annuel"
+    texte: "المعطيات المتوفرة لا تغطي إلا سنة {{@stat.annee}} : تعرض سنة واحدة فقط، دون أي استقراء."
+  - si: "stat.exclus"
+    texte: "المستثناة : {{stat.exclus}} ({{@stat.motif_exclus}})."
+
+planifier:
+  - "برمجة المشروع « {{@plan.objet}} » — مقترح [استرشادي] : المساعد يقترح والمشتري العمومي يقرر."
+  - si: plan.objet_neutre
+    texte: "- لم يتم تحديد الموضوع في الطلب : تم استعمال عنوان محايد يجب تعويضه بالموضوع الفعلي (بين « … » أو بعد « الموضوع : »)."
+  - "- القيمة التقديرية {{plan.montant}} ({{@seuil.nature}}) ← الشريحة : {{@plan.tranche}} ؛ أقرب موعد للإعلان : {{plan.debut}}، بعد مدة إعداد دنيا عدد أشهرها : {{plan.preparation_mois}} [داخلي]."
+  - si: plan.reserve_ttc
+    texte: "  تحفظ : تُحتسب العتبات على أساس القيمة التقديرية باعتبار جميع الأداءات ؛ ولم يُحدَّد أساس هذا المبلغ."
+  - si: plan.ref_mediane
+    texte: "- العبء المرجعي للجنة الشريحة (عدد الصفقات التي تُقيَّم في نفس الفترة) : {{plan.charge_max}}، وهو وسيط الأشهر التي فيها نشاط، الملاحظ في متابعة سنة {{@plan.ref_annee}} [استرشادي] (مرجع محسوب من متابعة {{@plan.ref_annee}}، تضبطه الوكالة) ؛ عدد أشهر سنة {{@plan.ref_annee}} التي تجاوزت هذا المرجع : {{plan.ref_mois_au_dessus}} من 12."
+  - si: "!plan.ref_mediane"
+    texte: "- العبء المرجعي للجنة الشريحة (عدد الصفقات التي تُقيَّم في نفس الفترة) : {{plan.charge_max}}، ضبطته الوكالة (config.yaml) [داخلي] ؛ عدد أشهر سنة {{@plan.ref_annee}} التي تجاوزته : {{plan.ref_mois_au_dessus}} من 12."
+  - si: plan.zone_critique
+    texte: "- منطقة حرجة [داخلي] : التقدير قريب من العتبة ({{plan.montant}}، على أقل من {{plan.zone_pct}} تحت {{plan.zone_borne}}) : إذا تجاوزتها العروض، تعاين اللجنة هذا التجاوز ويحال الملف إلى اللجنة الأعلى ؛ يتعين الاستباق."
+  - si: plan.ecarte
+    texte: "- استُبعد الشهر المرغوب فيه ({{plan.souhait}}) : {{@plan.ecarte}}."
+  - si: plan.vide
+    texte: "لا يوجد أي شهر ممكن للإعلان في الأفق المدروس : لا مقترح."
+  - si: "!plan.vide"
+    texte: "| الرتبة | الإعلان | فتح العروض المقدر | فترة التقييم (← J120) | مجلس الإدارة المستهدف | عبء اللجنة | القيود المتوترة | الدرجة |"
+  - si: "!plan.vide"
+    texte: "|---|---|---|---|---|---|---|---|"
+  - chaque:
+      - si: "cr.* & cr.*.ca"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} ← {{cr.*.j120}} | {{cr.*.ca_vise}} | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+      - si: "cr.* & !cr.*.ca & plan.consultation"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} ← {{cr.*.j120}} | غير مطلوب (رأي الرئيس المدير العام) | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+      - si: "cr.* & !cr.*.ca & !plan.consultation"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} ← {{cr.*.j120}} | لا جلسة قبل J120 | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+  - si: "!plan.vide"
+    texte: "التفاصيل حسب الفترة (الدرجة = 100 مطروحا منها النقاط، أوزان تضبطها الأداة وتصادق عليها الوكالة) [استرشادي] :"
+  - chaque:
+      - si: "cr.* & cr.*.dec"
+        texte: "- الفترة {{cr.*.rang}} : النشر يوم {{cr.*.publication}}، تقرير التقييم يوم {{cr.*.rapport}}، القرار المستهدف يوم {{cr.*.decision}}، الهامش قبل J120 : {{cr.*.marge}}."
+      - si: "cr.* & !cr.*.dec"
+        texte: "- الفترة {{cr.*.rang}} : النشر يوم {{cr.*.publication}}، تقرير التقييم يوم {{cr.*.rapport}} ؛ لا جلسة لمجلس الإدارة قبل J120 ({{cr.*.j120}})."
+      - si: "cr.* & plan.ao"
+        texte: "   - رأي لجنة مراقبة الصفقات المنتظر يوم {{cr.*.avis_controle}}، أي بعد التقرير بـ {{plan.avis_jours}} (الفصل 72)"
+      - si: "cr.*"
+        texte: "   - عبء اللجنة : في فترة تقييم الفترة {{cr.*.charge_fenetre}} (أساس الدرجة) ؛ في خانة الروزنامة لشهر فتح العروض {{cr.*.charge_mois}}."
+      - si: cr.*.pts_decision_apres_j120
+        texte: "   - القرار بعد J120 : النقاط {{cr.*.pts.decision_apres_j120}}"
+      - si: cr.*.pts_marge_j120_45
+        texte: "   - القرار بعد J120−45 ({{cr.*.j120_45}}) : النقاط {{cr.*.pts.marge_j120_45}}"
+      - si: cr.*.pts_charge
+        texte: "   - عدد الصفقات من نفس الشريحة التي تُقيَّم في نفس الفترة : {{cr.*.charge_nombre}} ({{@cr.*.charge_ids}})، منها ما يتجاوز العبء المرجعي : {{cr.*.charge_au_dela}} : النقاط {{cr.*.pts.charge}}"
+      - si: cr.*.pts_baisse
+        texte: "   - فترة تباطؤ النشاط : {{cr.*.baisse_jours}} : النقاط {{cr.*.pts.baisse}}"
+      - si: cr.*.pts_eloignement_souhait
+        texte: "   - الفارق مع الشهر المرغوب فيه، بالأشهر : {{cr.*.eloignement_souhait_mois}} : النقاط {{cr.*.pts.eloignement_souhait}}"
+      - si: cr.*.pts_attente
+        texte: "   - الانتظار بعد أقرب موعد للإعلان، بالأشهر : {{cr.*.attente_mois}} : النقاط {{cr.*.pts.attente}}"
+  - si: "!plan.vide"
+    texte: "\nعددان للعبء : عبء فترة التقييم يحتسب صفقات الشريحة التي تتقاطع فترة تقييمها (فتح العروض ← J120) مع فترة تقييم الفترة المقترحة، أما خانة الروزنامة فتحتسب فقط الصفقات التي تمس فترة تقييمها شهر فتح العروض ؛ لذلك قد يختلف العددان."
+  - si: plan.tous_en_tension
+    texte: "{{@plan.tous_msg}}"
+  - "\nالفرضيات : لا إعلان في جانفي، تعليمات خبير الوكالة [داخلي] — الأمر لا يمنع ذلك ؛ وينص الفصل 8 على إعداد المخطط في بداية كل سنة وإشهاره قبل الشروع في أي إجراء بمدة لا تقل عن {{plan.art8_jours}}. النشر في أول يوم عمل من الشهر ؛ الإشهار : {{plan.publicite_jours}} ({{@plan.base_publicite}}) ؛ تقرير التقييم : {{plan.rapport_jours}} محتسبة بأيام العمل [داخلي] ؛ صلاحية العروض J120 [داخلي] ؛ مجلس الإدارة : جلسة كل ثلاثية، تواريخها تضبطها الوكالة [استرشادي] ؛ رمضان : تواريخ تقديرية [استرشادي]."
+  - "لم يُدرج أي شيء في المخطط : بصلاحيات المسؤول، الطلب « أضف إلى المخطط المشروع « … »، المبلغ » يُعدّ إدخالا يؤكَّد بالرمز السري."

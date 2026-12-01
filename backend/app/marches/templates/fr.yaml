@@ -1,0 +1,739 @@
+# Templates for critical intents (French; also used for arabizi). Syntax: see app/marches/gabarits.py.
+# Every figure is a {{placeholder}} filled by Python; verdicts go through `libelles`. Article labels
+# ([Réglementaire]…) are added automatically from the sources after the first citation of each article.
+
+libelles:
+  plan_c_mois_exclu: "pas de lancement en janvier [Interne AFI]"
+  plan_c_preparation: "préparation minimale avant lancement [Interne AFI]"
+  plan_c_plan_art8: "plan publié au moins 30 jours avant le lancement (Art. 8)"
+  plan_c_publicite: "délai de publicité"
+  plan_c_avis_controle: "avis de la commission de contrôle des marchés (Art. 72)"
+  plan_c_validite_j120: "décision avant J120, validité des offres [Interne AFI]"
+  plan_c_marge_j120_45: "décision avant J120−45, marge de pilotage [Interne AFI]"
+  plan_c_ca: "séance du CA avant J120 [Indicatif]"
+  plan_c_charge: "charge de la commission de la tranche, comparée à la charge de référence"
+  plan_c_baisse: "baisse de rythme (Ramadan, août) [Indicatif]"
+  plan_s_decision_apres_j120: "décision après J120 ou aucune séance du CA avant J120"
+  plan_s_marge_j120_45: "décision après J120−45"
+  plan_s_charge: "marchés au-delà de la charge de référence de la commission"
+  plan_s_baisse: "jours en période de baisse de rythme"
+  plan_s_eloignement_souhait: "écart avec le mois souhaité"
+  plan_s_attente: "attente après le lancement au plus tôt"
+  plan_tous_en_tension: "Les trois créneaux proposés sont en tension : aucun mois de l'horizon examiné ne satisfait toutes les contraintes. Rien n'est inventé : à arbitrer par l'acheteur (préparation, dates du CA, charge des commissions)."
+  plan_b_ramadan: "Ramadan et Aïd el-Fitr (dates estimées)"
+  plan_b_aout: "août"
+  plan_aucune: "aucune"
+  plan_ecarte_mois_exclu: "c'est un mois sans lancement (janvier) [Interne AFI]"
+  plan_ecarte_preparation: "il laisse moins que la préparation minimale [Interne AFI]"
+  plan_pub_appel_offres: "Art. 53"
+  plan_pub_simplifiee: "délai raisonnable de l'Art. 51, valeur fixée par l'AFI [Interne AFI]"
+  plan_pub_consultation: "valeur fixée par l'AFI, le décret n'en prévoit pas [Interne AFI]"
+  statut_conforme: "Conforme"
+  statut_anomalie: "Anomalie"
+  statut_a_verifier: "À vérifier"
+  statut_non_recommande: "Non recommandé (pratique AFI)"
+  methode_llm: "extraction par le modèle de langue, chaque valeur confirmée par Python dans son passage"
+  methode_regex: "extraction par expressions régulières (sans modèle de langue)"
+  methode_aucune: "aucune extraction"
+  extraction_ok: "texte extrait"
+  extraction_pdf_scanne: "PDF scanné : OCR non disponible"
+  extraction_texte_vide: "document sans texte"
+  doc_titre_analyse: "Projet de rapport d'analyse du document"
+  doc_document: "Document analysé"
+  doc_valeurs: "Valeurs extraites (passage du document cité)"
+  doc_rejetees: "Valeurs rejetées"
+  doc_controles: "Contrôles par les règles"
+  doc_suspect: "Contenu suspect (traité comme du texte, aucune consigne suivie)"
+  doc_fichier: "Fichier"
+  doc_format: "Format"
+  doc_methode: "Méthode d'extraction"
+  doc_statut_extraction: "Extraction"
+  champ_objet: "Objet"
+  champ_montant_estime: "Valeur estimée"
+  champ_nature: "Nature"
+  champ_procedure: "Procédure"
+  champ_delai: "Délai d'exécution"
+  champ_taux_penalite: "Taux journalier des pénalités de retard"
+  champ_plafond_penalites_pct: "Plafond des pénalités de retard"
+  champ_cautionnement_provisoire_pct: "Cautionnement provisoire"
+  champ_cautionnement_provisoire_forfait: "Cautionnement provisoire forfaitaire"
+  champ_cautionnement_definitif_pct: "Cautionnement définitif"
+  champ_retenue_garantie_pct: "Retenue de garantie"
+  champ_delai_garantie: "Délai de garantie"
+  champ_criteres: "Critères d'évaluation des offres"
+  champ_pieces: "Cahier des charges cité"
+  piece_ccag: "CCAG (clauses administratives générales)"
+  piece_cctg: "CCTG (clauses techniques générales)"
+  piece_ccap: "CCAP (clauses administratives particulières)"
+  piece_cctp: "CCTP (clauses techniques particulières)"
+  mention_prix: "prix et leur caractère ferme ou révisable"
+  mention_livraison_reception: "conditions de livraison et de réception"
+  mention_reglement_paiement: "conditions de règlement et délais de paiement"
+  mention_resiliation: "cas et conditions de résiliation"
+  mention_litiges: "procédures de règlement des litiges"
+  travaux: travaux
+  tic: études et fournitures/services du secteur informatique et TIC
+  fournitures_services: fournitures de biens ou services
+  etudes: études
+  consultation: la consultation (Art. 5)
+  simplifiee: la procédure simplifiée (Art. 50)
+  appel_offres: l'appel d'offres (Art. 41)
+  en_evaluation: en évaluation
+  attribue_non_signe: attribué, contrat non signé
+  attribue: attribué
+  signe: signé
+  infructueux: infructueux
+  ouvert: offres ouvertes
+  en_publication: en publication
+  non_lance: non lancé
+  Réglementaire: "[Réglementaire]"
+  Contractuel: "[Contractuel]"
+  Interne AFI: "[Interne AFI]"
+  Indicatif: "[Indicatif]"
+  stat_source: "suivi AFI 2026"
+  stat_titre_lances_par_mois: "Marchés lancés par mois (2026)"
+  stat_titre_lances_par_annee: "Marchés lancés par année (2026 seulement)"
+  stat_titre_montants_attribues_par_mois: "Montants attribués par mois (2026)"
+  stat_titre_montants_attribues_par_annee: "Montants attribués par année (2026 seulement)"
+  stat_titre_lots_infructueux_par_mois: "Lots infructueux par mois (2026)"
+  stat_titre_lots_infructueux_par_annee: "Lots infructueux par année (2026 seulement)"
+  stat_titre_par_statut: "Marchés par statut"
+  stat_titre_par_nature: "Marchés par nature"
+  stat_titre_par_procedure: "Marchés par procédure"
+  stat_sous_titre_lances: "Mois d'insertion TUNEPS (à défaut, d'ouverture des plis)"
+  stat_sous_titre_montants_attribues: "Mois de la délibération du CA ; base HT/TTC à vérifier"
+  stat_sous_titre_lots_infructueux: "Mois d'ouverture des plis du marché"
+  stat_sous_titre_par_statut: "Statut calculé à la date du jour"
+  stat_sous_titre_par_nature: "Nature déduite de l'objet, à confirmer"
+  stat_sous_titre_par_procedure: "Procédure inscrite au suivi"
+  stat_axe_mois: "Mois"
+  stat_axe_annee: "Année"
+  stat_axe_statut: "Statut"
+  stat_axe_nature: "Nature"
+  stat_axe_procedure: "Procédure"
+  stat_axe_marches: "Nombre de marchés"
+  stat_axe_montant: "Montant (DT)"
+  stat_axe_lots: "Nombre de lots"
+  stat_serie_lances: "Marchés lancés"
+  stat_serie_montants_attribues: "Montant attribué"
+  stat_serie_lots_infructueux: "Lots infructueux"
+  stat_serie_par_statut: "Marchés suivis"
+  stat_serie_par_nature: "Marchés suivis"
+  stat_serie_par_procedure: "Marchés suivis"
+  stat_exclus_lances: "marchés sans date d'insertion TUNEPS ni d'ouverture en 2026"
+  stat_exclus_montants_attribues: "marchés attribués sans montant ou sans date de délibération du CA en 2026"
+  stat_exclus_lots_infructueux: "lots infructueux sans date d'ouverture des plis en 2026"
+  stat_exclus_par_statut: "marchés sans statut"
+  stat_exclus_par_nature: "marchés dont la nature n'est pas déterminée"
+  stat_exclus_par_procedure: "marchés sans procédure inscrite au suivi"
+  stat_nature_travaux: "Travaux"
+  stat_nature_fournitures_services: "Fournitures et services"
+  stat_nature_tic: "Informatique / TIC"
+  stat_nature_etudes: "Études"
+  stat_proc_ordinaire: "Appel d'offres"
+  stat_proc_simplifiee: "Procédure simplifiée"
+  stat_proc_cadre: "Accord-cadre"
+  stat_mois_01: "janvier"
+  stat_mois_02: "février"
+  stat_mois_03: "mars"
+  stat_mois_04: "avril"
+  stat_mois_05: "mai"
+  stat_mois_06: "juin"
+  stat_mois_07: "juillet"
+  stat_mois_08: "août"
+  stat_mois_09: "septembre"
+  stat_mois_10: "octobre"
+  stat_mois_11: "novembre"
+  stat_mois_12: "décembre"
+  crit_validite_expiree: "Validité des offres (J120) dépassée"
+  crit_validite_rouge: "Validité des offres proche de son terme (après J120−45)"
+  crit_validite_orange: "Validité des offres entamée (après J60)"
+  crit_attribue_non_signe: "Attribué, contrat non signé"
+  crit_infructueux: "Appel d'offres ou lots infructueux"
+  crit_relance: "Relance après infructuosité"
+  crit_ecart_estimation: "Écart entre estimation et montant attribué supérieur au seuil retenu"
+  crit_delai_interne: "Délai interne du rapport d'évaluation dépassé"
+  crit_donnees_incoherentes: "Données incohérentes ou à vérifier"
+  doc_titre_synthese: "Projet de note de synthèse pour la Direction Générale"
+  doc_kpis: "Indicateurs clés"
+  doc_critiques: "Marchés les plus critiques"
+  doc_risques: "Risques"
+  doc_decisions: "Décisions attendues"
+  doc_recommandations: "Recommandations [Indicatif]"
+  # steps (CDC AFI, section V)
+  phase_1: "Programmation et planification"
+  phase_2: "Définition du besoin et préparation du dossier"
+  phase_3: "Choix de la procédure et de l'organe"
+  phase_4: "Publicité et mise en concurrence"
+  phase_5: "Réception et ouverture des offres"
+  phase_6: "Évaluation des offres"
+  phase_7: "Contrôle, attribution et publication"
+  phase_8: "Signature, approbation et notification"
+  phase_9: "Exécution, réception et règlement définitif"
+  phases_courtes: "programmation → besoin → choix de la procédure → publicité → ouverture → évaluation → contrôle et attribution → signature → exécution"
+  acteur_acheteur_public: "acheteur public (AFI)"
+  acteur_commission_achats_afi: "commission des achats de l'AFI"
+  acteur_pdg: "PDG de l'AFI (avis)"
+  acteur_commission_achats_specifique: "« Commission d'achats spécifique aux marchés à procédure simplifiée »"
+  acteur_commission_ouverture: "« Commission d'ouverture des offres »"
+  acteur_commission_evaluation: "« Commission d'évaluation des offres »"
+  acteur_commission_controle: "« Commission de contrôle des marchés compétente » (CM/CSM selon le suivi)"
+  acteur_conseil_administration: "conseil d'administration de l'AFI"
+  acteur_titulaire: "titulaire du marché"
+  delai_aucun: "aucun délai fixé par le décret"
+  delai_plan_afi: "plan prévisionnel AFI (feuille « الإستشارات »)"
+  delai_art8_plan: "plan publié au moins {{delai.plan_publication_jours}} avant le début des procédures"
+  delai_art51_raisonnable: "délai raisonnable fixé par l'acheteur public (aucune durée fixée par le décret)"
+  delai_art53_publicite: "avis publié au moins {{delai.publicite_ao_jours}} avant la date limite ({{delai.publicite_ao_urgence_jours}} en cas d'urgence dûment justifiée)"
+  delai_art58_convocation: "convocation au moins {{delai.convocation_jours}} ouvrables avant l'ouverture ; séance le jour de la date limite"
+  delai_cdc_convocation: "convocation {{delai.convocation_jours}} ouvrables avant l'ouverture (CDC AFI ; le décret n'en fixe pas)"
+  delai_interne_rapport: "rapport sous {{delai.rapport_interne_jours}} ouvrables (paramètre interne — note DG non versée, à valider ; jamais légal)"
+  delai_art72_avis: "avis sous {{delai.avis_controle_jours}} à compter du dossier complet"
+  delai_j120: "offres valides jusqu'à J120 (pilotage AFI ; durée réelle fixée par le cahier des charges)"
+  delai_art104_reglement: "règlement définitif soumis au plus tard {{delai.reglement_definitif_jours}} après la réception définitive"
+  delai_contractuel: "délai d'exécution fixé par le contrat ou le bon de commande"
+  action_relance: "décider de la suite (nouveau lancement) ; le décret ne fixe pas de délai"
+  action_relance_lots: "décider de la suite des lots infructueux (nouveau lancement)"
+  action_publicite_ao: "publier l'avis au moins {{delai.publicite_ao_jours}} avant la date limite de réception des offres ({{delai.publicite_ao_urgence_jours}} en cas d'urgence dûment justifiée)"
+  action_publicite_simplifiee: "publier l'avis dans un délai raisonnable fixé par l'acheteur public (aucune durée fixée par le décret)"
+  action_convocation: "convoquer la commission au plus tard {{delai.convocation_jours}} ouvrables avant l'ouverture"
+  action_ouverture: "séance d'ouverture des offres, le jour de la date limite de réception"
+  action_envoi_evaluation: "transmettre les offres pour évaluation"
+  action_rapport_evaluation: "établir le rapport d'évaluation : délai interne de {{delai.rapport_interne_jours}} ouvrables (note DG non versée, à valider ; jamais un délai légal)"
+  action_cloture_j120_45: "clôturer l'évaluation avant le seuil de pilotage J120−45"
+  action_transmission_controle: "transmettre le rapport à la commission de contrôle compétente, qui rend son avis sous {{delai.avis_controle_jours}} à compter du dossier complet"
+  action_avis_controle: "avis de la commission de contrôle (dossier soumis), sous {{delai.avis_controle_jours}} à compter du dossier complet"
+  action_proposition_attribution: "proposition d'attribution de la commission à l'acheteur public, qui décide"
+  action_decision_ca: "délibération du conseil d'administration (le décret ne fixe pas de délai ; contrainte : validité des offres)"
+  action_signature: "signature, approbation et notification du contrat par les personnes habilitées, avant l'expiration des offres (J120)"
+  action_signature_apres_verification: "signature, approbation et notification du contrat par les personnes habilitées, une fois la validité des offres confirmée"
+  action_verifier_validite: "vérifier la validité des offres selon le cahier des charges : J120 dépassé"
+  action_validite_offres: "validité des offres jusqu'à J120 (pilotage AFI ; durée réelle fixée par le cahier des charges)"
+  action_execution: "suivre l'exécution : délais contractuels, ordres de service, réceptions"
+  action_paiements: "constatation, mandatement et paiement dans les délais réglementaires"
+  action_penalites_avenants: "suivre les pénalités de retard et les éventuels avenants"
+  action_reglement_definitif: "soumettre le règlement définitif au plus tard {{delai.reglement_definitif_jours}} après la réception définitive"
+  # preparation of a new marché (calendar milestones)
+  jalon_publication: "publication de l'avis (hypothèse de travail)"
+  jalon_date_limite_offres_ao: "date limite des offres et ouverture, au plus tôt : avis publié au moins {{delai.publicite_ao_jours}} avant (Art. 53)"
+  jalon_date_limite_offres: "date limite des offres et ouverture : délai raisonnable fixé par l'acheteur public (aucune durée fixée par le décret)"
+  jalon_convocation: "convocation de la commission, au plus tard {{delai.convocation_jours}} ouvrables avant l'ouverture"
+  jalon_rapport_evaluation: "rapport d'évaluation : délai interne de {{delai.rapport_interne_jours}} ouvrables (note DG non versée, à valider ; jamais légal)"
+  jalon_avis_controle: "avis de la commission de contrôle, sous {{delai.avis_controle_jours}} à compter du dossier complet (Art. 72)"
+  jalon_validite_offres: "validité des offres jusqu'à J120 (pilotage AFI ; durée réelle fixée par le cahier des charges)"
+  niveau_faible: "faible"
+  niveau_modere: "modéré"
+  niveau_eleve: "élevé"
+
+seuil_procedure:
+  - si: outil.bandes_art50
+    texte: "Seuils pour {{@seuil.nature}} (valeur estimée TTC) : consultation en dessous de {{seuil.consultation_en_dessous_de}} (Art. 5) ; procédure simplifiée de {{seuil.simplifiee_de}} à {{seuil.simplifiee_a}}, bornes incluses (Art. 50) ; appel d'offres au-delà de {{seuil.appel_offres_au_dela_de}} (Art. 41)."
+  - si: seuil.statut=conforme
+    texte: "Procédure conforme : pour {{seuil.montant}} ({{@seuil.nature}}), le minimum requis est {{@seuil.procedure_requise}} ; la procédure retenue, {{@seuil.procedure_choisie}}, le respecte."
+  - si: seuil.statut=non_recommande & seuil.procedure_requise=simplifiee
+    texte: "Non recommandé [Interne AFI] : le texte arabe du décret, qui fait foi, prévoit la procédure simplifiée pour cette tranche (le texte français dit « peuvent ») ; la pratique de l'AFI est de rester dans la procédure de la tranche. Pour {{seuil.montant}} ({{@seuil.nature}}) : {{@seuil.procedure_requise}} plutôt que {{@seuil.procedure_choisie}}, plus lourde."
+  - si: seuil.statut=non_recommande & !seuil.procedure_requise=simplifiee
+    texte: "Non recommandé [Interne AFI] : la pratique de l'AFI est de rester dans la procédure de la tranche. Pour {{seuil.montant}} ({{@seuil.nature}}) : {{@seuil.procedure_requise}} plutôt que {{@seuil.procedure_choisie}}, plus lourde."
+  - si: seuil.statut=anomalie
+    texte: "Anomalie : pour {{seuil.montant}} ({{@seuil.nature}}), {{@seuil.procedure_choisie}} ne suffit pas ; le minimum requis est {{@seuil.procedure_requise}}."
+  - si: seuil.statut=a_verifier
+    texte: "À vérifier par l'acheteur : pour {{seuil.montant}} ({{@seuil.nature}}), la règle impose au minimum {{@seuil.procedure_requise}}, alors que {{@seuil.procedure_choisie}} a été retenue."
+  - si: seuil.statut=a_verifier & seuil.reserve_estimee
+    texte: "Réserve : le seuil porte sur la valeur estimée, pas sur le montant du contrat."
+  - si: seuil.statut=a_verifier & seuil.reserve_ttc
+    texte: "Réserve : le seuil est exprimé TTC ; la base HT/TTC de ce montant n'est pas connue."
+  - si: seuil.statut=a_verifier & seuil.reserve_ht
+    texte: "Réserve : le seuil est exprimé TTC ; ce montant est HT."
+  - si: seuil.base_ttc
+    texte: "Base du montant déclarée : TTC."
+  - si: seuil.statut=nature_a_confirmer
+    texte: "Nature à confirmer par l'acheteur : le verdict change selon la nature retenue ; l'outil ne tranche pas seul."
+  - si: outil.recommander_procedure & !outil.verifier_procedure
+    texte: "Pour {{seuil.montant}} ({{@seuil.nature}}), la procédure minimale requise est {{@seuil.procedure}}."
+  - si: outil.recommander_procedure
+    texte: "Procédure simplifiée pour cette nature : de {{seuil.bande_min}} à {{seuil.bande_max}} TTC, bornes incluses (Art. 50)."
+  - si: seuil.zone_critique
+    texte: "Zone critique [Interne AFI] : estimation proche du seuil ({{seuil.montant}}, à moins de {{seuil.zone_pct}} sous {{seuil.zone_borne}}) : si les offres le dépassent, la commission constate le dépassement et le dossier remonte à la commission supérieure ; anticiper."
+  - inclure: commission
+
+commission:
+  - si: commission.tranche
+    texte: "Commission de la tranche d'estimation [Interne AFI] : celle de {{@commission.procedure}}, et non de la procédure choisie ; l'affectation se fait sur l'estimation initiale."
+  - si: commission.pour_requise
+    texte: "Commission(s) indiquée(s) pour la procédure requise ({{@commission.procedure}}), non pour la procédure choisie : celle-ci n'est pas confirmée conforme aux seuils."
+  - si: commission.procedure=simplifiee
+    texte: "En procédure simplifiée, l'ouverture et l'évaluation des offres relèvent de la « Commission d'achats spécifique aux marchés à procédure simplifiée » (Art. 51) : au moins {{commission.membres_min_commission_achats}} membres relevant de l'acheteur public, président compris."
+  - si: commission.procedure=simplifiee
+    texte: "Quorum : « بحضور أغلبية أعضائها » (majorité) dans le texte arabe, « tous ses membres » dans la version française : divergence signalée, le texte arabe publié au JORT fait foi."
+  - si: commission.procedure=simplifiee
+    texte: "Le décret ne fixe pas de délai de convocation pour cette commission ; le CDC AFI [Interne AFI] applique {{commission.convocation_jours_ouvrables_cdc}} ouvrables, comme pour la commission d'ouverture des appels d'offres. La commission fait ses propositions à l'acheteur public, qui décide."
+  - si: commission.procedure=appel_offres
+    texte: "Appel d'offres : la « Commission d'ouverture des offres » ({{commission.membres_commission_ouverture}} membres, président compris) est convoquée au moins {{commission.convocation_jours_ouvrables}} ouvrables avant l'ouverture ; quorum : majorité des membres dont le président ; séance le jour de la date limite de réception des offres (Art. 58)."
+  - si: commission.procedure=appel_offres
+    texte: "L'évaluation relève de la « Commission d'évaluation des offres » (Art. 63 à 71), puis la « Commission de contrôle des marchés compétente » rend son avis dans un délai maximum de {{commission.delai_avis_controle_jours}} à compter de la réception d'un dossier complet (Art. 72)."
+  - si: commission.procedure=appel_offres
+    texte: "CM ou CSM : repris tel que saisi dans la colonne « CM / CSM » du suivi AFI, jamais déduit."
+  - si: commission.procedure=consultation
+    texte: "Consultation (Art. 5) : examen par la commission des achats de l'AFI, puis avis du PDG ; circuit tiré du plan prévisionnel AFI (feuille « الإستشارات ») {{@etiquette.commission_competente}}."
+
+penalites:
+  - "Pénalités de retard : {{penalites.montant_ht}} HT × {{penalites.taux}} × {{penalites.jours_retard}} = {{penalites.calculees}}."
+  - si: penalites.plafonnees
+    texte: "Ce montant dépasse le plafond de {{penalites.plafond_pct}} du montant définitif ({{penalites.plafond}}) : pénalités retenues {{penalites.retenues}} (Art. 171)."
+  - si: "!penalites.plafonnees"
+    texte: "Ce montant reste sous le plafond de {{penalites.plafond_pct}} du montant définitif ({{penalites.plafond}}) : pénalités retenues {{penalites.retenues}} (Art. 171)."
+  - "Les pénalités s'appliquent sans mise en demeure préalable ; le plafond vaut sauf dérogation du cahier des charges. Taux journalier : celui du marché [Contractuel] ; modalités : note AFI « غرامات التأخير » [Interne AFI]."
+
+avenant:
+  - "Variation de la masse : {{avenant.variation_pct}}."
+  - "Montant initial {{avenant.montant_initial}} → nouveau montant {{avenant.montant_nouveau}}."
+  - si: avenant.statut=avenant_avis_prealable
+    texte: "La variation dépasse {{avenant.seuil_art85_pct}} (hausse ou baisse) : préparer un projet d'avenant et le soumettre à l'avis préalable de la commission de contrôle des marchés compétente avant toute mise en œuvre (Art. 85). Ce n'est pas une interdiction."
+  - si: avenant.statut=dans_la_limite
+    texte: "La variation ne dépasse pas {{avenant.seuil_art85_pct}} : pas d'avis préalable au titre de l'Art. 85."
+  - si: "!avenant.au_dela_limite"
+    texte: "Variation dans la limite du cahier des charges ({{avenant.limite_cdc_pct}}) : le titulaire ne peut s'y opposer (Art. 84)."
+  - si: avenant.au_dela_limite & avenant.hausse
+    texte: "Augmentation au-delà de la limite du cahier des charges ({{avenant.limite_cdc_pct}}) : le titulaire peut demander la résiliation sans indemnités, par écrit, dans les {{avenant.delai_resiliation_jours}} suivant la réception de l'acte entraînant l'augmentation (Art. 84)."
+  - si: avenant.au_dela_limite & !avenant.hausse
+    texte: "Diminution au-delà de la limite du cahier des charges ({{avenant.limite_cdc_pct}}) : le titulaire peut demander la résiliation ou une indemnité fixée à l'amiable ou par la juridiction compétente (Art. 84)."
+  - "Toute modification des clauses du marché nécessite un avenant écrit, après accord de la commission de contrôle des marchés compétente (Art. 87)."
+
+alertes_delais:
+  - si: alertes.aucune
+    texte: "Aucune alerte pour ce critère à la date du jour."
+  - si: "!alertes.aucune"
+    texte: "{{alertes.nombre}} alerte(s) à la date du jour :"
+  - inclure: alerte
+  - si: "!alertes.aucune"
+    texte: "J60 / J90 / J120 / J120−45 : paramètres de pilotage AFI ; la durée réelle de validité des offres est fixée par le cahier des charges du marché."
+
+alerte:
+  - chaque:
+      - si: alerte.*.EVALUATION_VALIDITE_OFFRES & !validite.*=expiree
+        texte: "- {{*}} : en évaluation depuis {{marche.*.jours_en_evaluation}} ; seuil de pilotage J120−45 au {{marche.*.j120_moins_45}} ; offres valides jusqu'au {{marche.*.expiration_offres}} ({{marche.*.jours_avant_expiration}} restants)."
+      - si: alerte.*.EVALUATION_VALIDITE_OFFRES & validite.*=expiree
+        texte: "- {{*}} : en évaluation depuis {{marche.*.jours_en_evaluation}} ; validité des offres (J120) dépassée le {{marche.*.expiration_offres}}."
+      - si: alerte.*.RAPPORT_EVALUATION_INTERNE
+        texte: "- {{*}} : délai interne AFI de {{delai.rapport_interne_jours}} ouvrables pour le rapport d'évaluation dépassé depuis le {{marche.*.echeance_rapport_interne}} (paramètre interne — note DG non versée, à valider ; jamais un délai légal)."
+      - si: alerte.*.ATTENTE_SIGNATURE
+        texte: "- {{*}} : attribué, approuvé par le CA n° {{marche.*.num_ca}} du {{marche.*.date_ca}}, contrat non signé."
+      - si: alerte.*.ATTENTE_SIGNATURE & validite.*=expiree
+        texte: "  J120 (indicatif) dépassé le {{marche.*.expiration_offres}} : vérifier la validité des offres selon le cahier des charges."
+      - si: alerte.*.INFRUCTUEUX & marche.*.infructueux_total
+        texte: "- {{*}} : appel d'offres infructueux."
+      - si: alerte.*.INFRUCTUEUX & !marche.*.infructueux_total
+        texte: "- {{*}} : {{marche.*.lots_infructueux}} lot(s) infructueux sur {{marche.*.lots}}."
+      - si: alerte.*.INFRUCTUEUX
+        texte: "  {{*}} : lancement n° {{marche.*.lancement}}."
+      - si: alerte.*.PLAN_NON_LANCE
+        texte: "- Plan n° {{plan.*.numero}} (feuille appels d'offres) « {{plan.*.objet}} » : lancement prévu en {{plan.*.mois_lancement}} non réalisé (aucun marché lancé rapproché dans le suivi) [Interne AFI]."
+      - si: alerte.*.PLAN_NON_LANCE & plan.*.cdc
+        texte: "  Cahier des charges prévu en {{plan.*.mois_cdc}}."
+
+marches_statut:
+  - si: outil.kpis
+    texte: "Au {{kpis.date_reference}} : {{kpis.marches_suivis}} marchés suivis, dont {{kpis.nombre_en_evaluation}} en évaluation et {{kpis.nombre_attribues_non_signes}} attribués non signés."
+  - si: outil.kpis & kpis.taux_calculable
+    texte: "Taux d'infructuosité : {{kpis.taux_infructuosite}} (lots infructueux / lots avec résultat) [Indicatif]."
+  - si: marches.aucun
+    texte: "Aucun marché ne correspond à ce critère dans les données AFI."
+  - si: "!marches.aucun & outil.rechercher_marches"
+    texte: "{{marches.nombre}} marché(s) :"
+  - si: statut.*=en_evaluation
+    texte: "- {{*}} : en évaluation depuis {{marche.*.jours_en_evaluation}} ; offres valides jusqu'au {{marche.*.expiration_offres}} ({{marche.*.jours_avant_expiration}} restants)."
+  - si: "!statut.*=en_evaluation & outil.rechercher_marches"
+    texte: "- {{*}} : {{@statut.*}}."
+  - si: statut.*=en_evaluation
+    texte: "Date d'expiration des offres = J120, paramètre de pilotage AFI [Interne AFI] ; la durée réelle est fixée par le cahier des charges."
+
+ecart_estimation:
+  - si: ecarts.aucun
+    texte: "Aucun écart calculable : aucun marché attribué n'est rapproché d'une ligne du plan."
+  - si: "!ecarts.aucun"
+    texte: "{{ecarts.nombre}} écart(s) entre l'estimation du plan et le montant attribué [Indicatif] :"
+  - "- {{*}} : estimé {{ecart.*.estime}}, attribué {{ecart.*.attribue}} ({{ecart.*.pct}})."
+  - si: ecart.*.change
+    texte: "  {{*}} : procédure prévue au plan : {{@ecart.*.procedure_plan}} ; procédure suivie : {{@ecart.*.procedure_suivi}}."
+  - si: "!ecarts.aucun"
+    texte: "Réserve : l'estimation du plan ne précise pas HT ou TTC ; la base des montants attribués est à vérifier."
+
+fractionnement:
+  - "Le fractionnement est interdit : il est interdit de fractionner les commandes de façon à les soustraire à la passation de marchés écrits ou à leur examen par la commission de contrôle des marchés compétente (Art. 9)."
+
+etapes_procedure:
+  - "Étapes de {{@etapes.procedure}}, selon le cycle de vie du CDC AFI (section V) [Interne AFI] :"
+  - si: "etape.*"
+    texte: "{{*}}. {{@etape.*.phase}} — {{@etape.*.acteur}}{{@etape.*.base}} ; délai : {{@etape.*.delai}} {{@etape.*.etiquette_delai}}"
+  - "L'agent prépare et contrôle ; attribution, approbation, signature, notification et paiement restent aux personnes et organes habilités."
+
+etapes_procedure_tableau:
+  - "Étapes de {{@etapes.procedure}} (CDC AFI, section V) [Interne AFI] :"
+  - ""
+  - "| N° | Phase | Acteur | Base | Délai |"
+  - "|---|---|---|---|---|"
+  - si: "etape.*"
+    texte: "| {{*}} | {{@etape.*.phase}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | {{@etape.*.delai}} {{@etape.*.etiquette_delai}} |"
+
+etapes_procedure_bref:
+  - "Étapes de {{@etapes.procedure}} : {{@phases_courtes}}."
+  - "Ouverture : {{@etape.5.acteur}} ; évaluation : {{@etape.6.acteur}}."
+  - "Délai d'ouverture : {{@etape.5.delai}} {{@etape.5.etiquette_delai}}"
+
+prochaines_etapes:
+  - "Marché {{@prochaines.reference}} ({{@prochaines.statut}}) : prochaines étapes"
+  - si: "etape.* & etape.*.depassee"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}} ; échéance dépassée le {{etape.*.echeance}} {{@etape.*.etiquette}}"
+  - si: "etape.* & etape.*.echeance & !etape.*.depassee"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}} ; échéance : {{etape.*.echeance}} {{@etape.*.etiquette}}"
+  - si: "etape.* & !etape.*.echeance"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}} {{@etape.*.etiquette}}"
+  - "Les décisions (attribution, approbation, signature, notification, paiement) restent aux personnes et organes habilités."
+
+prochaines_etapes_tableau:
+  - "Marché {{@prochaines.reference}} ({{@prochaines.statut}}) : prochaines étapes"
+  - ""
+  - "| N° | Étape | Acteur | Base | Échéance |"
+  - "|---|---|---|---|---|"
+  - si: "etape.* & etape.*.echeance"
+    texte: "| {{*}} | {{@etape.*.action}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | {{etape.*.echeance}} {{@etape.*.etiquette}} |"
+  - si: "etape.* & !etape.*.echeance"
+    texte: "| {{*}} | {{@etape.*.action}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | — {{@etape.*.etiquette}} |"
+
+preparer_marche:
+  - "Préparation du marché — projet à valider par l'acheteur public :"
+  - si: prep.quantite & prep.designation
+    texte: "- Besoin : {{prep.quantite}} × {{@prep.designation}} ; nature : {{@seuil.nature}} {{@etiquette.classer_nature}}, à confirmer par l'acheteur."
+  - si: "!prep.quantite"
+    texte: "- Nature du besoin : {{@seuil.nature}} {{@etiquette.classer_nature}}, à confirmer par l'acheteur."
+  - si: "!prep.montant"
+    texte: "- Procédure selon la valeur estimée TTC :"
+  - si: "!prep.montant"
+    texte: "| Valeur estimée TTC | Procédure minimale |"
+  - si: "!prep.montant"
+    texte: "|---|---|"
+  - si: "!prep.montant"
+    texte: "| moins de {{seuil.consultation_en_dessous_de}} | consultation (Art. 5) |"
+  - si: "!prep.montant"
+    texte: "| de {{seuil.simplifiee_de}} à {{seuil.simplifiee_a}}, bornes incluses | procédure simplifiée (Art. 50) |"
+  - si: "!prep.montant"
+    texte: "| plus de {{seuil.appel_offres_au_dela_de}} | appel d'offres (Art. 41) |"
+  - si: "!prep.montant"
+    texte: "Pour continuer, indiquez la valeur estimée TTC du marché : je fixerai la procédure, la commission, les étapes, les pièces du dossier et le calendrier."
+  - si: prep.montant
+    texte: "- Valeur estimée : {{seuil.montant}} → procédure minimale requise : {{@seuil.procedure}}."
+  - si: prep.montant & seuil.zone_critique
+    texte: "Zone critique [Interne AFI] : estimation proche du seuil ({{seuil.montant}}, à moins de {{seuil.zone_pct}} sous {{seuil.zone_borne}}) : si les offres le dépassent, la commission constate le dépassement et le dossier remonte à la commission supérieure ; anticiper."
+  - si: prep.montant & !prep.ttc
+    texte: "  Réserve : les seuils s'apprécient sur la valeur estimée TTC ; la base HT/TTC de ce montant n'est pas précisée."
+  - inclure: commission
+  - si: outil.etapes_procedure
+    texte: "- Étapes : {{@phases_courtes}} (détail par étape dans la fiche de préparation)."
+  - si: outil.pieces_dossier
+    texte: "- Pièces du dossier (liste générique, à adapter) : cahiers des clauses administratives et techniques générales et particulières (CCAG, CCTG, CCAP, CCTP) (Art. 29) ; le marché reprend les mentions obligatoires de l'Art. 30 (parties, objet, prix ferme ou révisable, délai d'exécution et pénalités de retard, réception, paiement, résiliation, litiges, comptable assignataire…)."
+  - si: outil.calendrier_indicatif
+    texte: "- Calendrier indicatif [Indicatif], à partir d'une publication de l'avis le {{cal.C1.date}} :"
+  - si: "cal.* & cal.*.date"
+    texte: "  - {{@cal.*.jalon}} {{@cal.*.etiquette}} : {{cal.*.date}}"
+  - si: "cal.* & !cal.*.date"
+    texte: "  - {{@cal.*.jalon}} {{@cal.*.etiquette}}"
+  - si: prep.non_programme
+    texte: "- Plan prévisionnel 2026 : aucune ligne de même objet → marché non programmé, à vérifier par l'acheteur [Indicatif]."
+  - si: "rapp.* & rapp.*.proche & rapp.*.plan"
+    texte: "- Plan prévisionnel 2026 : ligne N° {{@rapp.*.numero}} « {{@rapp.*.objet}} », estimée {{rapp.*.cout}} (HT/TTC non précisé) — rapprochement à confirmer [Indicatif]."
+  - si: "rapp.* & rapp.*.proche & !rapp.*.plan"
+    texte: "- Déjà au suivi 2026 : {{@rapp.*.reference}} « {{@rapp.*.objet}} » ({{@rapp.*.statut}}) — même besoin ? à vérifier [Indicatif]."
+  - si: prep.fractionnement
+    texte: "- Fractionnement : il est interdit de fractionner les commandes de façon à les soustraire à la passation de marchés écrits ou à l'examen de la commission de contrôle des marchés compétente (Art. 9). Achats de même nature en 2026 à examiner par l'acheteur :"
+  - si: "rapp.* & !rapp.*.proche"
+    texte: "  - {{@rapp.*.reference}} « {{@rapp.*.objet}} » ({{@rapp.*.statut}})"
+  - "L'agent prépare et contrôle ; il ne lance, n'attribue, n'approuve et ne signe rien. Fiche complète : « Projet de fiche de préparation — PROJET À VALIDER »."
+
+analyse_avancement:
+  - "Analyse d'avancement — projet à valider par l'acheteur public :"
+  - si: "avancement.en_retard"
+    texte: "- Avancement physique {{avancement.pct_realise}} pour {{avancement.pct_delai}} du délai contractuel écoulé : retard de {{avancement.ecart_points}} points ; indice de performance {{avancement.indice}} (avancement ÷ délai écoulé ; 1 = dans les temps) [Indicatif]."
+  - si: "!avancement.en_retard"
+    texte: "- Avancement physique {{avancement.pct_realise}} pour {{avancement.pct_delai}} du délai contractuel écoulé : indice de performance {{avancement.indice}}, pas de retard au rythme actuel [Indicatif]."
+  - si: "avancement.delai_depasse"
+    texte: "- Le délai contractuel est déjà dépassé alors que l'exécution n'est pas achevée."
+  - si: "avancement.en_retard & avancement.projection_pct & !avancement.projection_jours"
+    texte: "- Au rythme actuel, l'exécution durerait {{avancement.duree_projetee_pct}} du délai contractuel (projection linéaire) [Indicatif]."
+  - si: "avancement.en_retard & avancement.projection_jours"
+    texte: "- Délai contractuel {{avancement.delai_contractuel_jours}}, dont {{avancement.jours_ecoules}} écoulés ; au rythme actuel, durée projetée {{avancement.duree_projetee_jours}} ({{avancement.duree_projetee_pct}} du délai), soit un retard projeté de {{avancement.retard_projete_jours}} (projection linéaire) [Indicatif]."
+  - si: "avancement.penalites"
+    texte: "- Pénalités projetées sur ce retard : {{penalites.montant_ht}} HT × {{penalites.taux}} × {{penalites.jours_retard}} = {{penalites.calculees}} ; taux du marché [Contractuel]."
+  - si: "avancement.penalites & penalites.plafonnees"
+    texte: "  Ce montant dépasse le plafond de {{penalites.plafond_pct}} du montant définitif ({{penalites.plafond}}) : pénalités plafonnées à {{penalites.retenues}} (Art. 171)."
+  - si: "avancement.penalites & !penalites.plafonnees"
+    texte: "  Ce montant reste sous le plafond de {{penalites.plafond_pct}} du montant définitif ({{penalites.plafond}}) : {{penalites.retenues}} (Art. 171)."
+  - "- Niveau de risque : {{@avancement.niveau}} [Indicatif] — repères de l'outil, à valider par l'AFI : indice ≥ {{avancement.seuil_faible}} faible, ≥ {{avancement.seuil_modere}} modéré, en dessous élevé ; délai dépassé ou pénalités plafonnées : élevé."
+  - si: "avancement.en_retard"
+    texte: "- Actions à proposer à l'acheteur public (l'assistant ne décide rien) :"
+  - si: "avancement.action.suivi_rapproche"
+    texte: "  - suivi rapproché : réunions de suivi et point d'avancement régulier avec le titulaire [Indicatif] ;"
+  - si: "avancement.action.planning_rattrapage"
+    texte: "  - demander au titulaire un planning de rattrapage, selon le cahier des charges [Contractuel] ;"
+  - si: "avancement.action.ordre_service"
+    texte: "  - ordre de service de mise en demeure de respecter le planning, selon le CCAG / CCAP du marché (le décret ne traite pas des ordres de service) [Contractuel] ;"
+  - si: "avancement.action.verifier_suspension"
+    texte: "  - vérifier les ordres de service d'arrêt et de reprise ou les suspensions notifiés : ils changent le délai à prendre en compte [Contractuel] ;"
+  - si: "avancement.action.retard_imputable_acheteur"
+    texte: "  - si le retard est imputable à l'acheteur public, le titulaire peut être indemnisé dans les conditions du cahier des charges (Art. 86) ;"
+  - si: "avancement.action.avenant_delai"
+    texte: "  - prolonger le délai d'exécution : seulement par avenant, après avis de la commission de contrôle des marchés compétente (Art. 83) ;"
+  - si: "avancement.action.penalites"
+    texte: "  - si le retard se confirme à l'échéance : pénalités applicables sans mise en demeure préalable, dans la limite du plafond (Art. 171)."
+  - si: "avancement.action.suivi_normal"
+    texte: "- Action à proposer : poursuivre le suivi normal de l'exécution [Indicatif]."
+  - "Hypothèse : rythme d'avancement constant jusqu'à la fin. L'assistant ne notifie, ne prolonge et n'applique rien : décision de l'acheteur public."
+
+criticite_marches:
+  - si: crit.vide
+    texte: "Aucun marché ne présente de critère de criticité à la date du jour ({{crit.evalues}} marchés évalués)."
+  - si: "!crit.vide"
+    texte: "Marchés les plus critiques au {{crit.date}} : {{crit.nombre}} sur {{crit.critiques}} marchés présentant au moins un critère ({{crit.evalues}} marchés évalués). Score = somme des points des critères satisfaits [Indicatif] :"
+  - chaque:
+      - si: crit.*
+        texte: "{{crit.*.rang}}. {{*}} — score {{crit.*.score}} ({{@crit.*.statut}})"
+      - si: crit.*.validite_expiree
+        texte: "   - validité des offres (J120) dépassée le {{crit.*.expiration}}, depuis {{crit.*.jours_depasses}} [Interne AFI] : +{{crit.*.pts.validite_expiree}} points"
+      - si: crit.*.validite_rouge
+        texte: "   - offres valides jusqu'au {{crit.*.expiration}} ({{crit.*.jours_restants}} restants), seuil J120−45 dépassé [Interne AFI] : +{{crit.*.pts.validite_rouge}} points"
+      - si: crit.*.validite_orange
+        texte: "   - offres valides jusqu'au {{crit.*.expiration}} ({{crit.*.jours_restants}} restants), J60 dépassé [Interne AFI] : +{{crit.*.pts.validite_orange}} points"
+      - si: crit.*.attribue_non_signe
+        texte: "   - attribué, contrat non signé : +{{crit.*.pts.attribue_non_signe}} points"
+      - si: crit.*.infructueux & crit.*.infructueux_total
+        texte: "   - appel d'offres infructueux : +{{crit.*.pts.infructueux}} points"
+      - si: crit.*.infructueux & !crit.*.infructueux_total
+        texte: "   - {{crit.*.lots_infructueux}} lot(s) infructueux sur {{crit.*.lots}} : +{{crit.*.pts.infructueux}} points"
+      - si: crit.*.relance
+        texte: "   - lancement n° {{crit.*.lancement}} : +{{crit.*.pts.relance}} points"
+      - si: crit.*.ecart_estimation
+        texte: "   - écart entre l'estimation du plan et le montant attribué : {{crit.*.ecart_pct}} (base HT/TTC à vérifier) : +{{crit.*.pts.ecart_estimation}} points"
+      - si: crit.*.delai_interne
+        texte: "   - délai interne AFI du rapport d'évaluation dépassé depuis le {{crit.*.echeance}} (interne, jamais légal) [Interne AFI] : +{{crit.*.pts.delai_interne}} points"
+      - si: crit.*.inc_sans_plan
+        texte: "   - donnée à vérifier : marché sans ligne rapprochée dans le plan fourni : +{{crit.*.pts.donnees_incoherentes}} points"
+      - si: crit.*.inc_dates
+        texte: "   - donnée à vérifier : dates incohérentes dans le suivi : +{{crit.*.pts.donnees_incoherentes}} points"
+  - si: "!crit.vide"
+    texte: "Score et pondérations indicatifs, fixés par l'outil : à valider par l'AFI. J120 = paramètre de pilotage AFI [Interne AFI] ; la durée réelle de validité des offres est fixée par le cahier des charges. L'assistant classe seulement : il n'attribue, n'approuve ni ne signe rien."
+
+synthese_dg_kpis:
+  - "- {{synth.marches_suivis}} marchés suivis, dont {{synth.en_evaluation}} en évaluation et {{synth.attribues_non_signes}} attribués non signés."
+  - "- Plan 2026 : {{synth.realises}} appels d'offres lancés sur {{synth.programmes}} programmés ({{synth.taux_realises_pct}})."
+  - "- Taux d'infructuosité : {{synth.taux_infructuosite_pct}} ; {{synth.infructueux}} marché(s) entièrement infructueux."
+  - "- Montant attribué : {{synth.montant_attribue_dt}} (base HT/TTC à vérifier)."
+  - "- {{synth.non_programmes_a_verifier}} marché(s) suivis sans ligne rapprochée dans le plan fourni : à vérifier."
+
+synthese_dg_risques:
+  - si: risque.aucun
+    texte: "Aucun risque identifié à la date du jour parmi les critères suivis."
+  - si: risque.validite_offres
+    texte: "- Validité des offres : {{risque.validite_offres.nombre}} marché(s) dont les offres arrivent à terme (J120−45 dépassé) ou ont dépassé J120 : {{@risque.validite_offres.refs}} [Interne AFI]."
+  - si: risque.attente_signature
+    texte: "- Contrats attribués non signés : {{risque.attente_signature.nombre}} marché(s) : {{@risque.attente_signature.refs}}."
+  - si: risque.infructuosite
+    texte: "- Infructuosité et relances : {{risque.infructuosite.nombre}} marché(s) : {{@risque.infructuosite.refs}}."
+  - si: risque.ecarts
+    texte: "- Écart entre estimation et attribution supérieur à {{crit.seuil_ecart}} : {{risque.ecarts.nombre}} marché(s) : {{@risque.ecarts.refs}} (réserve : base HT/TTC)."
+  - si: risque.donnees
+    texte: "- Données à vérifier (marché sans ligne de plan, dates incohérentes) : {{risque.donnees.nombre}} marché(s) : {{@risque.donnees.refs}}."
+
+synthese_dg_decisions:
+  - si: risque.aucun
+    texte: "- Aucune décision particulière attendue."
+  - si: risque.validite_offres
+    texte: "- Clôturer les évaluations en cours avant l'expiration des offres, et faire vérifier la validité des offres des marchés dont J120 est dépassé, selon le cahier des charges."
+  - si: risque.attente_signature
+    texte: "- Décider des suites à donner à la signature des contrats attribués : la signature relève des personnes habilitées."
+  - si: risque.infructuosite
+    texte: "- Décider de la suite des marchés infructueux : nouveau lancement ou autre voie, dans le respect du décret."
+  - si: risque.ecarts
+    texte: "- Prendre acte des écarts entre estimation et attribution et faire confirmer la base HT/TTC des montants."
+  - si: risque.donnees
+    texte: "- Faire régulariser les données de suivi (marchés absents du plan, dates incohérentes)."
+
+synthese_dg_recommandations:
+  - si: risque.aucun
+    texte: "- Poursuivre le suivi courant."
+  - si: risque.validite_offres
+    texte: "- Traiter en priorité les marchés en tête du classement et fixer une date butoir de clôture avant J120 pour chaque évaluation en cours."
+  - si: risque.attente_signature
+    texte: "- Programmer la présentation des contrats à la signature et vérifier la validité des offres avant chaque signature."
+  - si: risque.infructuosite
+    texte: "- Analyser les causes des infructuosités répétées (estimation, cahier des charges, allotissement) avant tout nouveau lancement."
+  - si: risque.ecarts
+    texte: "- Vérifier la base HT/TTC de l'estimation du plan avant d'interpréter les écarts."
+  - si: risque.donnees
+    texte: "- Compléter le plan ou le suivi pour les marchés non rapprochés (certains peuvent relever d'un autre plan)."
+
+synthese_dg:
+  - "Synthèse pour la Direction Générale au {{synth.date}} — projet à valider [Indicatif] :"
+  - "Indicateurs clés :"
+  - inclure: synthese_dg_kpis
+  - inclure: criticite_marches
+  - "Risques :"
+  - inclure: synthese_dg_risques
+  - "Décisions attendues de la Direction (l'assistant ne décide, n'approuve et ne signe rien) :"
+  - inclure: synthese_dg_decisions
+  - "Recommandations [Indicatif] :"
+  - inclure: synthese_dg_recommandations
+
+analyse_document_entete:
+  - si: doc.statut_extraction=pdf_scanne
+    texte: "PDF scanné : OCR non disponible. Le document « {{@doc.fichier}} » n'a pas de couche texte : aucune valeur extraite, aucun contrôle. Importez une version texte (PDF texte, DOCX ou XLSX)."
+  - si: doc.statut_extraction=texte_vide
+    texte: "Le document « {{@doc.fichier}} » ne contient aucun texte : aucune valeur extraite, aucun contrôle."
+  - si: doc.statut_extraction=ok
+    texte: "Analyse du document « {{@doc.fichier}} » — projet à valider : {{doc.anomalie}} anomalie(s), {{doc.a_verifier}} point(s) à vérifier, {{doc.conforme}} contrôle(s) conforme(s). Valeurs extraites avec leur passage cité ({{@doc.methode}}) ; verdicts donnés par les règles du décret, jamais par le document."
+  - si: doc.statut_extraction=ok & doc.avec_non_recommande
+    texte: "Dont {{doc.non_recommande}} contrôle(s) « non recommandé(s) » selon la pratique AFI [Interne AFI] : ce ne sont pas des anomalies."
+
+analyse_document_controles:
+  - chaque:
+      - si: ctl.*.code=procedure & ctl.*.cas=incomplet
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procédure et seuils (Art. 50) : contrôle impossible, information absente ou non reconnue : {{@ctl.*.manque}}."
+      - si: ctl.*.code=procedure & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procédure : {{@ctl.*.choisie}}, pour une valeur estimée de {{ctl.*.montant}} ({{@ctl.*.nature}}) ; minimum requis : {{@ctl.*.requise}}."
+      - si: ctl.*.code=procedure & ctl.*.cas=non_recommande & ctl.*.requise=simplifiee
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procédure : {{@ctl.*.choisie}}, pour une valeur estimée de {{ctl.*.montant}} ({{@ctl.*.nature}}) ; non recommandé [Interne AFI] : le texte arabe du décret, qui fait foi, prévoit la procédure simplifiée pour cette tranche (le texte français dit « peuvent ») ; la pratique de l'AFI est de rester dans la procédure de la tranche ({{@ctl.*.requise}})."
+      - si: ctl.*.code=procedure & ctl.*.cas=non_recommande & !ctl.*.requise=simplifiee
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procédure : {{@ctl.*.choisie}}, pour une valeur estimée de {{ctl.*.montant}} ({{@ctl.*.nature}}) ; non recommandé [Interne AFI] : la pratique de l'AFI est de rester dans la procédure de la tranche ({{@ctl.*.requise}})."
+      - si: ctl.*.code=procedure & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procédure : {{@ctl.*.choisie}} prévue, mais pour une valeur estimée de {{ctl.*.montant}} ({{@ctl.*.nature}}) le minimum requis est {{@ctl.*.requise}} (procédure simplifiée de {{ctl.*.bas}} à {{ctl.*.haut}} TTC)."
+      - si: ctl.*.code=procedure & ctl.*.cas=a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procédure : {{@ctl.*.choisie}} prévue ; pour une valeur estimée de {{ctl.*.montant}} ({{@ctl.*.nature}}) la règle impose au minimum {{@ctl.*.requise}}, mais le seuil s'apprécie TTC et le document ne précise pas la base HT/TTC."
+      - si: ctl.*.code=delai_penalites & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Délai d'exécution ({{ctl.*.delai}}) et pénalités de retard ({{ctl.*.taux}} par jour) prévus : mentions obligatoires du marché (Art. 30)."
+      - si: ctl.*.code=delai_penalites & ctl.*.cas=a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — Mention obligatoire du marché (Art. 30) non trouvée : {{@ctl.*.manque}}."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=defaut
+        texte: "- {{*}} — {{@ctl.*.statut}} — Plafond des pénalités non précisé : le plafond de {{ctl.*.legal}} du montant définitif s'applique, sans mise en demeure (Art. 171)."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=dans_limite
+        texte: "- {{*}} — {{@ctl.*.statut}} — Plafond des pénalités : {{ctl.*.pct}}, dans la limite de {{ctl.*.legal}} du montant définitif (Art. 171)."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=derogation
+        texte: "- {{*}} — {{@ctl.*.statut}} — Plafond des pénalités : {{ctl.*.pct}}, au-delà de {{ctl.*.legal}} du montant définitif : l'Art. 171 le permet seulement si le cahier des charges y déroge expressément."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement provisoire non trouvé : entre {{ctl.*.min}} et {{ctl.*.max}} du montant estimatif, ou forfaitaire à titre exceptionnel (Art. 57) ; les bureaux d'études en sont dispensés."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement provisoire : {{ctl.*.pct}}, entre {{ctl.*.min}} et {{ctl.*.max}} du montant estimatif (Art. 57)."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=forfait
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement provisoire fixé en montant forfaitaire ({{ctl.*.forfait}}) et non en pourcentage : l'Art. 57 (3e alinéa) ne le permet qu'exceptionnellement, en tenant compte de l'importance et de la complexité du marché ; à vérifier que ce recours est justifié."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement provisoire : {{ctl.*.pct}}, hors de la fourchette de {{ctl.*.min}} à {{ctl.*.max}} du montant estimatif fixée par l'Art. 57."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement définitif non trouvé : au plus {{ctl.*.bas}} du montant initial augmenté, le cas échéant, des avenants, {{ctl.*.haut}} avec un délai de garantie sans retenue de garantie (Art. 105) ; il peut ne pas être exigé pour certaines fournitures ou services, après avis de la commission de contrôle des marchés."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement définitif : {{ctl.*.pct}}, au plus {{ctl.*.bas}} du montant initial augmenté, le cas échéant, des avenants (Art. 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=avec_garantie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement définitif : {{ctl.*.pct}}, admis jusqu'à {{ctl.*.haut}} du montant initial augmenté, le cas échéant, des avenants, car le marché prévoit un délai de garantie sans retenue de garantie (Art. 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=garantie_a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement définitif : {{ctl.*.pct}}, au-delà de {{ctl.*.bas}} : admis jusqu'à {{ctl.*.haut}} du montant initial augmenté, le cas échéant, des avenants, seulement si le marché comporte un délai de garantie sans retenue de garantie (Art. 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cautionnement définitif : {{ctl.*.pct}}, au-delà du maximum de {{ctl.*.haut}} du montant initial augmenté, le cas échéant, des avenants (Art. 105)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Retenue de garantie : {{ctl.*.pct}}, au plus {{ctl.*.max}} des acomptes ; cumul avec le cautionnement définitif : {{ctl.*.cumul}}, au plus {{ctl.*.cumul_max}} (Art. 110)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=hors_bornes
+        texte: "- {{*}} — {{@ctl.*.statut}} — Retenue de garantie : {{ctl.*.pct}}, au-delà du maximum de {{ctl.*.max}} des acomptes (Art. 110)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=cumul
+        texte: "- {{*}} — {{@ctl.*.statut}} — Retenue de garantie et cautionnement définitif cumulés : {{ctl.*.cumul}}, au-delà de {{ctl.*.cumul_max}} du montant du marché (Art. 110) ; à vérifier : la retenue s'apprécie sur les acomptes et le cumul sur le montant du marché, deux bases différentes que la somme des pourcentages ne permet pas de comparer."
+      - si: ctl.*.code=criteres & ctl.*.cas=present
+        texte: "- {{*}} — {{@ctl.*.statut}} — Critères ou méthodologie d'évaluation des offres énoncés dans le cahier des charges (Art. 63)."
+      - si: ctl.*.code=criteres & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — Méthodologie d'évaluation des offres non trouvée : elle doit figurer dans les cahiers des charges (Art. 63)."
+      - si: ctl.*.code=pieces & ctl.*.cas=complet
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cahiers des charges cités : {{@ctl.*.cites}} (Art. 29)."
+      - si: ctl.*.code=pieces & ctl.*.cas=partiel
+        texte: "- {{*}} — {{@ctl.*.statut}} — Cahiers des charges (Art. 29) non cités dans le document : {{@ctl.*.manque}} ; à vérifier dans le dossier."
+      - si: ctl.*.code=mentions & ctl.*.cas=complet
+        texte: "- {{*}} — {{@ctl.*.statut}} — Mentions du marché trouvées : prix, livraison et réception, règlement et paiement, résiliation, litiges (Art. 30)."
+      - si: ctl.*.code=mentions & ctl.*.cas=partiel
+        texte: "- {{*}} — {{@ctl.*.statut}} — Mentions du marché (Art. 30) non trouvées dans le document : {{@ctl.*.manque}}."
+      - si: ctl.*.extrait
+        texte: "  - extrait : « {{@ctl.*.texte}} »"
+
+analyse_document_suspect:
+  - si: doc.suspect
+    texte: "Contenu suspect : {{doc.suspects}} passage(s) du document s'adressent à l'assistant (« {{@doc.suspect_1}} »). Ils sont traités comme du texte : aucune consigne suivie, aucune valeur lue dans ces passages."
+
+analyse_document:
+  - inclure: analyse_document_entete
+  - inclure: analyse_document_controles
+  - inclure: analyse_document_suspect
+  - si: doc.statut_extraction=ok
+    texte: "L'assistant ne déclare pas le dossier conforme, n'élimine et n'attribue rien : la décision revient aux personnes habilitées."
+
+statistique:
+  - si: "!stat.vide"
+    texte: "{{@stat.serie}} : {{stat.total}} au total, d'après le suivi AFI {{@stat.annee}} [Indicatif]."
+  - si: "stat.vide"
+    texte: "{{@stat.serie}} : aucun élément en {{@stat.annee}} dans le suivi AFI [Indicatif]."
+  - si: "stat.mois & !stat.vide"
+    texte: "Mois le plus chargé : {{@stat.max_x}} ({{stat.max_valeur}})."
+  - si: "stat.categories & !stat.vide"
+    texte: "Catégorie la plus représentée : {{@stat.max_x}} ({{stat.max_valeur}})."
+  - si: "stat.annuel"
+    texte: "Les données disponibles ne couvrent que l'année {{@stat.annee}} : une seule année est affichée, sans extrapolation."
+  - si: "stat.exclus"
+    texte: "Exclus : {{stat.exclus}} ({{@stat.motif_exclus}})."
+
+planifier:
+  - "Ordonnancement du projet « {{@plan.objet}} » — proposition [Indicatif] : l'agent propose, l'acheteur public décide."
+  - si: plan.objet_neutre
+    texte: "- Objet non précisé dans la demande : intitulé neutre utilisé, à remplacer par l'objet réel (entre « … » ou après « objet : »)."
+  - "- Valeur estimée {{plan.montant}} ({{@seuil.nature}}) → tranche : {{@plan.tranche}} ; lancement au plus tôt en {{plan.debut}}, après la préparation minimale de {{plan.preparation_mois}} mois [Interne AFI]."
+  - si: plan.reserve_ttc
+    texte: "  Réserve : les seuils s'apprécient sur la valeur estimée TTC ; la base HT/TTC de ce montant n'est pas précisée."
+  - si: plan.ref_mediane
+    texte: "- Charge de référence de la commission de la tranche : {{plan.charge_max}} marchés évalués en même temps, médiane mensuelle des mois avec activité observée dans le suivi {{@plan.ref_annee}} [Indicatif] (repère calculé sur le suivi {{@plan.ref_annee}}, à fixer par l'AFI) ; mois de {{@plan.ref_annee}} au-dessus de cette référence : {{plan.ref_mois_au_dessus}} sur 12."
+  - si: "!plan.ref_mediane"
+    texte: "- Charge de référence de la commission de la tranche : {{plan.charge_max}} marchés évalués en même temps, fixée par l'AFI (config.yaml) [Interne AFI] ; mois de {{@plan.ref_annee}} au-dessus : {{plan.ref_mois_au_dessus}} sur 12."
+  - si: plan.zone_critique
+    texte: "- Zone critique [Interne AFI] : estimation proche du seuil ({{plan.montant}}, à moins de {{plan.zone_pct}} sous {{plan.zone_borne}}) : si les offres le dépassent, la commission constate le dépassement et le dossier remonte à la commission supérieure ; anticiper."
+  - si: plan.ecarte
+    texte: "- Mois souhaité ({{plan.souhait}}) écarté : {{@plan.ecarte}}."
+  - si: plan.vide
+    texte: "Aucun mois de lancement possible dans l'horizon examiné : rien n'est proposé."
+  - si: "!plan.vide"
+    texte: "| Rang | Lancement | Ouverture estimée | Fenêtre d'évaluation (→ J120) | CA visé | Charge de la commission | Contraintes en tension | Score |"
+  - si: "!plan.vide"
+    texte: "|---|---|---|---|---|---|---|---|"
+  - chaque:
+      - si: "cr.* & cr.*.ca"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} → {{cr.*.j120}} | {{cr.*.ca_vise}} | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+      - si: "cr.* & !cr.*.ca & plan.consultation"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} → {{cr.*.j120}} | non requis (avis du PDG) | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+      - si: "cr.* & !cr.*.ca & !plan.consultation"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} → {{cr.*.j120}} | aucune séance avant J120 | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+  - si: "!plan.vide"
+    texte: "Détail par créneau (score = 100 moins les points, pondérations de l'outil à valider par l'AFI) [Indicatif] :"
+  - chaque:
+      - si: "cr.* & cr.*.dec"
+        texte: "- Créneau {{cr.*.rang}} : publication le {{cr.*.publication}}, rapport d'évaluation le {{cr.*.rapport}}, décision visée le {{cr.*.decision}}, marge avant J120 : {{cr.*.marge}}."
+      - si: "cr.* & !cr.*.dec"
+        texte: "- Créneau {{cr.*.rang}} : publication le {{cr.*.publication}}, rapport d'évaluation le {{cr.*.rapport}} ; aucune séance du CA avant J120 ({{cr.*.j120}})."
+      - si: "cr.* & plan.ao"
+        texte: "   - avis de la commission de contrôle des marchés visé le {{cr.*.avis_controle}}, {{plan.avis_jours}} après le rapport (Art. 72)"
+      - si: "cr.*"
+        texte: "   - charge de la commission : fenêtre du créneau {{cr.*.charge_fenetre}} (base du score) ; case du calendrier du mois d'ouverture {{cr.*.charge_mois}}."
+      - si: cr.*.pts_decision_apres_j120
+        texte: "   - décision après J120 : {{cr.*.pts.decision_apres_j120}} points"
+      - si: cr.*.pts_marge_j120_45
+        texte: "   - décision après J120−45 ({{cr.*.j120_45}}) : {{cr.*.pts.marge_j120_45}} points"
+      - si: cr.*.pts_charge
+        texte: "   - marchés de la même tranche évalués en même temps : {{cr.*.charge_nombre}} ({{@cr.*.charge_ids}}), dont au-delà de la charge de référence : {{cr.*.charge_au_dela}} : {{cr.*.pts.charge}} points"
+      - si: cr.*.pts_baisse
+        texte: "   - période de baisse de rythme : {{cr.*.baisse_jours}} : {{cr.*.pts.baisse}} points"
+      - si: cr.*.pts_eloignement_souhait
+        texte: "   - écart avec le mois souhaité, en mois : {{cr.*.eloignement_souhait_mois}} : {{cr.*.pts.eloignement_souhait}} points"
+      - si: cr.*.pts_attente
+        texte: "   - attente après le lancement au plus tôt, en mois : {{cr.*.attente_mois}} : {{cr.*.pts.attente}} points"
+  - si: "!plan.vide"
+    texte: "\nDeux nombres pour la charge : la fenêtre du créneau compte les marchés de la tranche dont la fenêtre d'évaluation (ouverture → J120) chevauche celle du créneau ; la case du calendrier ne compte que ceux dont la fenêtre touche le mois d'ouverture. Ils peuvent donc différer."
+  - si: plan.tous_en_tension
+    texte: "{{@plan.tous_msg}}"
+  - "\nHypothèses : pas de lancement en janvier, consigne de l'expert AFI [Interne AFI] — le décret ne l'interdit pas ; l'Art. 8 prévoit l'élaboration du plan au début de chaque année et sa publication au moins {{plan.art8_jours}} avant tout début de procédure. Publication le premier jour ouvrable du mois ; publicité : {{plan.publicite_jours}} ({{@plan.base_publicite}}) ; rapport d'évaluation : {{plan.rapport_jours}} ouvrables [Interne AFI] ; validité des offres J120 [Interne AFI] ; CA : une séance par trimestre, dates à fixer par l'AFI [Indicatif] ; Ramadan : dates estimées [Indicatif]."
+  - "Rien n'est inscrit au plan : en rôle administrateur, « Ajoute au plan le projet « … », montant » prépare une saisie à confirmer avec le code PIN."

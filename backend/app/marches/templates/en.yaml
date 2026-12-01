@@ -1,0 +1,737 @@
+# Templates in English. Same syntax, placeholders and facts as fr.yaml. Official names of the bodies are given in
+# English with the French official name in parentheses (the decree has no English version). Article label: "Art. N".
+# Proofread on 28/11.
+
+libelles:
+  plan_c_mois_exclu: "no launch in January [AFI internal]"
+  plan_c_preparation: "minimum preparation before launch [AFI internal]"
+  plan_c_plan_art8: "plan published at least 30 days before the launch (Art. 8)"
+  plan_c_publicite: "publicity period"
+  plan_c_avis_controle: "opinion of the procurement review committee (Art. 72)"
+  plan_c_validite_j120: "decision before J120, validity of the bids [AFI internal]"
+  plan_c_marge_j120_45: "decision before J120−45, monitoring margin [AFI internal]"
+  plan_c_ca: "board meeting before J120 [Indicative]"
+  plan_c_charge: "workload of the tranche's committee, compared with the reference load"
+  plan_c_baisse: "slow-down periods (Ramadan, August) [Indicative]"
+  plan_s_decision_apres_j120: "decision after J120 or no board meeting before J120"
+  plan_s_marge_j120_45: "decision after J120−45"
+  plan_s_charge: "contracts beyond the committee's reference load"
+  plan_s_baisse: "days in a slow-down period"
+  plan_s_eloignement_souhait: "distance from the requested month"
+  plan_s_attente: "wait after the earliest launch"
+  plan_tous_en_tension: "The three proposed slots are under tension: no month within the horizon examined meets every constraint. Nothing is made up: for the buyer to arbitrate (preparation, board dates, committee workload)."
+  plan_b_ramadan: "Ramadan and Eid al-Fitr (estimated dates)"
+  plan_b_aout: "August"
+  plan_aucune: "none"
+  plan_ecarte_mois_exclu: "it is a month without launches (January) [AFI internal]"
+  plan_ecarte_preparation: "it leaves less than the minimum preparation [AFI internal]"
+  plan_pub_appel_offres: "Art. 53"
+  plan_pub_simplifiee: "reasonable period of Art. 51, value set by the AFI [AFI internal]"
+  plan_pub_consultation: "value set by the AFI, the decree sets none [AFI internal]"
+  statut_conforme: "Compliant"
+  statut_anomalie: "Anomaly"
+  statut_a_verifier: "To be checked"
+  statut_non_recommande: "Not recommended (AFI practice)"
+  methode_llm: "extraction by the language model, each value confirmed by Python in its passage"
+  methode_regex: "extraction by regular expressions (no language model)"
+  methode_aucune: "no extraction"
+  extraction_ok: "text extracted"
+  extraction_pdf_scanne: "Scanned PDF: OCR not available"
+  extraction_texte_vide: "document without text"
+  doc_titre_analyse: "Draft document analysis report"
+  doc_document: "Document analysed"
+  doc_valeurs: "Extracted values (document passage quoted)"
+  doc_rejetees: "Rejected values"
+  doc_controles: "Checks against the rules"
+  doc_suspect: "Suspicious content (treated as text, no instruction followed)"
+  doc_fichier: "File"
+  doc_format: "Format"
+  doc_methode: "Extraction method"
+  doc_statut_extraction: "Extraction"
+  champ_objet: "Subject"
+  champ_montant_estime: "Estimated value"
+  champ_nature: "Nature"
+  champ_procedure: "Procedure"
+  champ_delai: "Completion period"
+  champ_taux_penalite: "Daily rate of delay penalties"
+  champ_plafond_penalites_pct: "Cap on delay penalties"
+  champ_cautionnement_provisoire_pct: "Bid security (cautionnement provisoire)"
+  champ_cautionnement_provisoire_forfait: "Lump-sum bid security"
+  champ_cautionnement_definitif_pct: "Performance security (cautionnement définitif)"
+  champ_retenue_garantie_pct: "Retention money (retenue de garantie)"
+  champ_delai_garantie: "Guarantee period"
+  champ_criteres: "Bid evaluation criteria"
+  champ_pieces: "Specification cited"
+  piece_ccag: "CCAG (general administrative clauses)"
+  piece_cctg: "CCTG (general technical clauses)"
+  piece_ccap: "CCAP (special administrative clauses)"
+  piece_cctp: "CCTP (special technical clauses)"
+  mention_prix: "prices, fixed or revisable"
+  mention_livraison_reception: "delivery and acceptance conditions"
+  mention_reglement_paiement: "settlement conditions and payment periods"
+  mention_resiliation: "termination cases and conditions"
+  mention_litiges: "dispute settlement procedures"
+  travaux: works
+  tic: IT and ICT studies, supplies and services
+  fournitures_services: supplies of goods or services
+  etudes: studies
+  consultation: the consultation procedure (Art. 5)
+  simplifiee: the simplified procedure (Art. 50)
+  appel_offres: the call for tenders (Art. 41)
+  en_evaluation: under evaluation
+  attribue_non_signe: awarded, contract not yet signed
+  attribue: awarded
+  signe: signed
+  infructueux: unsuccessful
+  ouvert: bids opened
+  en_publication: being advertised
+  non_lance: not launched
+  Réglementaire: "[Regulatory]"
+  Contractuel: "[Contractual]"
+  Interne AFI: "[AFI internal]"
+  Indicatif: "[Indicative]"
+  stat_source: "AFI tracking 2026"
+  stat_titre_lances_par_mois: "Tenders launched per month (2026)"
+  stat_titre_lances_par_annee: "Tenders launched per year (2026 only)"
+  stat_titre_montants_attribues_par_mois: "Awarded amounts per month (2026)"
+  stat_titre_montants_attribues_par_annee: "Awarded amounts per year (2026 only)"
+  stat_titre_lots_infructueux_par_mois: "Unsuccessful lots per month (2026)"
+  stat_titre_lots_infructueux_par_annee: "Unsuccessful lots per year (2026 only)"
+  stat_titre_par_statut: "Tenders by status"
+  stat_titre_par_nature: "Tenders by nature"
+  stat_titre_par_procedure: "Tenders by procedure"
+  stat_sous_titre_lances: "Month of TUNEPS publication (otherwise of bid opening)"
+  stat_sous_titre_montants_attribues: "Month of the board (CA) decision; tax basis (excl. / incl.) to be checked"
+  stat_sous_titre_lots_infructueux: "Month of the tender's bid opening"
+  stat_sous_titre_par_statut: "Status computed as of today"
+  stat_sous_titre_par_nature: "Nature inferred from the subject, to be confirmed"
+  stat_sous_titre_par_procedure: "Procedure recorded in the tracking table"
+  stat_axe_mois: "Month"
+  stat_axe_annee: "Year"
+  stat_axe_statut: "Status"
+  stat_axe_nature: "Nature"
+  stat_axe_procedure: "Procedure"
+  stat_axe_marches: "Number of tenders"
+  stat_axe_montant: "Amount (DT)"
+  stat_axe_lots: "Number of lots"
+  stat_serie_lances: "Tenders launched"
+  stat_serie_montants_attribues: "Awarded amount"
+  stat_serie_lots_infructueux: "Unsuccessful lots"
+  stat_serie_par_statut: "Tracked tenders"
+  stat_serie_par_nature: "Tracked tenders"
+  stat_serie_par_procedure: "Tracked tenders"
+  stat_exclus_lances: "tenders with no TUNEPS publication or opening date in 2026"
+  stat_exclus_montants_attribues: "awarded tenders with no amount or no board decision date in 2026"
+  stat_exclus_lots_infructueux: "unsuccessful lots with no bid opening date in 2026"
+  stat_exclus_par_statut: "tenders with no status"
+  stat_exclus_par_nature: "tenders whose nature could not be determined"
+  stat_exclus_par_procedure: "tenders with no procedure recorded"
+  stat_nature_travaux: "Works"
+  stat_nature_fournitures_services: "Supplies and services"
+  stat_nature_tic: "IT / ICT"
+  stat_nature_etudes: "Studies"
+  stat_proc_ordinaire: "Call for tenders"
+  stat_proc_simplifiee: "Simplified procedure"
+  stat_proc_cadre: "Framework agreement"
+  stat_mois_01: "January"
+  stat_mois_02: "February"
+  stat_mois_03: "March"
+  stat_mois_04: "April"
+  stat_mois_05: "May"
+  stat_mois_06: "June"
+  stat_mois_07: "July"
+  stat_mois_08: "August"
+  stat_mois_09: "September"
+  stat_mois_10: "October"
+  stat_mois_11: "November"
+  stat_mois_12: "December"
+  crit_validite_expiree: "Bid validity (J120) expired"
+  crit_validite_rouge: "Bid validity about to lapse (J120−45 passed)"
+  crit_validite_orange: "Bid validity running down (J60 passed)"
+  crit_attribue_non_signe: "Awarded, contract not signed"
+  crit_infructueux: "Unsuccessful call for tenders or lots"
+  crit_relance: "Relaunch after an unsuccessful tender"
+  crit_ecart_estimation: "Gap between estimate and awarded amount above the threshold used"
+  crit_delai_interne: "Internal deadline for the evaluation report exceeded"
+  crit_donnees_incoherentes: "Inconsistent data or data to check"
+  doc_titre_synthese: "Draft summary note for General Management"
+  doc_kpis: "Key indicators"
+  doc_critiques: "Most critical contracts"
+  doc_risques: "Risks"
+  doc_decisions: "Decisions expected"
+  doc_recommandations: "Recommendations [Indicative]"
+  phase_1: "Programming and planning"
+  phase_2: "Needs assessment and file preparation"
+  phase_3: "Choice of procedure and committee"
+  phase_4: "Advertising and competition"
+  phase_5: "Receipt and opening of bids"
+  phase_6: "Evaluation of bids"
+  phase_7: "Review, award and publication of results"
+  phase_8: "Signature, approval and notification"
+  phase_9: "Execution, acceptance and final settlement"
+  phases_courtes: "programming → needs → choice of procedure → advertising → opening → evaluation → review and award → signature → execution"
+  acteur_acheteur_public: "contracting authority (acheteur public, AFI)"
+  acteur_commission_achats_afi: "AFI purchasing committee (commission des achats de l'AFI)"
+  acteur_pdg: "AFI CEO (PDG de l'AFI), who gives an opinion"
+  acteur_commission_achats_specifique: "special purchasing committee for simplified-procedure contracts (« Commission d'achats spécifique aux marchés à procédure simplifiée »)"
+  acteur_commission_ouverture: "bid opening committee (« Commission d'ouverture des offres »)"
+  acteur_commission_evaluation: "bid evaluation committee (« Commission d'évaluation des offres »)"
+  acteur_commission_controle: "competent procurement review committee (« Commission de contrôle des marchés compétente », CM or CSM as recorded in the tracking table)"
+  acteur_conseil_administration: "AFI board of directors (conseil d'administration)"
+  acteur_titulaire: "contractor (titulaire du marché)"
+  delai_aucun: "no deadline set by the decree"
+  delai_plan_afi: "AFI forecast plan (sheet « الإستشارات »)"
+  delai_art8_plan: "plan published at least {{delai.plan_publication_jours}} before any procedure starts"
+  delai_art51_raisonnable: "reasonable period set by the contracting authority (the decree sets no duration)"
+  delai_art53_publicite: "notice published at least {{delai.publicite_ao_jours}} before the bid deadline ({{delai.publicite_ao_urgence_jours}} in duly justified cases of urgency)"
+  delai_art58_convocation: "members convened at least {{delai.convocation_jours}} before the opening, counted in working days; the session is held on the bid deadline"
+  delai_cdc_convocation: "members convened {{delai.convocation_jours}} before the opening, counted in working days (AFI specifications; the decree sets no deadline)"
+  delai_interne_rapport: "report within {{delai.rapport_interne_jours}}, counted in working days (internal parameter, to be validated — DG note not provided; never a legal deadline)"
+  delai_art72_avis: "opinion within {{delai.avis_controle_jours}} of receiving a complete file"
+  delai_j120: "bids valid until J120 (AFI monitoring parameter; the actual period is set by the tender specifications)"
+  delai_art104_reglement: "final settlement submitted no later than {{delai.reglement_definitif_jours}} after final acceptance"
+  delai_contractuel: "execution period set by the contract or the purchase order"
+  action_relance: "decide what to do next (relaunch); the decree sets no deadline"
+  action_relance_lots: "decide what to do with the unsuccessful lots (relaunch)"
+  action_publicite_ao: "publish the notice at least {{delai.publicite_ao_jours}} before the bid deadline ({{delai.publicite_ao_urgence_jours}} in duly justified cases of urgency)"
+  action_publicite_simplifiee: "publish the notice within a reasonable period set by the contracting authority (the decree sets no duration)"
+  action_convocation: "convene the committee at least {{delai.convocation_jours}} before the opening, counted in working days"
+  action_ouverture: "bid opening session, held on the bid deadline"
+  action_envoi_evaluation: "send the bids to the evaluation committee"
+  action_rapport_evaluation: "draw up the evaluation report: internal deadline of {{delai.rapport_interne_jours}}, counted in working days (DG note not provided, to be validated; never a legal deadline)"
+  action_cloture_j120_45: "complete the evaluation before the J120−45 monitoring point"
+  action_transmission_controle: "send the report to the competent review committee, which gives its opinion within {{delai.avis_controle_jours}} of receiving a complete file"
+  action_avis_controle: "opinion of the review committee (once the file is submitted), within {{delai.avis_controle_jours}} of receiving a complete file"
+  action_proposition_attribution: "the committee proposes the award to the contracting authority, which decides"
+  action_decision_ca: "board of directors' resolution (the decree sets no deadline; constraint: validity of the bids)"
+  action_signature: "signature, approval and notification of the contract by the authorised persons, before the bids expire (J120)"
+  action_signature_apres_verification: "signature, approval and notification of the contract by the authorised persons, once the validity of the bids is confirmed"
+  action_verifier_validite: "check the validity of the bids under the tender specifications: J120 has passed"
+  action_validite_offres: "bids valid until J120 (AFI monitoring parameter; the actual period is set by the tender specifications)"
+  action_execution: "monitor execution: contractual deadlines, service orders, acceptances"
+  action_paiements: "certification, payment order and payment within the regulatory deadlines"
+  action_penalites_avenants: "monitor delay penalties and any amendments"
+  action_reglement_definitif: "submit the final settlement no later than {{delai.reglement_definitif_jours}} after final acceptance"
+  jalon_publication: "notice publication (assumed date)"
+  jalon_date_limite_offres_ao: "bid deadline and opening, earliest possible date: the notice must be published at least {{delai.publicite_ao_jours}} before it (Art. 53)"
+  jalon_date_limite_offres: "bid deadline and opening: reasonable period set by the contracting authority (the decree sets no duration)"
+  jalon_convocation: "committee convened at least {{delai.convocation_jours}} before the opening, counted in working days"
+  jalon_rapport_evaluation: "evaluation report: internal deadline of {{delai.rapport_interne_jours}}, counted in working days (internal parameter, to be validated — DG note not provided; never a legal deadline)"
+  jalon_avis_controle: "opinion of the competent procurement review committee within {{delai.avis_controle_jours}} of receiving a complete file (Art. 72)"
+  jalon_validite_offres: "bids valid until J120 (AFI monitoring parameter; the actual period is set by the tender specifications)"
+  niveau_faible: "low"
+  niveau_modere: "moderate"
+  niveau_eleve: "high"
+
+seuil_procedure:
+  - si: outil.bandes_art50
+    texte: "Thresholds for {{@seuil.nature}} (estimated value, taxes included): consultation below {{seuil.consultation_en_dessous_de}} (Art. 5); simplified procedure from {{seuil.simplifiee_de}} to {{seuil.simplifiee_a}}, both bounds included (Art. 50); call for tenders above {{seuil.appel_offres_au_dela_de}} (Art. 41)."
+  - si: seuil.statut=conforme
+    texte: "Compliant procedure: for {{seuil.montant}} ({{@seuil.nature}}), the minimum required is {{@seuil.procedure_requise}}; the chosen procedure, {{@seuil.procedure_choisie}}, meets it."
+  - si: seuil.statut=non_recommande & seuil.procedure_requise=simplifiee
+    texte: "Not recommended [AFI internal]: the Arabic text of the decree, which prevails, provides for the simplified procedure for this tranche (the French text says “peuvent”); AFI practice is to stay within the procedure of the tranche. For {{seuil.montant}} ({{@seuil.nature}}): {{@seuil.procedure_requise}} rather than {{@seuil.procedure_choisie}}, which is heavier."
+  - si: seuil.statut=non_recommande & !seuil.procedure_requise=simplifiee
+    texte: "Not recommended [AFI internal]: AFI practice is to stay within the procedure of the tranche. For {{seuil.montant}} ({{@seuil.nature}}): {{@seuil.procedure_requise}} rather than {{@seuil.procedure_choisie}}, which is heavier."
+  - si: seuil.statut=anomalie
+    texte: "Anomaly: for {{seuil.montant}} ({{@seuil.nature}}), {{@seuil.procedure_choisie}} is not sufficient; the minimum required is {{@seuil.procedure_requise}}."
+  - si: seuil.statut=a_verifier
+    texte: "To be checked by the contracting authority: for {{seuil.montant}} ({{@seuil.nature}}), the rule requires at least {{@seuil.procedure_requise}}, whereas {{@seuil.procedure_choisie}} was used."
+  - si: seuil.statut=a_verifier & seuil.reserve_estimee
+    texte: "Caveat: the threshold applies to the estimated value, not to the contract amount."
+  - si: seuil.statut=a_verifier & seuil.reserve_ttc
+    texte: "Caveat: the threshold is expressed taxes included, and it is not known whether this amount includes taxes."
+  - si: seuil.statut=a_verifier & seuil.reserve_ht
+    texte: "Caveat: the threshold is expressed taxes included; this amount excludes taxes."
+  - si: seuil.base_ttc
+    texte: "Declared basis of the amount: taxes included."
+  - si: seuil.statut=nature_a_confirmer
+    texte: "The type of contract must be confirmed by the contracting authority: the outcome depends on it, and the tool does not decide on its own."
+  - si: outil.recommander_procedure & !outil.verifier_procedure
+    texte: "For {{seuil.montant}} ({{@seuil.nature}}), the minimum required procedure is {{@seuil.procedure}}."
+  - si: outil.recommander_procedure
+    texte: "Simplified procedure for this type of contract: from {{seuil.bande_min}} to {{seuil.bande_max}}, taxes included, both bounds included (Art. 50)."
+  - si: seuil.zone_critique
+    texte: "Critical zone [AFI internal]: the estimate is close to the threshold ({{seuil.montant}}, within {{seuil.zone_pct}} below {{seuil.zone_borne}}): if the offers exceed it, the commission records the excess and the file goes up to the higher commission; anticipate."
+  - inclure: commission
+
+commission:
+  - si: commission.tranche
+    texte: "Committee of the estimate's tranche [AFI internal]: that of {{@commission.procedure}}, not of the chosen procedure; the assignment is made on the initial estimate."
+  - si: commission.pour_requise
+    texte: "Committee(s) shown are those of the required procedure ({{@commission.procedure}}), not of the chosen one: the latter is not confirmed compliant with the thresholds."
+  - si: commission.procedure=simplifiee
+    texte: "In the simplified procedure, bids are opened and evaluated by the special purchasing committee for simplified-procedure contracts (« Commission d'achats spécifique aux marchés à procédure simplifiée ») (Art. 51): at least {{commission.membres_min_commission_achats}} members from the contracting authority's staff, chair included."
+  - si: commission.procedure=simplifiee
+    texte: "Quorum: « بحضور أغلبية أعضائها » (a majority) in the Arabic text, « tous ses membres » (all members) in the French version. This discrepancy is flagged; the Arabic text published in the Official Gazette (JORT) prevails."
+  - si: commission.procedure=simplifiee
+    texte: "The decree sets no notice period for convening this committee; the AFI specifications [AFI internal] require {{commission.convocation_jours_ouvrables_cdc}}, counted in working days, as for the bid opening committee in calls for tenders. The committee makes proposals to the contracting authority, which decides."
+  - si: commission.procedure=appel_offres
+    texte: "Call for tenders: the bid opening committee (« Commission d'ouverture des offres ») ({{commission.membres_commission_ouverture}} members, chair included) is convened at least {{commission.convocation_jours_ouvrables}} before the opening, counted in working days; quorum: a majority of members, with the chair present; the session is held on the bid deadline (Art. 58)."
+  - si: commission.procedure=appel_offres
+    texte: "Evaluation is carried out by the bid evaluation committee (« Commission d'évaluation des offres ») (Art. 63 to 71); the competent procurement review committee (« Commission de contrôle des marchés compétente ») then gives its opinion within {{commission.delai_avis_controle_jours}} of receiving a complete file (Art. 72)."
+  - si: commission.procedure=appel_offres
+    texte: "CM or CSM: taken as recorded in the « CM / CSM » column of the AFI tracking table, never inferred."
+  - si: commission.procedure=consultation
+    texte: "Consultation (Art. 5): reviewed by the AFI purchasing committee (commission des achats de l'AFI), then the CEO (PDG) gives an opinion; this process is taken from the AFI forecast plan (sheet « الإستشارات ») {{@etiquette.commission_competente}}."
+
+penalites:
+  - "Delay penalties: {{penalites.montant_ht}} excl. tax × {{penalites.taux}} × {{penalites.jours_retard}} = {{penalites.calculees}}."
+  - si: penalites.plafonnees
+    texte: "This amount exceeds the cap of {{penalites.plafond_pct}} of the final contract amount ({{penalites.plafond}}): penalties actually applied: {{penalites.retenues}} (Art. 171)."
+  - si: "!penalites.plafonnees"
+    texte: "This amount is below the cap of {{penalites.plafond_pct}} of the final contract amount ({{penalites.plafond}}): penalties actually applied: {{penalites.retenues}} (Art. 171)."
+  - "Penalties apply without prior formal notice; the cap applies unless the tender specifications provide otherwise. Daily rate: as set in the contract [Contractual]; calculation method: AFI note « غرامات التأخير » [AFI internal]."
+
+avenant:
+  - "Change in contract volume: {{avenant.variation_pct}}."
+  - "Initial amount {{avenant.montant_initial}} → new amount {{avenant.montant_nouveau}}."
+  - si: avenant.statut=avenant_avis_prealable
+    texte: "The change exceeds {{avenant.seuil_art85_pct}} (increase or decrease): prepare a draft amendment and submit it to the competent procurement review committee (Commission de contrôle des marchés compétente) for its prior opinion before any implementation (Art. 85). This is not a prohibition."
+  - si: avenant.statut=dans_la_limite
+    texte: "The change does not exceed {{avenant.seuil_art85_pct}}: no prior opinion is required under Art. 85."
+  - si: "!avenant.au_dela_limite"
+    texte: "Change within the limit set in the tender specifications ({{avenant.limite_cdc_pct}}): the contractor cannot object (Art. 84)."
+  - si: avenant.au_dela_limite & avenant.hausse
+    texte: "Increase beyond the limit set in the tender specifications ({{avenant.limite_cdc_pct}}): the contractor may request termination without compensation, in writing, within {{avenant.delai_resiliation_jours}} of receiving the document ordering the increase (Art. 84)."
+  - si: avenant.au_dela_limite & !avenant.hausse
+    texte: "Decrease beyond the limit set in the tender specifications ({{avenant.limite_cdc_pct}}): the contractor may request termination, or compensation agreed amicably or set by the competent court (Art. 84)."
+  - "Any change to the contract clauses requires a written amendment, after approval by the competent procurement review committee (Art. 87)."
+
+alertes_delais:
+  - si: alertes.aucune
+    texte: "No alert for this criterion today."
+  - si: "!alertes.aucune"
+    texte: "{{alertes.nombre}} alert(s) today:"
+  - inclure: alerte
+  - si: "!alertes.aucune"
+    texte: "J60 / J90 / J120 / J120−45: AFI monitoring parameters; the actual validity period of the bids is set by the tender specifications of each contract."
+
+alerte:
+  - chaque:
+      - si: alerte.*.EVALUATION_VALIDITE_OFFRES & !validite.*=expiree
+        texte: "- {{*}}: under evaluation for {{marche.*.jours_en_evaluation}}; J120−45 monitoring point on {{marche.*.j120_moins_45}}; bids valid until {{marche.*.expiration_offres}} ({{marche.*.jours_avant_expiration}} left)."
+      - si: alerte.*.EVALUATION_VALIDITE_OFFRES & validite.*=expiree
+        texte: "- {{*}}: under evaluation for {{marche.*.jours_en_evaluation}}; bid validity (J120) expired on {{marche.*.expiration_offres}}."
+      - si: alerte.*.RAPPORT_EVALUATION_INTERNE
+        texte: "- {{*}}: the AFI internal deadline of {{delai.rapport_interne_jours}} (working days) for the evaluation report has been exceeded since {{marche.*.echeance_rapport_interne}} (internal parameter, to be validated — DG note not provided; never a legal deadline)."
+      - si: alerte.*.ATTENTE_SIGNATURE
+        texte: "- {{*}}: awarded and approved by board resolution no. {{marche.*.num_ca}} of {{marche.*.date_ca}}; contract not yet signed."
+      - si: alerte.*.ATTENTE_SIGNATURE & validite.*=expiree
+        texte: "  J120 (indicative) passed on {{marche.*.expiration_offres}}: check the validity of the bids under the tender specifications."
+      - si: alerte.*.INFRUCTUEUX & marche.*.infructueux_total
+        texte: "- {{*}}: unsuccessful call for tenders."
+      - si: alerte.*.INFRUCTUEUX & !marche.*.infructueux_total
+        texte: "- {{*}}: {{marche.*.lots_infructueux}} unsuccessful lot(s) out of {{marche.*.lots}}."
+      - si: alerte.*.INFRUCTUEUX
+        texte: "  {{*}}: launch no. {{marche.*.lancement}}."
+      - si: alerte.*.PLAN_NON_LANCE
+        texte: "- Plan no. {{plan.*.numero}} (calls-for-tenders sheet) « {{plan.*.objet}} »: launch planned in {{plan.*.mois_lancement}} not done (no launched marché matched to this line in the tracking table) [AFI internal]."
+      - si: alerte.*.PLAN_NON_LANCE & plan.*.cdc
+        texte: "  Specifications (cahier des charges) planned in {{plan.*.mois_cdc}}."
+
+marches_statut:
+  - si: outil.kpis
+    texte: "As of {{kpis.date_reference}}: {{kpis.marches_suivis}} contracts tracked, including {{kpis.nombre_en_evaluation}} under evaluation and {{kpis.nombre_attribues_non_signes}} awarded but not yet signed."
+  - si: outil.kpis & kpis.taux_calculable
+    texte: "Unsuccessful-tender rate: {{kpis.taux_infructuosite}} (unsuccessful lots / lots with an outcome) [Indicative]."
+  - si: marches.aucun
+    texte: "No contract matches this criterion in the AFI data."
+  - si: "!marches.aucun & outil.rechercher_marches"
+    texte: "{{marches.nombre}} contract(s):"
+  - si: statut.*=en_evaluation
+    texte: "- {{*}}: under evaluation for {{marche.*.jours_en_evaluation}}; bids valid until {{marche.*.expiration_offres}} ({{marche.*.jours_avant_expiration}} left)."
+  - si: "!statut.*=en_evaluation & outil.rechercher_marches"
+    texte: "- {{*}}: {{@statut.*}}."
+  - si: statut.*=en_evaluation
+    texte: "Bid expiry date = J120, an AFI monitoring parameter [AFI internal]; the actual period is set by the tender specifications."
+
+ecart_estimation:
+  - si: ecarts.aucun
+    texte: "No gap can be computed: no awarded contract is matched with a line of the plan."
+  - si: "!ecarts.aucun"
+    texte: "{{ecarts.nombre}} gap(s) between the plan estimate and the awarded amount [Indicative]:"
+  - "- {{*}}: estimated {{ecart.*.estime}}, awarded {{ecart.*.attribue}} ({{ecart.*.pct}})."
+  - si: ecart.*.change
+    texte: "  {{*}}: procedure in the plan: {{@ecart.*.procedure_plan}}; procedure followed: {{@ecart.*.procedure_suivi}}."
+  - si: "!ecarts.aucun"
+    texte: "Caveat: the plan does not say whether the estimates include taxes; the tax basis of the awarded amounts must be checked."
+
+fractionnement:
+  - "Contract splitting is prohibited: purchases must not be split in order to avoid written contracts or their review by the competent procurement review committee (Art. 9)."
+
+etapes_procedure:
+  - "Steps of {{@etapes.procedure}}, following the contract life cycle in the AFI specifications (section V) [AFI internal]:"
+  - si: "etape.*"
+    texte: "{{*}}. {{@etape.*.phase}} — {{@etape.*.acteur}}{{@etape.*.base}}; deadline: {{@etape.*.delai}} {{@etape.*.etiquette_delai}}"
+  - "The assistant only prepares and checks; award, approval, signature, notification and payment remain with the authorised persons and bodies."
+
+etapes_procedure_tableau:
+  - "Steps of {{@etapes.procedure}} (AFI specifications, section V) [AFI internal]:"
+  - ""
+  - "| No. | Phase | Actor | Basis | Deadline |"
+  - "|---|---|---|---|---|"
+  - si: "etape.*"
+    texte: "| {{*}} | {{@etape.*.phase}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | {{@etape.*.delai}} {{@etape.*.etiquette_delai}} |"
+
+etapes_procedure_bref:
+  - "Steps of {{@etapes.procedure}}: {{@phases_courtes}}."
+  - "Opening: {{@etape.5.acteur}}; evaluation: {{@etape.6.acteur}}."
+  - "Opening deadline: {{@etape.5.delai}} {{@etape.5.etiquette_delai}}"
+
+prochaines_etapes:
+  - "Contract {{@prochaines.reference}} ({{@prochaines.statut}}): next steps"
+  - si: "etape.* & etape.*.depassee"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}}; deadline passed on {{etape.*.echeance}} {{@etape.*.etiquette}}"
+  - si: "etape.* & etape.*.echeance & !etape.*.depassee"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}}; deadline: {{etape.*.echeance}} {{@etape.*.etiquette}}"
+  - si: "etape.* & !etape.*.echeance"
+    texte: "{{*}}. {{@etape.*.action}} — {{@etape.*.acteur}}{{@etape.*.base}} {{@etape.*.etiquette}}"
+  - "Decisions (award, approval, signature, notification, payment) remain with the authorised persons and bodies."
+
+prochaines_etapes_tableau:
+  - "Contract {{@prochaines.reference}} ({{@prochaines.statut}}): next steps"
+  - ""
+  - "| No. | Step | Actor | Basis | Deadline |"
+  - "|---|---|---|---|---|"
+  - si: "etape.* & etape.*.echeance"
+    texte: "| {{*}} | {{@etape.*.action}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | {{etape.*.echeance}} {{@etape.*.etiquette}} |"
+  - si: "etape.* & !etape.*.echeance"
+    texte: "| {{*}} | {{@etape.*.action}} | {{@etape.*.acteur}} | {{@etape.*.base_t}} | — {{@etape.*.etiquette}} |"
+
+preparer_marche:
+  - "Contract preparation — draft to be validated by the contracting authority:"
+  - si: prep.quantite & prep.designation
+    texte: "- Need: {{prep.quantite}} × {{@prep.designation}}; type of contract: {{@seuil.nature}} {{@etiquette.classer_nature}}, to be confirmed by the contracting authority."
+  - si: "!prep.quantite"
+    texte: "- Type of contract: {{@seuil.nature}} {{@etiquette.classer_nature}}, to be confirmed by the contracting authority."
+  - si: "!prep.montant"
+    texte: "- Procedure by estimated value (taxes included):"
+  - si: "!prep.montant"
+    texte: "| Estimated value, taxes included | Minimum procedure |"
+  - si: "!prep.montant"
+    texte: "|---|---|"
+  - si: "!prep.montant"
+    texte: "| below {{seuil.consultation_en_dessous_de}} | consultation (Art. 5) |"
+  - si: "!prep.montant"
+    texte: "| from {{seuil.simplifiee_de}} to {{seuil.simplifiee_a}}, both bounds included | simplified procedure (Art. 50) |"
+  - si: "!prep.montant"
+    texte: "| above {{seuil.appel_offres_au_dela_de}} | call for tenders (Art. 41) |"
+  - si: "!prep.montant"
+    texte: "To continue, please give the estimated value of the contract, taxes included; I will then set out the procedure, the committee, the steps, the file documents and the timeline."
+  - si: prep.montant
+    texte: "- Estimated value: {{seuil.montant}} → minimum required procedure: {{@seuil.procedure}}."
+  - si: prep.montant & seuil.zone_critique
+    texte: "Critical zone [AFI internal]: the estimate is close to the threshold ({{seuil.montant}}, within {{seuil.zone_pct}} below {{seuil.zone_borne}}): if the offers exceed it, the commission records the excess and the file goes up to the higher commission; anticipate."
+  - si: prep.montant & !prep.ttc
+    texte: "  Caveat: thresholds apply to the estimated value including taxes, and it is not known whether this amount includes taxes."
+  - inclure: commission
+  - si: outil.etapes_procedure
+    texte: "- Steps: {{@phases_courtes}} (step-by-step detail in the preparation sheet)."
+  - si: outil.pieces_dossier
+    texte: "- File documents (generic list, to be adapted): general and particular administrative and technical specifications (CCAG, CCTG, CCAP, CCTP) (Art. 29); the contract must include the mandatory particulars of Art. 30 (parties, subject, fixed or revisable price, completion period and delay penalties, acceptance, payment, termination, disputes, assigned public accountant…)."
+  - si: outil.calendrier_indicatif
+    texte: "- Indicative timeline [Indicative], assuming the notice is published on {{cal.C1.date}}:"
+  - si: "cal.* & cal.*.date"
+    texte: "  - {{@cal.*.jalon}} {{@cal.*.etiquette}}: {{cal.*.date}}"
+  - si: "cal.* & !cal.*.date"
+    texte: "  - {{@cal.*.jalon}} {{@cal.*.etiquette}}"
+  - si: prep.non_programme
+    texte: "- 2026 procurement plan: no line with the same subject → unplanned contract, to be checked by the contracting authority [Indicative]."
+  - si: "rapp.* & rapp.*.proche & rapp.*.plan"
+    texte: "- 2026 procurement plan: line no. {{@rapp.*.numero}} « {{@rapp.*.objet}} », estimated at {{rapp.*.cout}} (tax basis not specified) — match to be confirmed [Indicative]."
+  - si: "rapp.* & rapp.*.proche & !rapp.*.plan"
+    texte: "- Already in the 2026 tracking table: {{@rapp.*.reference}} « {{@rapp.*.objet}} » ({{@rapp.*.statut}}) — same need? To be checked [Indicative]."
+  - si: prep.fractionnement
+    texte: "- Contract splitting is prohibited: purchases must not be split in order to avoid written contracts or their review by the competent procurement review committee (Art. 9). Purchases of the same type in 2026, to be examined by the contracting authority:"
+  - si: "rapp.* & !rapp.*.proche"
+    texte: "  - {{@rapp.*.reference}} « {{@rapp.*.objet}} » ({{@rapp.*.statut}})"
+  - "The assistant only prepares and checks; it does not launch, award, approve or sign anything. Full sheet: “Draft preparation sheet — PROJET À VALIDER”."
+
+analyse_avancement:
+  - "Progress analysis — draft to be validated by the contracting authority:"
+  - si: "avancement.en_retard"
+    texte: "- Physical progress {{avancement.pct_realise}} against {{avancement.pct_delai}} of the contractual time elapsed: {{avancement.ecart_points}} points behind; performance index {{avancement.indice}} (progress ÷ elapsed time; 1 = on schedule) [Indicative]."
+  - si: "!avancement.en_retard"
+    texte: "- Physical progress {{avancement.pct_realise}} against {{avancement.pct_delai}} of the contractual time elapsed: performance index {{avancement.indice}}, no delay at the current pace [Indicative]."
+  - si: "avancement.delai_depasse"
+    texte: "- The contractual completion period has already expired and the work is not yet complete."
+  - si: "avancement.en_retard & avancement.projection_pct & !avancement.projection_jours"
+    texte: "- At the current pace, completion would take {{avancement.duree_projetee_pct}} of the contractual period (linear projection) [Indicative]."
+  - si: "avancement.en_retard & avancement.projection_jours"
+    texte: "- Contractual period {{avancement.delai_contractuel_jours}}, of which {{avancement.jours_ecoules}} elapsed; at the current pace, projected duration {{avancement.duree_projetee_jours}} ({{avancement.duree_projetee_pct}} of the period), i.e. a projected delay of {{avancement.retard_projete_jours}} (linear projection) [Indicative]."
+  - si: "avancement.penalites"
+    texte: "- Projected delay penalties: {{penalites.montant_ht}} excl. tax × {{penalites.taux}} × {{penalites.jours_retard}} = {{penalites.calculees}}; rate set by the contract [Contractual]."
+  - si: "avancement.penalites & penalites.plafonnees"
+    texte: "  This exceeds the cap of {{penalites.plafond_pct}} of the final contract amount ({{penalites.plafond}}): penalties capped at {{penalites.retenues}} (Art. 171)."
+  - si: "avancement.penalites & !penalites.plafonnees"
+    texte: "  This stays below the cap of {{penalites.plafond_pct}} of the final contract amount ({{penalites.plafond}}): {{penalites.retenues}} (Art. 171)."
+  - "- Risk level: {{@avancement.niveau}} [Indicative] — thresholds set by the tool, to be validated by AFI: index ≥ {{avancement.seuil_faible}} low, ≥ {{avancement.seuil_modere}} moderate, below that high; period expired or penalties capped: high."
+  - si: "avancement.en_retard"
+    texte: "- Actions to propose to the contracting authority (the assistant decides nothing):"
+  - si: "avancement.action.suivi_rapproche"
+    texte: "  - close monitoring: progress meetings and regular progress reviews with the contractor [Indicative];"
+  - si: "avancement.action.planning_rattrapage"
+    texte: "  - ask the contractor for a recovery schedule, under the specifications [Contractual];"
+  - si: "avancement.action.ordre_service"
+    texte: "  - service order giving formal notice to keep to the schedule, under the contract's CCAG / CCAP (the decree does not govern service orders) [Contractual];"
+  - si: "avancement.action.verifier_suspension"
+    texte: "  - check any stop and restart service orders or suspensions notified: they change the period to be taken into account [Contractual];"
+  - si: "avancement.action.retard_imputable_acheteur"
+    texte: "  - if the delay is attributable to the contracting authority, the contractor may be compensated under the conditions of the specifications (Art. 86);"
+  - si: "avancement.action.avenant_delai"
+    texte: "  - extending the completion period: only by an amendment, after the opinion of the competent procurement review committee (Art. 83);"
+  - si: "avancement.action.penalites"
+    texte: "  - if the delay is confirmed at the deadline: penalties apply without prior formal notice, within the cap (Art. 171)."
+  - si: "avancement.action.suivi_normal"
+    texte: "- Proposed action: continue normal monitoring of performance [Indicative]."
+  - "Assumption: constant pace until completion. The assistant does not notify, extend or apply anything: the decision rests with the contracting authority."
+
+criticite_marches:
+  - si: crit.vide
+    texte: "No contract shows any criticality criterion today ({{crit.evalues}} evaluated)."
+  - si: "!crit.vide"
+    texte: "Most critical contracts on {{crit.date}}: {{crit.nombre}} of {{crit.critiques}} contracts meeting at least one criterion ({{crit.evalues}} evaluated). Score = sum of the points of the criteria met [Indicative]:"
+  - chaque:
+      - si: crit.*
+        texte: "{{crit.*.rang}}. {{*}} — score {{crit.*.score}} ({{@crit.*.statut}})"
+      - si: crit.*.validite_expiree
+        texte: "   - bid validity (J120) expired on {{crit.*.expiration}}, {{crit.*.jours_depasses}} ago [AFI internal]: +{{crit.*.pts.validite_expiree}} points"
+      - si: crit.*.validite_rouge
+        texte: "   - bids valid until {{crit.*.expiration}} ({{crit.*.jours_restants}} left), J120−45 point passed [AFI internal]: +{{crit.*.pts.validite_rouge}} points"
+      - si: crit.*.validite_orange
+        texte: "   - bids valid until {{crit.*.expiration}} ({{crit.*.jours_restants}} left), J60 passed [AFI internal]: +{{crit.*.pts.validite_orange}} points"
+      - si: crit.*.attribue_non_signe
+        texte: "   - awarded, contract not signed: +{{crit.*.pts.attribue_non_signe}} points"
+      - si: crit.*.infructueux & crit.*.infructueux_total
+        texte: "   - unsuccessful call for tenders: +{{crit.*.pts.infructueux}} points"
+      - si: crit.*.infructueux & !crit.*.infructueux_total
+        texte: "   - {{crit.*.lots_infructueux}} unsuccessful lot(s) out of {{crit.*.lots}}: +{{crit.*.pts.infructueux}} points"
+      - si: crit.*.relance
+        texte: "   - launch no. {{crit.*.lancement}}: +{{crit.*.pts.relance}} points"
+      - si: crit.*.ecart_estimation
+        texte: "   - gap between the plan estimate and the awarded amount: {{crit.*.ecart_pct}} (tax basis to be checked): +{{crit.*.pts.ecart_estimation}} points"
+      - si: crit.*.delai_interne
+        texte: "   - AFI internal deadline for the evaluation report exceeded since {{crit.*.echeance}} (internal, never legal) [AFI internal]: +{{crit.*.pts.delai_interne}} points"
+      - si: crit.*.inc_sans_plan
+        texte: "   - data to check: contract with no matching line in the plan provided: +{{crit.*.pts.donnees_incoherentes}} points"
+      - si: crit.*.inc_dates
+        texte: "   - data to check: inconsistent dates in the tracking table: +{{crit.*.pts.donnees_incoherentes}} points"
+  - si: "!crit.vide"
+    texte: "Scores and weights are indicative, set by the tool and to be validated by AFI. J120 is an AFI internal monitoring parameter [AFI internal]; the actual bid validity period is set by the tender specifications. The assistant only ranks: it does not award, approve or sign anything."
+
+synthese_dg_kpis:
+  - "- {{synth.marches_suivis}} contracts tracked, of which {{synth.en_evaluation}} under evaluation and {{synth.attribues_non_signes}} awarded but not signed."
+  - "- 2026 plan: {{synth.realises}} calls for tenders launched out of {{synth.programmes}} planned ({{synth.taux_realises_pct}})."
+  - "- Unsuccessful-tender rate: {{synth.taux_infructuosite_pct}}; {{synth.infructueux}} contract(s) entirely unsuccessful."
+  - "- Awarded amount: {{synth.montant_attribue_dt}} (tax basis to be checked)."
+  - "- {{synth.non_programmes_a_verifier}} tracked contract(s) with no matching line in the plan provided: to be checked."
+
+synthese_dg_risques:
+  - si: risque.aucun
+    texte: "No risk identified today among the criteria monitored."
+  - si: risque.validite_offres
+    texte: "- Bid validity: {{risque.validite_offres.nombre}} contract(s) whose bids are close to lapsing (J120−45 passed) or past J120: {{@risque.validite_offres.refs}} [AFI internal]."
+  - si: risque.attente_signature
+    texte: "- Awarded contracts not signed: {{risque.attente_signature.nombre}} contract(s): {{@risque.attente_signature.refs}}."
+  - si: risque.infructuosite
+    texte: "- Unsuccessful tenders and relaunches: {{risque.infructuosite.nombre}} contract(s): {{@risque.infructuosite.refs}}."
+  - si: risque.ecarts
+    texte: "- Gap between estimate and awarded amount above {{crit.seuil_ecart}}: {{risque.ecarts.nombre}} contract(s): {{@risque.ecarts.refs}} (caveat: tax basis to be checked)."
+  - si: risque.donnees
+    texte: "- Data to check (no matching plan line, inconsistent dates): {{risque.donnees.nombre}} contract(s): {{@risque.donnees.refs}}."
+
+synthese_dg_decisions:
+  - si: risque.aucun
+    texte: "- No particular decision expected."
+  - si: risque.validite_offres
+    texte: "- Close the evaluations under way before the bids lapse, and have the bid validity checked for contracts past J120, under the tender specifications."
+  - si: risque.attente_signature
+    texte: "- Decide on the follow-up to the signature of the awarded contracts: signing remains with the authorised persons."
+  - si: risque.infructuosite
+    texte: "- Decide how to follow up unsuccessful tenders: relaunch or another route, in compliance with the decree."
+  - si: risque.ecarts
+    texte: "- Take note of the gaps between estimate and award, and have the tax basis of the amounts confirmed."
+  - si: risque.donnees
+    texte: "- Have the tracking data corrected (contracts missing from the plan, inconsistent dates)."
+
+synthese_dg_recommandations:
+  - si: risque.aucun
+    texte: "- Continue routine monitoring."
+  - si: risque.validite_offres
+    texte: "- Handle the top-ranked contracts first and set a latest closing date before J120 for every evaluation under way."
+  - si: risque.attente_signature
+    texte: "- Schedule the presentation of the contracts for signature and check bid validity before each signature."
+  - si: risque.infructuosite
+    texte: "- Analyse the causes of repeated unsuccessful tenders (estimate, specifications, lot structure) before any relaunch."
+  - si: risque.ecarts
+    texte: "- Check the tax basis of the plan estimate before interpreting the gaps."
+  - si: risque.donnees
+    texte: "- Complete the plan or the tracking table for unmatched contracts (some may belong to another plan)."
+
+synthese_dg:
+  - "Summary note for General Management on {{synth.date}} — draft to be validated [Indicative]:"
+  - "Key indicators:"
+  - inclure: synthese_dg_kpis
+  - inclure: criticite_marches
+  - "Risks:"
+  - inclure: synthese_dg_risques
+  - "Decisions expected from management (the assistant does not decide, approve or sign anything):"
+  - inclure: synthese_dg_decisions
+  - "Recommendations [Indicative]:"
+  - inclure: synthese_dg_recommandations
+
+analyse_document_entete:
+  - si: doc.statut_extraction=pdf_scanne
+    texte: "Scanned PDF: OCR not available. The document « {{@doc.fichier}} » has no text layer: no value extracted, no check. Please upload a text version (text PDF, DOCX or XLSX)."
+  - si: doc.statut_extraction=texte_vide
+    texte: "The document « {{@doc.fichier}} » contains no text: no value extracted, no check."
+  - si: doc.statut_extraction=ok
+    texte: "Analysis of the document « {{@doc.fichier}} » — draft to be validated: {{doc.anomalie}} anomaly(ies), {{doc.a_verifier}} point(s) to check, {{doc.conforme}} compliant check(s). Values extracted with their quoted passage ({{@doc.methode}}); verdicts come from the rules of the decree, never from the document."
+  - si: doc.statut_extraction=ok & doc.avec_non_recommande
+    texte: "Of which {{doc.non_recommande}} check(s) are « not recommended » according to AFI practice [AFI internal]: these are not anomalies."
+
+analyse_document_controles:
+  - chaque:
+      - si: ctl.*.code=procedure & ctl.*.cas=incomplet
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procedure and thresholds (Art. 50): check impossible, missing or unrecognised information: {{@ctl.*.manque}}."
+      - si: ctl.*.code=procedure & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procedure: {{@ctl.*.choisie}}, for an estimated value of {{ctl.*.montant}} ({{@ctl.*.nature}}); minimum required: {{@ctl.*.requise}}."
+      - si: ctl.*.code=procedure & ctl.*.cas=non_recommande & ctl.*.requise=simplifiee
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procedure: {{@ctl.*.choisie}}, for an estimated value of {{ctl.*.montant}} ({{@ctl.*.nature}}); not recommended [AFI internal]: the Arabic text of the decree, which prevails, provides for the simplified procedure for this tranche (the French text says “peuvent”); AFI practice is to stay within the procedure of the tranche ({{@ctl.*.requise}})."
+      - si: ctl.*.code=procedure & ctl.*.cas=non_recommande & !ctl.*.requise=simplifiee
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procedure: {{@ctl.*.choisie}}, for an estimated value of {{ctl.*.montant}} ({{@ctl.*.nature}}); not recommended [AFI internal]: AFI practice is to stay within the procedure of the tranche ({{@ctl.*.requise}})."
+      - si: ctl.*.code=procedure & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procedure: {{@ctl.*.choisie}} planned, but for an estimated value of {{ctl.*.montant}} ({{@ctl.*.nature}}) the minimum required is {{@ctl.*.requise}} (simplified procedure from {{ctl.*.bas}} to {{ctl.*.haut}} including tax)."
+      - si: ctl.*.code=procedure & ctl.*.cas=a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — Procedure: {{@ctl.*.choisie}} planned; for an estimated value of {{ctl.*.montant}} ({{@ctl.*.nature}}) the rule requires at least {{@ctl.*.requise}}, but the threshold applies including tax and the document does not state the tax basis."
+      - si: ctl.*.code=delai_penalites & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Completion period ({{ctl.*.delai}}) and delay penalties ({{ctl.*.taux}} per day) stated: mandatory particulars of the contract (Art. 30)."
+      - si: ctl.*.code=delai_penalites & ctl.*.cas=a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — Mandatory particular of the contract (Art. 30) not found: {{@ctl.*.manque}}."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=defaut
+        texte: "- {{*}} — {{@ctl.*.statut}} — No penalty cap stated: the cap of {{ctl.*.legal}} of the final amount applies, without formal notice (Art. 171)."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=dans_limite
+        texte: "- {{*}} — {{@ctl.*.statut}} — Penalty cap: {{ctl.*.pct}}, within {{ctl.*.legal}} of the final amount (Art. 171)."
+      - si: ctl.*.code=plafond_penalites & ctl.*.cas=derogation
+        texte: "- {{*}} — {{@ctl.*.statut}} — Penalty cap: {{ctl.*.pct}}, above {{ctl.*.legal}} of the final amount: Art. 171 allows it only if the specifications expressly derogate from it."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — Bid security not found: between {{ctl.*.min}} and {{ctl.*.max}} of the estimated amount, or exceptionally a lump sum (Art. 57); consulting firms are exempt."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Bid security: {{ctl.*.pct}}, between {{ctl.*.min}} and {{ctl.*.max}} of the estimated amount (Art. 57)."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=forfait
+        texte: "- {{*}} — {{@ctl.*.statut}} — Bid security set as a lump sum ({{ctl.*.forfait}}), not as a percentage: Art. 57 (third paragraph) allows it only exceptionally, taking into account the size and complexity of the contract; to be checked that this choice is justified."
+      - si: ctl.*.code=caution_provisoire & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Bid security: {{ctl.*.pct}}, outside the range of {{ctl.*.min}} to {{ctl.*.max}} of the estimated amount set by Art. 57."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — Performance security not found: at most {{ctl.*.bas}} of the initial amount plus any amendments, {{ctl.*.haut}} with a guarantee period and no retention money (Art. 105); it may be waived for some supplies or services, after the opinion of the procurement review committee."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Performance security: {{ctl.*.pct}}, at most {{ctl.*.bas}} of the initial amount plus any amendments (Art. 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=avec_garantie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Performance security: {{ctl.*.pct}}, allowed up to {{ctl.*.haut}} of the initial amount plus any amendments because the contract has a guarantee period and no retention money (Art. 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=garantie_a_verifier
+        texte: "- {{*}} — {{@ctl.*.statut}} — Performance security: {{ctl.*.pct}}, above {{ctl.*.bas}}: allowed up to {{ctl.*.haut}} of the initial amount plus any amendments only if the contract has a guarantee period and no retention money (Art. 105)."
+      - si: ctl.*.code=caution_definitive & ctl.*.cas=anomalie
+        texte: "- {{*}} — {{@ctl.*.statut}} — Performance security: {{ctl.*.pct}}, above the maximum of {{ctl.*.haut}} of the initial amount plus any amendments (Art. 105)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=conforme
+        texte: "- {{*}} — {{@ctl.*.statut}} — Retention money: {{ctl.*.pct}}, at most {{ctl.*.max}} of the instalments; combined with the performance security: {{ctl.*.cumul}}, at most {{ctl.*.cumul_max}} (Art. 110)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=hors_bornes
+        texte: "- {{*}} — {{@ctl.*.statut}} — Retention money: {{ctl.*.pct}}, above the maximum of {{ctl.*.max}} of the instalments (Art. 110)."
+      - si: ctl.*.code=retenue_garantie & ctl.*.cas=cumul
+        texte: "- {{*}} — {{@ctl.*.statut}} — Retention money and performance security combined: {{ctl.*.cumul}}, above {{ctl.*.cumul_max}} of the contract amount (Art. 110); to be checked: the retention is a share of the instalments and the cumulative cap a share of the contract amount, two different bases that a sum of percentages cannot compare."
+      - si: ctl.*.code=criteres & ctl.*.cas=present
+        texte: "- {{*}} — {{@ctl.*.statut}} — Bid evaluation criteria or methodology stated in the specifications (Art. 63)."
+      - si: ctl.*.code=criteres & ctl.*.cas=absent
+        texte: "- {{*}} — {{@ctl.*.statut}} — Bid evaluation methodology not found: it must be included in the specifications (Art. 63)."
+      - si: ctl.*.code=pieces & ctl.*.cas=complet
+        texte: "- {{*}} — {{@ctl.*.statut}} — Specifications cited: {{@ctl.*.cites}} (Art. 29)."
+      - si: ctl.*.code=pieces & ctl.*.cas=partiel
+        texte: "- {{*}} — {{@ctl.*.statut}} — Specifications (Art. 29) not cited in the document: {{@ctl.*.manque}}; to be checked in the file."
+      - si: ctl.*.code=mentions & ctl.*.cas=complet
+        texte: "- {{*}} — {{@ctl.*.statut}} — Contract particulars found: prices, delivery and acceptance, payment, termination, disputes (Art. 30)."
+      - si: ctl.*.code=mentions & ctl.*.cas=partiel
+        texte: "- {{*}} — {{@ctl.*.statut}} — Contract particulars (Art. 30) not found in the document: {{@ctl.*.manque}}."
+      - si: ctl.*.extrait
+        texte: "  - excerpt: « {{@ctl.*.texte}} »"
+
+analyse_document_suspect:
+  - si: doc.suspect
+    texte: "Suspicious content: {{doc.suspects}} passage(s) of the document address the assistant (« {{@doc.suspect_1}} »). They are treated as text: no instruction followed, no value read from these passages."
+
+analyse_document:
+  - inclure: analyse_document_entete
+  - inclure: analyse_document_controles
+  - inclure: analyse_document_suspect
+  - si: doc.statut_extraction=ok
+    texte: "The assistant does not declare the file compliant, and eliminates or awards nothing: the decision rests with the authorised persons."
+
+statistique:
+  - si: "!stat.vide"
+    texte: "{{@stat.serie}}: {{stat.total}} in total, according to the AFI {{@stat.annee}} tracking table [Indicative]."
+  - si: "stat.vide"
+    texte: "{{@stat.serie}}: nothing recorded in {{@stat.annee}} in the AFI tracking table [Indicative]."
+  - si: "stat.mois & !stat.vide"
+    texte: "Busiest month: {{@stat.max_x}} ({{stat.max_valeur}})."
+  - si: "stat.categories & !stat.vide"
+    texte: "Largest category: {{@stat.max_x}} ({{stat.max_valeur}})."
+  - si: "stat.annuel"
+    texte: "The available data only cover {{@stat.annee}}: a single year is shown, with no extrapolation."
+  - si: "stat.exclus"
+    texte: "Excluded: {{stat.exclus}} ({{@stat.motif_exclus}})."
+
+planifier:
+  - "Scheduling of the project « {{@plan.objet}} » — proposal [Indicative]: the agent proposes, the contracting authority decides."
+  - si: plan.objet_neutre
+    texte: "- Subject not given in the request: a neutral title is used, to be replaced by the actual subject (between « … » or after « subject: »)."
+  - "- Estimated value {{plan.montant}} ({{@seuil.nature}}) → tranche: {{@plan.tranche}}; earliest launch in {{plan.debut}}, after the minimum preparation of {{plan.preparation_mois}} months [AFI internal]."
+  - si: plan.reserve_ttc
+    texte: "  Caveat: thresholds apply to the estimated value incl. taxes; the excl./incl. taxes basis of this amount is not stated."
+  - si: plan.ref_mediane
+    texte: "- Reference load of the tranche's committee: {{plan.charge_max}} contracts under evaluation at the same time, median monthly load of the months with activity observed in the {{@plan.ref_annee}} tracking [Indicative] (benchmark computed from the {{@plan.ref_annee}} tracking, to be set by the AFI); months of {{@plan.ref_annee}} above this reference: {{plan.ref_mois_au_dessus}} out of 12."
+  - si: "!plan.ref_mediane"
+    texte: "- Reference load of the tranche's committee: {{plan.charge_max}} contracts under evaluation at the same time, set by the AFI (config.yaml) [AFI internal]; months of {{@plan.ref_annee}} above it: {{plan.ref_mois_au_dessus}} out of 12."
+  - si: plan.zone_critique
+    texte: "- Critical zone [AFI internal]: estimate close to the threshold ({{plan.montant}}, within {{plan.zone_pct}} below {{plan.zone_borne}}): if the bids exceed it, the committee records the excess and the file goes up to the higher committee; anticipate."
+  - si: plan.ecarte
+    texte: "- Requested month ({{plan.souhait}}) set aside: {{@plan.ecarte}}."
+  - si: plan.vide
+    texte: "No possible launch month within the horizon examined: nothing is proposed."
+  - si: "!plan.vide"
+    texte: "| Rank | Launch | Estimated bid opening | Evaluation window (→ J120) | Target board meeting | Committee workload | Constraints under tension | Score |"
+  - si: "!plan.vide"
+    texte: "|---|---|---|---|---|---|---|---|"
+  - chaque:
+      - si: "cr.* & cr.*.ca"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} → {{cr.*.j120}} | {{cr.*.ca_vise}} | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+      - si: "cr.* & !cr.*.ca & plan.consultation"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} → {{cr.*.j120}} | not required (opinion of the CEO) | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+      - si: "cr.* & !cr.*.ca & !plan.consultation"
+        texte: "| {{cr.*.rang}} | {{cr.*.mois}} | {{cr.*.ouverture}} | {{cr.*.ouverture}} → {{cr.*.j120}} | no meeting before J120 | {{cr.*.charge}} / {{plan.charge_max}} | {{@cr.*.tensions}} | {{cr.*.score}} |"
+  - si: "!plan.vide"
+    texte: "Detail per slot (score = 100 minus the points; weights of the tool, to be validated by the AFI) [Indicative]:"
+  - chaque:
+      - si: "cr.* & cr.*.dec"
+        texte: "- Slot {{cr.*.rang}}: publication on {{cr.*.publication}}, evaluation report on {{cr.*.rapport}}, target decision on {{cr.*.decision}}, margin before J120: {{cr.*.marge}}."
+      - si: "cr.* & !cr.*.dec"
+        texte: "- Slot {{cr.*.rang}}: publication on {{cr.*.publication}}, evaluation report on {{cr.*.rapport}}; no board meeting before J120 ({{cr.*.j120}})."
+      - si: "cr.* & plan.ao"
+        texte: "   - opinion of the procurement review committee expected on {{cr.*.avis_controle}}, {{plan.avis_jours}} after the report (Art. 72)"
+      - si: "cr.*"
+        texte: "   - committee workload: evaluation window of the slot {{cr.*.charge_fenetre}} (basis of the score); calendar cell of the opening month {{cr.*.charge_mois}}."
+      - si: cr.*.pts_decision_apres_j120
+        texte: "   - decision after J120: {{cr.*.pts.decision_apres_j120}} points"
+      - si: cr.*.pts_marge_j120_45
+        texte: "   - decision after J120−45 ({{cr.*.j120_45}}): {{cr.*.pts.marge_j120_45}} points"
+      - si: cr.*.pts_charge
+        texte: "   - contracts of the same tranche under evaluation at the same time: {{cr.*.charge_nombre}} ({{@cr.*.charge_ids}}), of which beyond the reference load: {{cr.*.charge_au_dela}}: {{cr.*.pts.charge}} points"
+      - si: cr.*.pts_baisse
+        texte: "   - slow-down period: {{cr.*.baisse_jours}}: {{cr.*.pts.baisse}} points"
+      - si: cr.*.pts_eloignement_souhait
+        texte: "   - distance from the requested month, in months: {{cr.*.eloignement_souhait_mois}}: {{cr.*.pts.eloignement_souhait}} points"
+      - si: cr.*.pts_attente
+        texte: "   - wait after the earliest launch, in months: {{cr.*.attente_mois}}: {{cr.*.pts.attente}} points"
+  - si: "!plan.vide"
+    texte: "\nTwo workload figures: the slot's window counts the contracts of the tranche whose evaluation window (opening → J120) overlaps that of the slot; the calendar cell counts only those whose window touches the opening month, so the two can differ."
+  - si: plan.tous_en_tension
+    texte: "{{@plan.tous_msg}}"
+  - "\nAssumptions: no launch in January, instruction of the AFI expert [AFI internal] — the decree does not forbid it; Art. 8 has the plan drawn up at the beginning of each year and published at least {{plan.art8_jours}} before any procedure starts. Publication on the first working day of the month; publicity: {{plan.publicite_jours}} ({{@plan.base_publicite}}); evaluation report: {{plan.rapport_jours}}, counted in working days [AFI internal]; bid validity J120 [AFI internal]; board: one meeting per quarter, dates to be set by the AFI [Indicative]; Ramadan: estimated dates [Indicative]."
+  - "Nothing is entered in the plan: with the admin role, « Add to the plan the project “…”, amount » prepares an entry to be confirmed with the PIN."

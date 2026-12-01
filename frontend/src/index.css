@@ -1,0 +1,193 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+/* Arabic glyphs only (unicode-range): Latin text keeps Arial, as the AFI charter requires */
+@import "@fontsource/noto-kufi-arabic/arabic-400.css";
+@import "@fontsource/noto-kufi-arabic/arabic-500.css";
+@import "@fontsource/noto-kufi-arabic/arabic-700.css";
+
+/* ------------------------------------------------------------------
+ * AFI brand tokens — Charte Graphique AFI (p. 7 couleurs du logo, p. 9 couleurs d'accompagnement, p. 13 typographie)
+ * ------------------------------------------------------------------ */
+:root {
+  /* Logo colours */
+  --afi-navy: #17598b;
+  --afi-blue: #0a6fa9;
+  --afi-teal: #2c89aa; /* charter prints #04B4E3 by mistake; RGB 44/137/170 = #2C89AA */
+  --afi-sky: #04b4e3;
+  --afi-green: #008d36;
+  --afi-orange: #ce651b;
+  --afi-coral: #e94e1b;
+  --afi-yellow: #ffed00;
+  /* Accompanying colours */
+  --afi-mist: #e6e8f0;
+  --afi-ice: #d4dfe4;
+  --afi-frost: #bad4db;
+  --afi-stone: #b3b4b1;
+  --afi-slate: #a4b3b9;
+  --afi-sage: #e3ecd6;
+  --afi-sand: #e0cbbd;
+
+  /* Status colours (derived from the charter, tuned for contrast on white) */
+  --status-red: #c8331b;
+  --status-orange: #d97706;
+  --status-green: #008d36;
+  /* Label colours requested for the 4 étiquettes */
+  --tag-reg: #17598b;
+  --tag-interne: #6d3fb3;
+  --tag-contrat: #008d36;
+  --tag-indicatif: #64748b;
+
+  /* Sticky header height (incl. 3px brand stripe): one row on every screen */
+  --hdr: 67px;
+
+  /* shadcn semantic tokens */
+  --radius: 0.75rem;
+  --background: #f6f8fb;
+  --foreground: #0f2338;
+  --card: #ffffff;
+  --card-foreground: #0f2338;
+  --popover: #ffffff;
+  --popover-foreground: #0f2338;
+  --primary: var(--afi-navy);
+  --primary-foreground: #ffffff;
+  --secondary: var(--afi-mist);
+  --secondary-foreground: #17344f;
+  --muted: #eef2f6;
+  --muted-foreground: #5b6b7c;
+  --accent: #e8f4fa;
+  --accent-foreground: var(--afi-navy);
+  --destructive: var(--status-red);
+  --border: #dde5ec;
+  --input: #cfd9e2;
+  --ring: var(--afi-sky);
+}
+
+@theme inline {
+  --font-sans: Arial, "Noto Kufi Arabic", Helvetica, sans-serif;
+  --font-arabic: "Noto Kufi Arabic", Arial, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-afi-navy: var(--afi-navy);
+  --color-afi-blue: var(--afi-blue);
+  --color-afi-teal: var(--afi-teal);
+  --color-afi-sky: var(--afi-sky);
+  --color-afi-green: var(--afi-green);
+  --color-afi-orange: var(--afi-orange);
+  --color-afi-coral: var(--afi-coral);
+  --color-afi-yellow: var(--afi-yellow);
+  --color-afi-mist: var(--afi-mist);
+  --color-afi-ice: var(--afi-ice);
+  --color-afi-frost: var(--afi-frost);
+  --color-afi-sage: var(--afi-sage);
+  --color-afi-sand: var(--afi-sand);
+
+  --color-status-red: var(--status-red);
+  --color-status-orange: var(--status-orange);
+  --color-status-green: var(--status-green);
+  --color-tag-reg: var(--tag-reg);
+  --color-tag-interne: var(--tag-interne);
+  --color-tag-contrat: var(--tag-contrat);
+  --color-tag-indicatif: var(--tag-indicatif);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+}
+
+@media (min-width: 640px) {
+  :root { --hdr: 67px; }
+}
+
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+@keyframes float {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(0, -10px, 0) rotate(2deg); }
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "tnum" 1;
+  }
+  /* Arabic UI: Kufi first (charter: « Monotype Koufi Bold », free equivalent: Noto Kufi Arabic) */
+  html[lang="ar"] body, html[lang="ar-TN"] body { font-family: var(--font-arabic); line-height: 1.75; }
+  .num { font-variant-numeric: tabular-nums; unicode-bidi: plaintext; }
+  ::selection { background: color-mix(in srgb, var(--afi-sky) 30%, transparent); }
+}
+
+/* Decorative brand arcs (echo of the logo's half-circles) */
+.afi-arcs {
+  background:
+    radial-gradient(120% 120% at 0% 100%, transparent 54%, color-mix(in srgb, var(--afi-navy) 22%, transparent) 54.4%, transparent 62%),
+    radial-gradient(120% 120% at 0% 100%, transparent 64%, color-mix(in srgb, var(--afi-teal) 20%, transparent) 64.4%, transparent 70%),
+    radial-gradient(120% 120% at 0% 100%, transparent 72%, color-mix(in srgb, var(--afi-green) 18%, transparent) 72.4%, transparent 77%),
+    radial-gradient(120% 120% at 0% 100%, transparent 79%, color-mix(in srgb, var(--afi-orange) 20%, transparent) 79.4%, transparent 83%),
+    radial-gradient(120% 120% at 0% 100%, transparent 85%, color-mix(in srgb, var(--afi-yellow) 35%, transparent) 85.4%, transparent 88%);
+}
+[dir="rtl"] .afi-arcs { transform: scaleX(-1); }
+
+.skeleton {
+  background: linear-gradient(90deg, var(--muted) 25%, #f8fafc 50%, var(--muted) 75%);
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+.scrollbar-none { scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }
+
+/* ------------------------------------------------------------------ print (« PROJET À VALIDER ») */
+@media print {
+  @page { size: A4; margin: 16mm 14mm; }
+  html, body { background: #fff !important; }
+  .no-print { display: none !important; }
+  .print-sheet { box-shadow: none !important; border: 0 !important; margin: 0 !important; padding: 0 !important; max-width: none !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+.watermark {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  overflow: hidden; /* the rotated text must not widen the page (RTL would shift the whole layout) */
+  z-index: 20; /* above the white sheet, translucent */
+}
+.watermark span {
+  transform: rotate(-32deg);
+  font-size: clamp(48px, 9vw, 110px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: color-mix(in srgb, var(--status-red) 11%, transparent);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton, .animate-float { animation: none !important; }
+}

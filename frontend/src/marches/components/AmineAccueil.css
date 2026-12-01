@@ -1,0 +1,17 @@
+/* Welcome of the empty chat */
+.amine-todo { visibility: hidden; } /* untyped text keeps its room: the bubble never changes size */
+
+/*
+ * The white background of the video melts into the card. The fade-in is on the same element on purpose: on a parent it
+ * would isolate the blending, and the white rectangle would show while fading.
+ */
+.amine-media { mix-blend-mode: multiply; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .amine-media { animation: amine-entree 0.7s ease-out both; }
+}
+
+@keyframes amine-entree {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}

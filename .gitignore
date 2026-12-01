@@ -1,0 +1,36 @@
+# Local-only brief, notes, plans
+CLAUDE.md
+.claude/
+NOTES*.md
+notes/
+PLAN*.md
+plans/
+*.notes.md
+TODO.local.md
+
+# Confidential AFI data
+data/raw/
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+backend/app/marches/legal/corpus/afi_*.json
+backend/eval/resultats.md
+backend/eval/questions_reelles.yaml
+backend/data/synthetique/
+backend/eval/run_log.txt
+backend/eval/resultats_*.md

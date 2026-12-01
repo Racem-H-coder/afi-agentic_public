@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# AFI charter PDF: internal document with personal contact details, kept local
+assets/charte/*.pdf

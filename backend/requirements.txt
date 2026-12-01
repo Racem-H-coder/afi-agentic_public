@@ -1,0 +1,15 @@
+# Direct dependencies pinned to the versions the tests pass with (Python 3.13). Upgrade deliberately, then run pytest.
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+pandas==3.1.1
+openpyxl==3.1.5
+python-docx==1.2.0
+pypdf==7.2.0
+rank_bm25==0.2.2
+openai==3.60.0
+pytest==9.2.0
+python-dateutil==2.9.0.post0
+httpx==0.29.0
+holidays==0.109
+pyyaml==6.0.4

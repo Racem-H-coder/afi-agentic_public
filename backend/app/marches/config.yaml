@@ -1,0 +1,29 @@
+# AFI internal parameters. Fill in once the document is handed over and validated.
+# Internal 15-working-day deadline for the evaluation report: from a DG note not yet provided.
+# While note_dg_reference is empty, the deadline is shown as "paramètre interne — note DG non versée, à valider".
+note_dg_reference: ""   # e.g. "Note DG n° 12/2025 du 03/03/2025"
+
+# Critical zone (AFI practice, [Interne AFI]): an estimate within this % below the upper bound of its tranche triggers a
+# warning (offers above the bound -> the commission records the excess and the file goes up to the higher commission).
+zone_critique_pct: 20
+
+# Scheduling a new project (rules/ordonnancement.py, POST /planifier, GET /planning). Every value is a parameter of the
+# tool, to be fixed by the AFI (TODO AFI): none of them is a deadline of the decree, except Art. 53 (30 days, coded).
+ordonnancement:
+  mois_exclus: [1]                     # no launch in January [Interne AFI] (expert's instruction; Art. 8: plan published >= 30 days before any procedure)
+  duree_preparation_mois: 4            # minimum preparation before launch [Interne AFI]
+  dates_ca: ["03-25", "06-25", "09-25", "12-25"]   # board meetings, one per quarter (MM-DD) [Indicatif], dates to be fixed by the AFI
+  mois_baisse: [8]                     # slow-down months (August) [Indicatif]
+  ramadan: {}                          # year -> [start, end] (YYYY-MM-DD); empty = estimated from Eid al-Fitr (holidays TN) [Indicatif]
+  delai_publicite_simplifiee_jours: 21 # « délai raisonnable » of Art. 51, fixed by the buyer [Interne AFI]
+  delai_publicite_consultation_jours: 15  # consultation (Art. 5): no decree deadline [Interne AFI]
+  charge_max_commission:               # empty = reference load per tranche computed from the data: median monthly load (active months only) of the
+                                       # reference year [Indicatif]; a number (or {tranche: number}) set by the AFI wins [Interne AFI]
+  annee_reference_charge: 2026         # year whose observed monthly load gives the reference
+  horizon_mois: 12                     # candidate launch months after the earliest one
+
+# Urgency level of the upcoming deadlines (GET /echeances), in days remaining [Indicatif]: a display parameter of the
+# tool, to be fixed by the AFI (TODO AFI), not a deadline of the decree.
+echeances_niveaux:
+  critique_jours: 7                    # at most this many days left -> « critique »
+  attention_jours: 30                  # at most this many days left -> « attention » ; beyond -> « normal »
