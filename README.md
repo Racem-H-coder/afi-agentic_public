@@ -53,8 +53,8 @@ Prérequis : Git, **Python 3.13+** (3.13 utilisé au développement), **Node.js 
 ### 1. Installer et préparer l'API
 
 ```powershell
-git clone https://github.com/rayanrejeb/afi-agentic.git
-cd afi-agentic
+git clone https://github.com/Racem-H-coder/afi-agentic_public.git
+cd afi-agentic_public
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
 Copy-Item .env.example .env
@@ -198,6 +198,6 @@ Le dépôt ne possède pas encore de licence générale pour le code. Les auteur
 
 [APIS_ET_LICENCES.md](docs/APIS_ET_LICENCES.md) recense dépendances, modèles et points à vérifier. Ne pas déduire une licence du projet de celles de ses dépendances. Les marques AFI et ESPRIT appartiennent à leurs titulaires ; ce prototype n'est pas un service officiel validé pour la production.
 
-Les contributions doivent inclure sources, hypothèses et régressions utiles. Ne joindre aucun secret, Excel interne ou document confidentiel dans une issue ou une pull request. Voir [les contributeurs](https://github.com/rayanrejeb/afi-agentic/graphs/contributors).
+Les contributions doivent inclure sources, hypothèses et régressions utiles. Ne joindre aucun secret, Excel interne ou document confidentiel dans une issue ou une pull request. Projet développé initialement en privé par l'équipe AFI-Pilot ([rayanrejeb](https://github.com/rayanrejeb), [Racem-H-coder](https://github.com/Racem-H-coder)) lors du hackathon ESPRIT × AFI.
 
 Le projet complémentaire [Dalila](https://github.com/Racem-H-coder/AFI_DALILA) accompagne les investisseurs dans la recherche de foncier industriel. Il possède son propre backend et ses données. Pour lancer les deux applications ensemble, configurer des ports distincts et adapter les proxies frontend et origines CORS.
